@@ -12,34 +12,46 @@ import tempfile
 import zlib
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from composer import compose_all_rooms
+from composer import SIDES, STEP, compose_all_rooms, seam
+import street
 import weather
+import crowds
 import social
+import scores
+import tales
+import town
+import voo
 
-CW_ROOMS = 192
+CW_ROOMS = 640
 CW_SPRITES = 256
 CW_PORTRAITS = 16
-CW_CARS = 5
-CW_CAR_W = 184
-CW_CAR_H = 84
+CW_CARS = 48
+CW_CAR_BYTES = 557056
+CAR_TABLE = CW_CARS*2*144 + CW_CARS + CW_CAR_BYTES
 CW_LANES = 4
-CW_DOORS = 12
-CW_SPOTS = 24
-CW_OVERLAYS = 40
+CW_DOORS = 16
+
+REGIONS = ["br", "jp", "us"]
+CW_SPOTS = 40
+CW_OVERLAYS = 64
 CW_LAMPS = 12
-CW_NODES = 640
+CW_PANES, CW_PANE_BYTES, CW_GLASS = 128, 16384, 40960  # Lit windows of a room, what they take, and their pixels in one view.
+CW_NODES = 1280
 CW_GAMES = 24
+CW_TITLES = 240  # Games past CW_GAMES play where they stand and are never rented.
+CW_CABINETS = 24
+CW_REELS = ("snes", "sega", "gba", "gb", "sms", "gg", "nes", "32x", "ngpc", "ports")  # Order of cw_reel_of in world_cartridge.h.
 CW_BUS_STOPS = 32
 CW_MAX_COLS = 40
 CW_MAX_ROWS = 30
-CW_STRINGS = 131072
-ROOM_META_SIZE = 16
+CW_STRINGS = 1048576  # 16-bit references count 16-byte units, so the ceiling is 1048576
+ROOM_META_SIZE = 18
 
 MAP_STRUCT_SIZE = (
     4                           # CwLabel name
@@ -50,14 +62,21 @@ MAP_STRUCT_SIZE = (
     + 4                         # ov_count, slip_stage, pad[2]
     + 4                         # slip_x[2], slip_y[2]
     + CW_MAX_ROWS * CW_MAX_COLS # 1200
-    + CW_DOORS * 8              # 96
-    + CW_SPOTS * 40             # 960
+    + CW_DOORS * 10             # 160
+    + CW_SPOTS * 40             # 1600
     + CW_OVERLAYS * 16
     + CW_LANES * 8              # 32
     + CW_LAMPS * 5              # 60
+    + 4 * 5                     # rivers
+    + CW_CABINETS * 3
+    + 4 * 2                     # near
+    + 4                         # pn_bytes
 )
 
 NODE_STRUCT_SIZE = 34
+SKY, NOWHERE = "ceu", 65535   # the target of a gate: the plane, not a room
+CW_AIRPORTS = 3
+FLIGHT_SIZE = CW_AIRPORTS*16 + 12
 
 
 def read(name: str):
@@ -164,16 +183,74 @@ def fit_sprite_64x80(img: Image.Image, target_h: int, offset_x: int = 0) -> Imag
     return canvas
 
 
-def fit_car(img: Image.Image, size) -> Image.Image:
-    src = img.convert("RGBA")
-    mask = src.getchannel("A").point(lambda a: 255 if a >= 128 else 0)
-    box = mask.getbbox()
-    if box:
-        src = src.crop(box)
-    src = src.resize(size, Image.Resampling.LANCZOS)
-    canvas = Image.new("RGBA", (CW_CAR_W, CW_CAR_H), (0, 0, 0, 0))
-    canvas.paste(src, ((CW_CAR_W - src.width) // 2, CW_CAR_H - src.height), src)
+def fit_steady(img: Image.Image, box, target_h: int) -> Image.Image:
+    src = img.crop(box)
+    scale = min(62 / src.width, target_h / src.height)
+    src = src.resize((round(src.width * scale), round(src.height * scale)), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGBA", (64, 80), (0, 0, 0, 0))
+    canvas.paste(src, ((64 - src.width) // 2, 80 - src.height), src)
     return canvas
+
+
+# A lane's "cars" number adds up the families allowed on it. We never see the west face of anything, so long vehicles,
+# drawn from the front only, drive east.
+FAMILY = {"gol": 0, "corsa": 0, "uno": 1, "kombi": 2, "ambulancia": 3, "caminhao": 3, "onibus": 4,
+          "kei": 5, "taxi_jp": 5, "carga_jp": 5, "onibus_jp": 5, "taxi_us": 6, "policia_us": 6, "van_us": 6, "picape_us": 6}
+# Lamps at the end of the body we can see: tail lamps when it drives west, headlamps when it drives east.
+CAR_LAMPS = {"gol": (((88, 41), (106, 32)), ((84, 45), (104, 37))), "uno": (((81, 36), (96, 27)), ((80, 39), (95, 31))),
+             "kombi": (((95, 53), (114, 42)), ((93, 54), (113, 47))), "onibus": 2*(((173, 83), (179, 79)),),
+             "corsa": (((87, 40), (107, 30)), ((92, 40), (101, 36))),
+             "ambulancia": 2*(((127, 74), (141, 67)),),
+             "caminhao": 2*(((171, 87), (188, 87)),),
+             "kei": (((88, 42), (111, 27)), ((90, 47), (110, 35))), "taxi_jp": (((110, 42), (131, 30)), ((111, 46), (132, 34))),
+             "carga_jp": (((86, 54), (107, 42)), ((84, 45), (109, 34))), "onibus_jp": (((133, 74), (158, 62)), ((129, 74), (157, 62))),
+             "taxi_us": (((117, 40), (139, 30)), ((114, 44), (136, 33))), "policia_us": (((116, 42), (139, 30)), ((113, 46), (137, 34))),
+             "van_us": (((104, 48), (127, 33)), ((105, 52), (130, 38))), "picape_us": (((110, 44), (135, 29)), ((112, 44), (134, 31)))}
+CAR_WHEELS = {"corsa": (((17, 46), (74, 54)), ((18, 49), (71, 57))), "gol": (((15, 47), (72, 55)), ((17, 49), (70, 56))), "uno": (((14, 42), (67, 47)), ((14, 43), (65, 48))),
+              "kombi": (((18, 57), (75, 64)), ((19, 60), (74, 67))), "ambulancia": 2*(((28, 73), (113, 84)),),
+              "caminhao": 2*(((48, 90), (147, 102)),), "onibus": 2*(((51, 78), (127, 87)),),
+              "kei": (((14, 50), (75, 59)), ((13, 54), (74, 61))), "taxi_jp": (((18, 49), (82, 57)), ((24, 51), (88, 59))),
+              "carga_jp": (((19, 54), (64, 60)), ((18, 52), (63, 58))), "onibus_jp": (((23, 69), (105, 79)), ((21, 69), (106, 80))),
+              "taxi_us": (((19, 43), (92, 52)), ((19, 43), (92, 53))), "policia_us": (((19, 45), (91, 55)), ((19, 45), (91, 55))),
+              "van_us": (((17, 48), (84, 59)), ((19, 53), (88, 63))), "picape_us": (((15, 45), (89, 56)), ((22, 46), (96, 56)))}
+
+
+def load_cars():
+    """Every car on the road, drawn once for each way. The player's own car comes first."""
+    book = read("world/cidade.json")
+    cars = [(model, paint) for model, paints in street.FLEET.items() for paint in paints]
+    require(len(cars) <= CW_CARS, "Too many cars")
+    return [(FAMILY[model], [(Image.open(ROOT/f"assets/cidade/carro_{model}_{way}.png").convert("RGBA"), book[f"carro_{model}_{way}"]["at"],
+             CAR_LAMPS[model][i]+CAR_WHEELS[model][i], lambda r, g, b, model=model, paint=paint: street.body(model, paint, r, g, b)) for i, way in enumerate("ol" if f"carro_{model}_o" in book else "ll")]) for model, paint in cars]
+
+
+def car_table(cars):
+    """Two pictures per car. Index 63 is the shadow on the asphalt, an ellipse lying on the street's own plane.
+    Paint is only a palette: every car of a model shares the same pixels."""
+    heads, pixels, places = bytearray(), bytearray(), {}
+    for _, ways in cars:
+        for im, (ax, ay), marks, paint in ways:
+            reach, pad = im.width*.47, 8
+            w, h = im.width+2*pad, im.height+pad
+            raw = indexed(im, True, 63)
+            ax += pad
+            if raw not in places:
+                body = Image.new("L", (w, h))
+                body.paste(Image.frombytes("L", im.size, raw[126:]), (pad, 0))
+                px = body.load()
+                for y in range(h):
+                    for x in range(w):
+                        dx, dy = x-ax-3, y-ay
+                        along = (dx+dy/2)*16/17
+                        if not px[x, y] and (along/reach)**2+((dy-along/8)/19)**2 < 1:
+                            px[x, y] = 63
+                require(max(w, h) < 256 and len(pixels)+w*h <= CW_CAR_BYTES, "Car pictures too large")
+                places[raw] = len(pixels)
+                pixels += body.tobytes()
+            tones = [c and pixels_rgb565(Image.new("RGB", (1, 1), paint((c >> 11)*255//31, (c >> 5 & 63)*255//63, (c & 31)*255//31)), opaque=True) or bytes(2)
+                     for c in struct.unpack("<63H", raw[:126])]
+            heads += b"".join(tones)+bytes(2)+bytes([w, h, ax, ay, *(v for x, y in marks for v in (x+pad, y))])+struct.pack("<I", places[raw])
+    return fixed(bytes(heads), CW_CARS*2*144)+fixed(bytes(family for family, _ in cars), CW_CARS)+fixed(bytes(pixels), CW_CAR_BYTES)
 
 
 def fit_portrait_80(img: Image.Image) -> Image.Image:
@@ -193,7 +270,7 @@ def minute(s: str) -> int:
     return int(s[:2]) * 60 + int(s[3:])
 
 
-def soundtrack(clock: dict, music: dict) -> bytes:
+def daylight(clock: dict) -> bytes:
     keys = clock["keys"]
     times = [minute(k[0]) for k in keys]
     ticks = clock["ticks_per_minute"]
@@ -204,49 +281,42 @@ def soundtrack(clock: dict, music: dict) -> bytes:
     for t, (_, r, g, b, light) in zip(times, keys):
         require(max(r, g, b) <= 150 and light <= 100, "Light key out of range")
         out += struct.pack("<H4B", t, r, g, b, light)
-    for period in ("day", "night", "indoor", "rain"):
-        score = music.get(period, music["day" if period == "indoor" else "night"])
-        require(50 <= score["bpm"] <= 160 and len(score["bars"]) == 8, "Expected 8 bars, 50..160 bpm")
-        out += struct.pack("<I", round(44100 * 30 / score["bpm"]))
-        for chord, melody in score["bars"]:
-            notes, lead = chord.split(), melody.split()
-            require(len(notes) == 4 and len(lead) == 8, "Expected four chord notes and eight eighths")
-            for n in notes + lead:
-                require(re.fullmatch(r"\.|[A-G]#?[1-6]", n), f"Invalid pitch {n}")
-                if n == ".":
-                    out += bytes(4)
-                    continue
-                midi = 12 * (int(n[-1]) + 1) + "C D EF G A B".index(n[0]) + ("#" in n)
-                out += struct.pack("<I", round(440 * 2 ** ((midi - 69) / 12) * 2 ** 32 / 44100))
     return bytes(out)
 
 
 def tuning():
     t = read("world/tuning.json")
     for k,lo,hi in (("walk_frames",2,24),("run_frames",2,24),("bike_frames",2,24),
-                    ("gait_frames",4,120),("traffic_percent",25,300),("bike_height",32,78)):
+                    ("gait_px",32,128),("traffic_percent",25,300),("bike_height",32,78)):
         require(type(t[k]) is int and lo <= t[k] <= hi, f"{k}: expected {lo}..{hi}")
     require(1<=t.get("input_buffer",24)<=24,"input_buffer")
     require(type(t["shadows"]) is bool, "shadows must be boolean")
     require(type(t["bike_enabled"]) is bool, "bike_enabled must be boolean")
     require(len(t["npc_frames"])==3 and all(type(n) is int and 3<=n<=60 for n in t["npc_frames"]), "npc_frames")
-    w,h = t["car_size"]
-    require(32<=w<=CW_CAR_W and 16<=h<=CW_CAR_H, "Invalid car size")
     return t
+
+
+def dye(im: Image.Image, swaps: list, name: str) -> Image.Image:
+    """Recolor clothes. Each swap maps a hue range in degrees to a new hue and keeps the shading."""
+    hue, sat, val = im.convert("RGB").convert("HSV").split()
+    source = hue.copy()
+    vivid = sat.point(lambda s: 255 if s >= 70 else 0)
+    for lo, hi, to in swaps:
+        require(0 <= lo < hi <= 360 and 0 <= to < 360, f"{name}: dye")
+        mask = source.point(lambda h, lo=lo, hi=hi: 255 if lo <= h * 360 / 255 <= hi else 0)
+        hue.paste(round(to * 255 / 360), mask=ImageChops.multiply(mask, vivid))
+    out = Image.merge("HSV", (hue, sat, val)).convert("RGB")
+    out.putalpha(im.getchannel("A"))
+    return out
 
 
 def build_cast_and_cars(direction: dict):
     t = tuning()
     assets = ROOT / "assets"
     hero_sheet = Image.open(assets / direction["assets"]["hero"]["file"]).convert("RGBA")
-    cars_sheet = Image.open(assets / "traffic_cars.png").convert("RGBA")
-
 
     sprites: list[Image.Image] = []
     portraits: list[Image.Image] = []
-    cars: list[Image.Image] = [fit_car(crop_grid(cars_sheet, 2, i),t["car_size"]) for i in range(4)]
-    bus_img = Image.open(assets / "props" / "bus_706_traffic.png").convert("RGBA")
-    cars.append(fit_car(bus_img, (182, 82)))
     cast_meta: dict[str, tuple[int, int, int]] = {}
 
     # 0..11: Hero (56px so proportions feel natural alongside 53px kids & 60px adults)
@@ -268,22 +338,33 @@ def build_cast_and_cars(direction: dict):
             require(0 <= idx < grid*grid, path)
             portraits.append(fit_portrait_80(crop_grid(src.convert("RGBA"),grid,idx)))
 
+    looks: dict[str, int] = {}
     for name, spec in read("world/cast.json").items():
+        look = json.dumps([spec.get(k) for k in ("sheet", "grid", "cells", "rects", "height", "dye", "steady")])
+        if look in looks:
+            cast_meta[name] = (looks[look], spec["portrait"], len(spec["cells"]))
+            continue
+        looks[look] = len(sprites)
         sheet = Image.open(assets / spec["sheet"]).convert("RGBA")
         require(len(spec["cells"]) in (1,2,4,6), f"{name}: expected 1, 2, 4 or 6 frames")
         require(0 <= spec["portrait"] <= len(portraits) and 0 < spec["height"] <= 72, name)
         cast_meta[name] = (len(sprites), spec["portrait"], len(spec["cells"]))
-        for idx in spec["cells"]:
+        cells = [crop_grid(sheet, spec["grid"], idx) for idx in spec["cells"]]
+        if spec.get("steady"):  # One crop for every pose keeps the body still while an arm or a tool moves.
+            boxes = [c.getchannel("A").point(lambda a: 255 if a >= 128 else 0).getbbox() for c in cells]
+            box = [f(b[i] for b in boxes) for i, f in enumerate((min, min, max, max))]
+        for idx, frame in zip(spec["cells"], cells):
             require(0 <= idx < spec["grid"]**2, name)
-            frame = crop_grid(sheet, spec["grid"], idx)
             if "rects" in spec:
                 frame = sheet.crop(spec["rects"][idx])
             require(frame.getchannel("A").getextrema()[0]<32 and frame.getchannel("A").getextrema()[1]>224, name)
-            sprites.append(fit_sprite_64x80(frame, spec["height"]))
+            if "dye" in spec:
+                frame = dye(frame, spec["dye"], name)
+            sprites.append(fit_steady(frame, box, spec["height"]) if spec.get("steady") else fit_sprite_64x80(frame, spec["height"]))
 
     require(len(sprites) <= CW_SPRITES, f"Too many sprites {len(sprites)} > {CW_SPRITES}")
     require(len(portraits) <= CW_PORTRAITS, f"Too many portraits {len(portraits)} > {CW_PORTRAITS}")
-    return sprites, portraits, cars, cast_meta
+    return sprites, portraits, load_cars(), cast_meta
 
 
 def load_bus_stops() -> list[dict]:
@@ -293,28 +374,49 @@ def load_bus_stops() -> list[dict]:
     return read("world/bus.json")
 
 
+def airports() -> list[dict]:
+    return read("world/airports.json")
+
+
+def flight(rooms, pair, offset):
+    """The three airports: runway on the sea map, the room one lands in, the name. Then where the flight's pictures are."""
+    keys = [r["key"] for r in rooms]
+    table = b"".join(struct.pack("<3H4B", *port["at"], keys.index(port["to"]), *port["arrival"], 0) + pair(port["pt"], port["en"]) + bytes(2) for port in airports())
+    blob = voo.chart(packed)
+    return fixed(table, CW_AIRPORTS*16) + struct.pack("<3I", offset, len(blob), zlib.crc32(blob)), blob
+
+
+def playable(rooms: list[dict], games: dict) -> list[str]:
+    """Every title the world can launch: the named games first, then what only the arcade cabinets run."""
+    return list(dict.fromkeys([*games.values(), *(game for r in rooms for _, _, game in r["cabinets"])]))
+
+
 def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
     with (ROOT.parent / "curator-data/catalog.tsv").open(encoding="utf8") as f:
         catalog = {r["id"] for r in csv.DictReader(f, delimiter="\t")}
     games, nodes = data["games"], data["nodes"]
     bus_stops = load_bus_stops()
     require(len(bus_stops) <= CW_BUS_STOPS, f"Too many bus stops {len(bus_stops)}")
-    require(len(games) <= CW_GAMES and set(games.values()) <= catalog, "Game missing from catalog")
+    titles = playable(rooms, games)
+    require(len(titles) <= CW_TITLES and set(titles) <= catalog, f"Game missing from catalog {set(titles)-catalog}")
+    require(set(data["rental"]["games"]) <= set(list(games)[:CW_GAMES]), "Only the first games fit the rental bag")
     require(len(nodes) < CW_NODES and all(0 <= len(n["options"]) <= 2 for n in nodes.values()), "Dialogue limits")
     require(rooms and len(rooms) <= CW_ROOMS, f"Too many rooms {len(rooms)}")
 
     by_key = {r["key"]: r for r in rooms}
+    check_near(by_key)
     bus_by_room = {s["room"]: s for s in bus_stops}
     walk_by_key = {}
+    gates = {a["to"] for a in airports()}
 
     for r in rooms:
         key = r["key"]
         cols, rows = r["w"] // 32, r["h"] // 32
         walk = {(x, y) for y in range(rows) for x in range(cols) if r["floor"][y][x]}
         for ly, direction, speed, mask in r["lanes"]:
-            require(0 < ly < r["h"] and direction in (0,1) and 0 < speed <= 12 and 0 < mask <= (1 << CW_CARS) - 1, key)
+            require(0 < ly < r["h"] and direction in (0,1) and 0 < speed <= 12 and 0 < mask < 2 << max(FAMILY.values()), key)
         for x,y,radius in r["lamps"]:
-            require(0 <= x < r["w"] and 0 <= y < r["h"] and 0 < radius < 256, key)
+            require(0 <= x < r["bg"].width and 0 <= y < r["bg"].height and 0 < radius < 256, key)
 
         if "spawn" in r:
             seed = (r["spawn"][0], r["spawn"][1])
@@ -328,9 +430,10 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
                         break
             if seed is None and key in bus_by_room:
                 seed = (bus_by_room[key]["arrival"][0], bus_by_room[key]["arrival"][1])
-            require(seed is not None and seed in walk, f"{key}: landing {seed} blocked")
+            require(seed in walk if seed else "near" in r, f"{key}: landing {seed} blocked")
 
-        seen, stack = set(), [seed]
+        # Whoever comes over a joined side stands on its edge.
+        seen, stack = set(), [seed]*bool(seed) + [(x, y) for side in r.get("near", ()) for x, y, *_ in seam(by_key, key, side)]
         while stack:
             cx, cy = stack.pop()
             if (cx, cy) in seen:
@@ -341,12 +444,20 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
                     stack.append((nx, ny))
 
         walk_by_key[key] = seen
-        for field, limit in (("spots", CW_SPOTS), ("doors", CW_DOORS), ("overlays", CW_OVERLAYS),
+        for x, y, game in r["cabinets"]:  # Same rule as cw_cabinet in ui_world.h.
+            def nearest(tx, ty):
+                d, a, b, title = min(((a-tx*32-16)**2+(b-ty*32-16)**2, a, b, g) for a, b, g in r["cabinets"])
+                return d < 44*44 and (a, b) == (x, y)
+            shown = {(s[0]+i, s[1]+j) for s in r["spots"] if not s[4] for i in range(s[2]) for j in range(s[3])}
+            require(any((u+i, v+j) not in shown and nearest(u+i, v+j) for u, v in seen for i, j in ((0, -1), (-1, 0), (1, 0), (0, 1))), f"{key}: nobody can reach the cabinet of {game} at {x},{y}")
+        for field, limit in (("spots", CW_SPOTS), ("cabinets", CW_CABINETS), ("doors", CW_DOORS), ("overlays", CW_OVERLAYS),
                              ("lanes", CW_LANES), ("lamps", CW_LAMPS)):
             require(len(r[field]) <= limit, f"{key}: too many {field}")
+        panes = r.get("panes", ())
+        require(len(panes) <= CW_PANES and sum(map(len, panes)) <= CW_PANE_BYTES and r.get("glare", 0) <= CW_GLASS, f"{key}: too many windows")
         for dx, dy, dw, dh, dest, tx, ty, facing in r["doors"]:
             require(facing in range(4), key)
-            require(dest in by_key, f"{key}: unknown dest {dest}")
+            require(dest in by_key or dest == SKY and key in gates, f"{key}: unknown dest {dest}")
             adj = any(
                 (x + ox, y + oy) in seen
                 for y in range(dy, dy + dh)
@@ -356,7 +467,7 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             require(adj, f"{key}: door to {dest} at ({dx},{dy}) unreachable!")
 
         occupied = {}
-        for sp in r["spots"]:
+        for i, sp in enumerate(r["spots"]):
             sx, sy, sw, sh, actor, anim_kind, facing, patrol, sp_label, refs, pace, sh0, eh0 = sp
             require(0 <= sx < sx+sw <= cols and 0 <= sy < sy+sh <= rows, sp_label)
             if not actor:
@@ -366,13 +477,19 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
             require(facing in range(4) and anim_kind in range(5) and pace in range(3) and sh0!=eh0, sp_label)
             if actor:
                 require(actor in cast_meta, f"{key}: unknown actor {actor}")
-                require((sx,sy) in seen, f"{key}: blocked actor {actor}")
+                # Whoever serves stands behind a counter and is spoken to across it, as in cw_counter.
+                served = not patrol and any((sx-dx*far+dy*off, sy-dy*far+dx*off) in seen and
+                    not any((sx-dx*k+dy*off, sy-dy*k+dx*off) in walk for k in range(1, far))
+                    for dx, dy in ((0,1),(0,-1),(1,0),(-1,0)) for far in (2,3) for off in range(-2,3))
+                require((sx,sy) in seen or served, f"{key}: blocked actor {actor}")
+                days = r["spot_days"].get(i) or 127
                 for hour in range(24):
                     active = sh0 <= hour < eh0 if sh0 < eh0 else hour >= sh0 or hour < eh0
-                    if active:
-                        slot = (sx,sy,hour)
-                        require(slot not in occupied, f"{key}: {actor} overlaps {occupied.get(slot)} at {slot}")
-                        occupied[slot] = actor
+                    for day in range(7) if active else ():
+                        if days >> day & 1:
+                            slot = (sx,sy,hour,day)
+                            require(slot not in occupied, f"{key}: {actor} overlaps {occupied.get(slot)} at {slot}")
+                            occupied[slot] = actor
                 count = cast_meta[actor][2]
                 require(count >= (1,4,6,2,6)[anim_kind], f"{actor}: missing frames")
                 require(bool(patrol) == (anim_kind in (2,4)) and len(patrol)!=1, actor)
@@ -399,27 +516,55 @@ def validate_cw05(rooms: list[dict], data: dict, cast_meta: dict):
         require(bdir in range(4) and (tx, ty) in walk_by_key[rk], f"Bus stop {rk} landing ({tx},{ty}) blocked")
         require(1 <= stop["mins"] <= 60 and 1 <= stop["line"] <= 255, f"Invalid bus stop timing {rk}")
 
-    bus_rooms = [s["room"] for s in bus_stops]
-    reached, rq = set(), [rooms[0]["key"]]
+    land = lambda key: by_key[key].get("region", "br")
+    ports = airports()
+    require(len(ports) <= CW_AIRPORTS and len({land(a["to"]) for a in ports}) == len(ports), "One airport for each country")
+    for a in ports:
+        require(tuple(a["arrival"][:2]) in walk_by_key[a["to"]] and a["arrival"][2] in range(4), f"{a['to']}: arrival blocked")
+    # The first room and whatever a flight leads to: countries hang together on their own.
+    reached, rq = set(), [rooms[0]["key"], *(a["to"] for a in ports)]
     while rq:
         rk = rq.pop()
         if rk in reached:
             continue
         reached.add(rk)
+        rq += [dest for side, dest in by_key[rk].get("near", {}).items() if seam(by_key, rk, side)]
         for _, _, _, _, dest, tx, ty, _ in by_key[rk]["doors"]:
+            if dest == SKY:
+                continue
+            require(land(rk) == land(dest), f"{rk}->{dest}: only the plane joins two countries")
             require((tx, ty) in walk_by_key[dest], f"{rk}->{dest}: landing ({tx},{ty}) blocked!")
-            require(any(d[4] == rk for d in by_key[dest]["doors"]), f"{rk}->{dest}: missing return door!")
+            require(by_key[rk].get("shared") or by_key[dest].get("shared") or any(d[4] == rk for d in by_key[dest]["doors"]), f"{rk}->{dest}: missing return door!")
             rq.append(dest)
         if rk in bus_by_room:
-            for dest in bus_rooms:
-                if dest not in reached:
-                    rq.append(dest)
+            rq += [s["room"] for s in bus_stops if s["room"] not in reached and land(s["room"]) == land(rk)]
     require(reached == set(by_key), f"Unreachable rooms: {set(by_key) - reached}")
+
+
+def check_near(by_key):
+    """Sections of one land: the engine draws them side by side and lets everybody walk on."""
+    for key, r in by_key.items():
+        near = r.get("near", {})
+        for side, to in near.items():
+            where = f"{key} {side}: "
+            require(side in SIDES and to in by_key and to != key, where+f"unknown section {to}")
+            require(by_key[to].get("near", {}).get(SIDES[SIDES.index(side) ^ 1]) == key, where+f"{to} does not lead back")
+            for k in (key, to):
+                require(not by_key[k]["indoor"] and (by_key[k]["w"], by_key[k]["h"]) == (CW_MAX_COLS*32, CW_MAX_ROWS*32) and by_key[k]["bg"].width > CW_MAX_COLS*32,
+                        where+f"{k} is not a slanted street of {CW_MAX_COLS}x{CW_MAX_ROWS}")
+            dx, dy = STEP[side]
+            on = lambda x, y: x == (CW_MAX_COLS-1)*(dx > 0) if dx else y == (CW_MAX_ROWS-1)*(dy > 0)
+            for x, y, w, h, dest, *_ in r["doors"]:
+                require(not any(on(x+i, y+j) for i in range(w) for j in range(h)), where+f"the door to {dest} is on a joined side")
+        for a, b in ((a, b) for a in "SN" for b in "EW" if a in near and b in near):
+            # Around a corner both ways lead to the same section, or the picture would depend on where you come from.
+            ends = [by_key[near[one]].get("near", {}).get(two) for one, two in ((a, b), (b, a))]
+            require(ends[0] == ends[1], f"{key} {a}{b}: the corner leads to {ends[0]} one way and to {ends[1]} the other")
 
 
 def indexed(im, transparent=True, slots=256):
     """A local indexed RGB565 palette followed by one byte per pixel."""
-    q = im.convert("RGB").quantize(colors=slots - 1, dither=Image.Dither.NONE)
+    q = im.convert("RGB").quantize(colors=slots - 1, dither=Image.Dither.NONE, kmeans=1)
     colors = bytes(q.getpalette()).ljust((slots - 1) * 3, b"\0")[:(slots - 1) * 3]
     palette = b"\0\0" + pixels_rgb565(Image.frombytes("RGB", (slots - 1, 1), colors), opaque=True)
     ids = q.convert("P").tobytes().translate(bytes(range(1, slots)) + b"\0" * (257 - slots))
@@ -428,6 +573,27 @@ def indexed(im, transparent=True, slots=256):
         pixels.paste(0, (0, 0, *im.size), im.getchannel("A").point(lambda a: 255 if a < 128 else 0))
         ids = pixels.tobytes()
     return palette + ids
+
+
+RUN = re.compile(rb"\0{1,128}|(.)\1{2,127}", re.S)
+
+
+def packed(ids, w):
+    """Rows of colour numbers for cw_row() in the engine: a length and its colours, or 128 plus a length and one colour.
+    Clear pixels always travel as a run."""
+    out = bytearray()
+    for at in range(0, len(ids), w):
+        row, i = ids[at:at+w], 0
+        for run in [*RUN.finditer(row), None]:
+            end = run.start() if run else w
+            for j in range(i, end, 128):
+                plain = row[j:min(end, j+128)]
+                out.append(len(plain)-1)
+                out += plain
+            if run:
+                i = run.end()
+                out += bytes((127+i-end, row[end]))
+    return bytes(out)
 
 
 def indexed4(im):
@@ -440,7 +606,7 @@ def indexed4(im):
 
 def terrain(im):
     import hashlib, inspect, PIL
-    version = PIL.__version__ + str(im.size) + "".join(inspect.getsource(f) for f in (pixels_rgb565,indexed,_terrain))
+    version = PIL.__version__ + str(im.size) + "".join(inspect.getsource(f) for f in (pixels_rgb565,indexed,packed,_terrain))
     key = hashlib.sha256(version.encode()+im.convert("RGB").tobytes()).hexdigest()
     path = ROOT.parent/"build/world-cache"/key
     if path.is_file():
@@ -455,17 +621,21 @@ def terrain(im):
 def _terrain(im):
     raw = indexed(im, False)
     pixels = Image.frombytes("L",im.size,raw[512:])
-    tiles, refs = {}, bytearray()
+    tiles, cells, data = {}, bytearray(), bytearray()
+    start = 512 + 4*(im.width//32)*(im.height//32)
     for y in range(0,im.height,32):
         for x in range(0,im.width,32):
             block = pixels.crop((x,y,x+32,y+32)).tobytes()
-            refs.extend(struct.pack("<H", tiles.setdefault(block,len(tiles))))
-    return raw[:512] + refs + b"".join(tiles)
+            if block not in tiles:
+                tiles[block] = start + len(data)
+                data += packed(block, 32)
+            cells += struct.pack("<I", tiles[block])
+    return raw[:512] + cells + data + b"\0"*(len(data) % 2)
 
 
 def episode(rooms=None):
     from missions import expand
-    from composer import residents
+    from composer import residents, sights
     data, lock = read("sabado.json"), read("ids.json")
     for name, person in residents():
         key = "npc_"+name
@@ -477,6 +647,9 @@ def episode(rooms=None):
     for key,node in data["nodes"].items():
         data["nodes"][key]=render(node,data.get("bindings",{}))
     expand(data, rooms if rooms is not None else compose_all_rooms(),lock["milestones"])
+    tales.install(data["nodes"], data["games"])
+    crowds.install(data["nodes"])
+    data["nodes"].update(sights())
     # Merge generated records into published slots, with new content at the end.
     for field in ("nodes","milestones"):
         entries = data[field]
@@ -488,6 +661,8 @@ def episode(rooms=None):
 
 def compile_world(data=None, direction=None, music=None) -> bytes:
     rooms = compose_all_rooms()
+    faults = town.audit(rooms)
+    require(not faults, "The town does not join:\n"+"\n".join(faults))
     data = data or episode(rooms)
     direction = direction or read("direction.json")
     music = music or read("music.json")
@@ -505,6 +680,8 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     casebook = social.cases(rooms, CW_ROOMS)
     node_keys = list(data["nodes"].keys())
     game_keys = list(data["games"].keys())
+    titles = playable(rooms, data["games"])
+    require(titles[:len(game_keys)] == list(data["games"].values()), "Two names for one game")
     milestones = data.get("milestones",{})
     flags = list(milestones)
     require(len(flags)<=15,"At most 15 persistent milestones")
@@ -518,18 +695,17 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             chain.add(key)
             key = data["nodes"][key]["otherwise"]
 
-    strings = bytearray(b"\0\0")
+    strings = bytearray(8)
     str_cache: dict[str, bytes] = {}
 
     def string(s: str) -> bytes:
         require(s.strip() and "\0" not in s, f"Bad string {s!r}")
         if s not in str_cache:
-            if len(strings) & 1:
-                strings.append(0)
+            strings.extend(bytes(-len(strings) % 16))
             off = len(strings)
             strings.extend(s.encode("utf8") + b"\0")
-            require(len(strings) <= CW_STRINGS, f"String overflow {len(strings)}")
-            str_cache[s] = struct.pack("<H", off >> 1)
+            require(len(strings) <= CW_STRINGS-4096, f"String overflow {len(strings)}")  # The last page is for text made up while playing.
+            str_cache[s] = struct.pack("<H", off >> 4)
         return str_cache[s]
 
     def pair(pt: str, en: str) -> bytes:
@@ -541,22 +717,24 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
 
     spr_blob = b"".join(indexed4(im) for im in sprites)
     port_blob = b"".join(indexed(im, True, 64) for im in portraits)
-    car_blob = fixed(b"".join(indexed(im, True, 64) for im in cars), CW_CARS * (128 + CW_CAR_H * CW_CAR_W))
+    car_blob = car_table(cars)
 
     t = tuning()
     pack_size = (
         len(car_blob)
         + CW_ROOMS * ROOM_META_SIZE
         + CW_NODES * NODE_STRUCT_SIZE
-        + CW_GAMES * 2
-        + 8
+        + CW_TITLES * 2
+        + 10
         + 4 * 2 * 4 + 15 * 5 + 1
-        + 4 + 8 * 6 + 4 * 388
-        + 12
+        + 4 + 8 * 6 + len(scores.SONGS) * scores.SIZE + 4
+        + len(CW_REELS) * 8 + 4
         + CW_STRINGS + 8 + CW_ROOMS*4 + 256*8 + 256*14 + 4 + 32 + 256*6 + 4 + CW_BUS_STOPS * 16 + 8 + 20 + 8
+        + CW_ROOMS * (CW_DOORS+4) * 2 + tales.TALES * tales.TALE + tales.TALK * 16 + 12 + FLIGHT_SIZE
     )
-    tail_offset = 12 + pack_size
-    tail_chunks: list[bytes] = []
+    # Pictures are drawn where they lie in the mapped file, and the processor reads whole words only from multiples of four.
+    tail_chunks: list[bytes] = [bytes(-(12 + pack_size) % 4)]
+    tail_offset = 12 + pack_size + len(tail_chunks[0])
     meta_records = bytearray()
 
     # Precompute outdoor wind propagation delay and indoor->parent_street mapping for all rooms
@@ -564,8 +742,8 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     wind_delay = {rooms[0]["key"]: 0}
     wq = [rooms[0]["key"]]
     for rk in wq:
-        for _, _, _, _, dest, *_ in by_key_r[rk]["doors"]:
-            if not by_key_r[dest]["indoor"] and dest not in wind_delay:
+        for dest in [d[4] for d in by_key_r[rk]["doors"]] + list(by_key_r[rk].get("near", {}).values()):
+            if dest != SKY and not by_key_r[dest]["indoor"] and dest not in wind_delay:
                 wind_delay[dest] = min(254, wind_delay[rk] + 1)
                 wq.append(dest)
 
@@ -573,6 +751,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         map_off = tail_offset
         tail_offset += MAP_STRUCT_SIZE
         bg_bytes = terrain(r["bg"])
+        bg_bytes += bytes(-len(bg_bytes) % 4)
         bg_off = tail_offset
         bg_crc = zlib.crc32(bg_bytes)
         tail_offset += len(bg_bytes)
@@ -581,17 +760,21 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         ov_headers = bytearray()
         offsets = {}
         for ov in r["overlays"]:
-            key = id(ov["image"])
+            key = ov["image"].tobytes(), ov["w"]
             if key not in offsets:
                 offsets[key] = len(ov_buf)
-                ov_buf.extend(indexed(ov["image"]))
+                raw = indexed(ov["image"])
+                ov_buf.extend(raw[:512] + packed(raw[512:], ov["w"]))
                 if len(ov_buf) % 2:
                     ov_buf.append(0)
             local_off = offsets[key]
             ov_headers.extend(struct.pack("<HHHHHBBI",
                                           ov["x"], ov["y"], ov["w"], ov["h"],
                                           ov["sort_y"], ov["sway"], ov["always_over"], local_off))
-        require(len(bg_bytes)+len(ov_buf) <= 960000, f"{r['key']}: room exceeds shared reel arena")
+        ov_buf.extend(bytes(-len(ov_buf) % 4))
+        panes = b"".join(r.get("panes", ()))
+        ov_buf.extend(panes)
+
         ov_off = tail_offset
         ov_crc = zlib.crc32(ov_buf) if ov_buf else 0
         tail_offset += len(ov_buf)
@@ -607,15 +790,11 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                 floor_bytes[tile] |= bits
         doors_blob = bytearray()
         for dx, dy, dw, dh, dest, tx, ty, exit_dir in r["doors"]:
-            doors_blob.extend(struct.pack("<8B", dx, dy, dw, dh, room_keys.index(dest), tx, ty, exit_dir))
+            doors_blob.extend(struct.pack("<4BH4B", dx, dy, dw, dh, NOWHERE if dest == SKY else room_keys.index(dest), tx, ty, exit_dir, 0))
 
         spots_blob = bytearray()
-        for sx, sy, sw, sh, actor, anim_kind, facing, patrol, sp_label, refs, pace, sh0, eh0 in r["spots"]:
-            if actor:
-                sbase, pid, frames = cast_meta[actor]
-                solid = 1 if not patrol else 0
-            else:
-                sbase, pid, solid, frames = 0, 0, 0, 0
+        for i, (sx, sy, sw, sh, actor, anim_kind, facing, patrol, sp_label, refs, pace, sh0, eh0) in enumerate(r["spots"]):
+            sbase, pid, frames = cast_meta[actor] if actor else (0, 0, 0)
             plen = min(len(patrol), 6)
             pxs = [patrol[i][0] if i < plen else 0 for i in range(6)]
             pys = [patrol[i][1] if i < plen else 0 for i in range(6)]
@@ -623,7 +802,7 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
             spots_blob.extend(struct.pack("<4B4B4B4B6B6B",
                                           sx, sy, sw, sh,
                                           sbase, anim_kind, pid, facing,
-                                          plen, 42, solid, pace,
+                                          plen, 42, r["spot_days"].get(i, 0), pace,
                                           sh0, eh0, frames, identities.get(actor,0),
                                           *pxs, *pys))
             spots_blob.extend(label(sp_label))
@@ -640,22 +819,28 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         for lx, ly, lr in r.get("lamps", []):
             lamps_blob.extend(struct.pack("<HHB", lx, ly, lr))
 
+        rivers_blob = b"".join(bytes([*g[1:5], 1 + (g[0] == "river_parnaiba")]) for g in r.get("ground", []) if g[0].startswith("river_"))
+        cabinets_blob = b"".join(bytes([x//5, y//5, titles.index(game)+1]) for x, y, game in r["cabinets"])
         effects, rain_start, rain_end = weather.encode(r)
-        if any(g[0] in ("river_poti", "river_parnaiba") for g in r.get("ground", [])):
+        if any(g[0].startswith("river_") for g in r.get("ground", [])):
             effects |= 128
         slip_stage, slip_x, slip_y = r.get("slip", (0, 0, 0))
         rec = (
             pair(r["pt"], r["en"])
             + struct.pack("<HH4BIIIII",
-                          r["w"], r["h"], cols, rows, r["indoor"], effects,
+                          *r["bg"].size, cols, rows, r["indoor"], effects,
                           bg_off, bg_crc, ov_off, len(ov_buf), ov_crc)
             + struct.pack("<4BHH", len(r["overlays"]), slip_stage, rain_start, rain_end, slip_x, slip_y)
             + bytes(floor_bytes)
-            + fixed(bytes(doors_blob), CW_DOORS * 8)
+            + fixed(bytes(doors_blob), CW_DOORS * 10)
             + fixed(bytes(spots_blob), CW_SPOTS * 40)
             + fixed(bytes(ov_headers), CW_OVERLAYS * 16)
             + fixed(bytes(lanes_blob), CW_LANES * 8)
             + fixed(bytes(lamps_blob), CW_LAMPS * 5)
+            + fixed(rivers_blob, 4 * 5)
+            + fixed(cabinets_blob, CW_CABINETS * 3)
+            + struct.pack("<4H", *(room_keys.index(r["near"][side])+1 if side in r.get("near", ()) else 0 for side in SIDES))
+            + struct.pack("<I", len(panes))
         )
         require(len(rec) == MAP_STRUCT_SIZE, f"Map struct size {len(rec)} != {MAP_STRUCT_SIZE}")
         map_crc = zlib.crc32(rec)
@@ -666,12 +851,12 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         parent_idx = room_keys.index(r["key"])
         if r["indoor"]:
             for _, _, _, _, dest, *_ in r["doors"]:
-                if not by_key_r[dest]["indoor"]:
+                if dest != SKY and not by_key_r[dest]["indoor"]:
                     parent_idx = room_keys.index(dest)
                     break
         wdel = wind_delay.get(r["key"], 255)
         meta_records.extend(
-            struct.pack("<4B", r["indoor"], parent_idx, wdel, 0)
+            struct.pack("<4BH", {"home": 2, "shop": 3}[r["shared"]] if "shared" in r else r["indoor"], wdel, REGIONS.index(r.get("region", "br")), 0, parent_idx)
             + pair(r["pt"], r["en"])
             + struct.pack("<II", map_off, map_crc)
         )
@@ -696,9 +881,16 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
                 action, dest = 13, 0
             elif target == "@metro":
                 action, dest = 14, 0
+            elif target == "@flight":
+                action, dest = 21, 0
             elif target.startswith("@badge"):
                 action,dest=19,int(target[6:])
                 require(0<=dest<20,nk)
+            elif target.startswith("@tale:"):
+                _, slot, pick, reply = target.split(":")
+                opts.extend(pair(pt, en) + struct.pack("<4BH", 20, int(pick), int(slot), 0,
+                                                       node_keys.index(reply)+1 if reply else 0))
+                continue
             elif target == "@mk":
                 action, dest = 15, 0
             elif target == "@chronicle":
@@ -734,20 +926,24 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         else:
             bits = flag(condition)
         fallback = node_keys.index(n["otherwise"]) + 1 if condition else 0
-        logic = struct.pack("<4BH", bits & 255, flag(n.get("grant")) | (128 if n.get("any_of") else 0), bits >> 8, 0, fallback)
-        node_records.extend(label(n["who"]) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 10) + logic)
+        logic = struct.pack("<4BH", bits & 255, flag(n.get("grant")) | (128 if n.get("any_of") else 0), bits >> 8, n.get("tale", 0), fallback)
+        node_records.extend((label(n["who"]) if n["who"] else bytes(4)) + pair(n["pt"], n["en"]) + fixed(bytes(opts), 2 * 10) + logic)
 
-    games_blob = b"".join(string(data["games"][gk]) for gk in game_keys)
+    games_blob = b"".join(string(title) for title in titles)
 
-    insert_img = Image.open(ROOT / "assets" / direction["assets"]["insert"]["file"]).convert("RGBA")
-    cut_blob = bytearray()
-    for i in range(4):
-        fr = crop_grid(insert_img, 2, i).resize((400, 300), Image.Resampling.LANCZOS)
-        cut_blob.extend(pixels_rgb565(fr, opaque=True))
-    cut_off = tail_offset
-    cut_crc = zlib.crc32(cut_blob)
-    tail_chunks.append(bytes(cut_blob))
-    tail_offset += len(cut_blob)
+    reels = direction["insert"]["reels"]
+    require(tuple(reels) == CW_REELS, "One insert reel per console, in order")
+    cut_offs, cut_crcs = [], []
+    for name in CW_REELS:
+        insert_img = Image.open(ROOT / "assets" / reels[name]).convert("RGBA")
+        cut_blob = bytearray()
+        for i in range(4):
+            fr = crop_grid(insert_img, 2, i).resize((400, 300), Image.Resampling.LANCZOS)
+            cut_blob.extend(pixels_rgb565(fr, opaque=True))
+        cut_offs.append(tail_offset)
+        cut_crcs.append(zlib.crc32(cut_blob))
+        tail_chunks.append(bytes(cut_blob))
+        tail_offset += len(cut_blob)
 
     hist_path = ROOT / "assets" / "history" / "consoles_pov.png"
     if hist_path.is_file():
@@ -807,22 +1003,31 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
     bus_blob = bytearray()
     for stop in bus_stops:
         tx, ty, bdir = stop["arrival"]
-        bus_blob.extend(struct.pack("<8B", room_keys.index(stop["room"]), tx, ty, bdir,
-                                    stop["mins"], stop["line"], 0, 0))
+        bus_blob.extend(struct.pack("<H6B", room_keys.index(stop["room"]), tx, ty, bdir,
+                                    stop["mins"], stop["line"], 0))
         bus_blob.extend(pair(stop["pt"], stop["en"]))
         bus_blob.extend(pair(stop["desc_pt"], stop["desc_en"]))
 
+    tale_blob = tales.tale_table(rooms, node_keys, pair, identities, game_keys, direction["clock"]["ticks_per_minute"])
+    talk_blob = tales.talk_table(node_keys, identities)
+    folk_blob = crowds.folk(rooms, identities, game_keys, pair)
+    folk_ref = struct.pack("<III", tail_offset, len(folk_blob), zlib.crc32(folk_blob))
+    tail_chunks.append(folk_blob)
+    tail_offset += len(folk_blob)
+    pad = bytes(-tail_offset % 4)
+    air, art = flight(rooms, pair, tail_offset+len(pad))
+    tail_chunks.append(pad+art)
     pack = (
         car_blob
         + fixed(bytes(meta_records), CW_ROOMS * ROOM_META_SIZE)
         + fixed(bytes(node_records), CW_NODES * NODE_STRUCT_SIZE)
-        + fixed(games_blob, CW_GAMES * 2)
-        + struct.pack("<IBBBB", edition, len(rooms), spawn_x, spawn_y, spawn_dir)
+        + fixed(games_blob, CW_TITLES * 2)
+        + struct.pack("<IH4B", edition, len(rooms), spawn_x, spawn_y, spawn_dir, 0)
         + journal_blob + hints
-        + soundtrack(direction["clock"], music)
-        + struct.pack("<II4B", cut_off, cut_crc, *holds)
+        + daylight(direction["clock"]) + scores.table(music, identities)
+        + struct.pack(f"<{2*len(CW_REELS)}I4B", *cut_offs, *cut_crcs, *holds)
         + fixed(bytes(strings), CW_STRINGS)
-        + bytes([t["walk_frames"],t["run_frames"],t["bike_frames"],t["gait_frames"],
+        + bytes([t["walk_frames"],t["run_frames"],t["bike_frames"],t["gait_px"],
                  int(t["bike_enabled"]) | (int(t["shadows"]) << 1),*t["npc_frames"]])
         + casebook + social.profiles(data["nodes"]) + social.brains(node_keys) + bytes([len(flags),t.get("input_buffer",24),5,2]) + fixed(rental_data,32)
         + social.invitations(game_keys,games,node_keys)
@@ -831,8 +1036,15 @@ def compile_world(data=None, direction=None, music=None) -> bytes:
         + struct.pack("<II", hist_off, hist_crc)
         + struct.pack("<IIHHII", spr_off, spr_crc, len(sprites), len(portraits), port_off, port_crc)
         + struct.pack("<II", play_off, play_crc)
+        # The guide never plans a way through a shared home: the engine writes its only exit when someone comes in.
+        # Nor over a joined side where nobody can step across.
+        + fixed(b"".join(fixed(struct.pack(f"<{len(r['doors'])}H", *(0 if d[4] == SKY or "shared" in r or "shared" in by_key_r[d[4]] else room_keys.index(d[4]) + 1 for d in r["doors"])), CW_DOORS * 2) +
+                         struct.pack("<4H", *(room_keys.index(r["near"][side])+1 if side in r.get("near", ()) and seam(by_key_r, r["key"], side) else 0 for side in SIDES)) for r in rooms),
+                CW_ROOMS * (CW_DOORS+4) * 2)
+        + tale_blob + talk_blob + folk_ref + air
     )
     require(len(pack) == pack_size, f"Pack size mismatch {len(pack)} != {pack_size}")
+    print(f"text {len(strings)} of {CW_STRINGS} bytes, dialogue {len(data['nodes'])} of {CW_NODES}")
     header = struct.pack("<4sII", b"CW05", len(pack), zlib.crc32(pack))
     return header + pack + b"".join(tail_chunks)
 

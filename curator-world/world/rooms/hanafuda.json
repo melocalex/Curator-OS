@@ -25,37 +25,20 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "kyoto_cartas",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 12,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "hanafuda_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_hanafuda",
@@ -70,6 +53,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 12,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "hanafuda_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

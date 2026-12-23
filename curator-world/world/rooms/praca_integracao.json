@@ -4,12 +4,12 @@
   "en": "Integration Square · Parque Piauí",
   "indoor": 0,
   "w": 1280,
-  "h": 768,
+  "h": 960,
   "bounds": [
     0,
     9,
     40,
-    12
+    20
   ],
   "ground": [
     [
@@ -17,7 +17,7 @@
       0,
       0,
       40,
-      24
+      30
     ],
     [
       "sky",
@@ -27,31 +27,94 @@
       7
     ],
     [
-      "plaza",
-      8,
-      8,
-      22,
-      5
-    ],
-    [
       "road",
       0,
       13,
       40,
-      4
+      5
+    ],
+    [
+      "road",
+      2,
+      17,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      17,
+      4,
+      11
+    ],
+    [
+      "road",
+      2,
+      25,
+      36,
+      3
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
+      5
+    ],
+    [
+      "cross",
+      2,
+      21,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      21,
+      4,
+      2
+    ],
+    [
+      "cross",
+      19,
+      25,
+      2,
+      3
+    ],
+    [
+      "plaza",
+      6,
+      18,
+      28,
+      7
+    ],
+    [
+      "estacionamento",
+      10,
+      22,
+      18,
+      3
+    ],
+    [
+      "garden",
+      7,
+      19,
+      3,
+      4
+    ],
+    [
+      "garden",
+      30,
+      19,
+      3,
       4
     ]
   ],
@@ -83,18 +146,18 @@
     },
     {
       "prop_id": "faveira_tree",
-      "x": 14,
-      "y": 11
+      "x": 7,
+      "y": 21
     },
     {
       "prop_id": "bench_blue",
-      "x": 12,
-      "y": 12
+      "x": 13,
+      "y": 19
     },
     {
       "prop_id": "bench_blue",
-      "x": 20,
-      "y": 12
+      "x": 24,
+      "y": 19
     },
     {
       "prop_id": "streetlamp",
@@ -107,33 +170,48 @@
       "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 2,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
+      "prop_id": "uno",
       "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 30,
+      "y": 21
+    },
+    {
+      "prop_id": "carro_onibus_l",
+      "x": 11,
       "y": 23
     },
     {
-      "prop_id": "varanda",
-      "x": 25,
+      "prop_id": "carro_onibus_l",
+      "x": 20,
       "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 20
     }
   ],
   "doors": [
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "av_wall_ferraz",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     },
@@ -142,12 +220,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "patio_escola",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     }
@@ -165,7 +243,7 @@
     },
     {
       "x": 18,
-      "y": 11,
+      "y": 20,
       "actor": "geraldo",
       "motion": "idle",
       "facing": 0,
@@ -196,15 +274,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

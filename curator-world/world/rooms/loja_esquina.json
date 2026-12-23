@@ -1,0 +1,45 @@
+{
+  "key": "loja_esquina",
+  "pt": "Loja da Esquina",
+  "en": "Corner Store",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "shop",
+  "region": "us",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_loja_esquina",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

@@ -31,31 +31,14 @@
       ],
       "to": "osaka_den",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "banca_desk_radio",
-      "x": 2,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "taito_2f_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_taito_2f",
@@ -70,6 +53,38 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 18,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "taito_2f_pista"
+      ]
     }
+  ],
+  "region": "jp",
+  "arcade": [
+    "snes_r_type_iii",
+    "snes_raiden_trad",
+    "sega_truxton",
+    "nes_1943_the_battle_of_midway",
+    "sega_mercs",
+    "nes_commando",
+    "nes_legendary_wings",
+    "nes_section_z",
+    "sega_forgotten_worlds",
+    "sega_strider",
+    "sega_ghouls_n_ghosts",
+    "nes_toki",
+    "nes_snow_brothers",
+    "SMS_shinobi",
+    "sega_rolling_thunder_2",
+    "sega_eswat_city_under_siege",
+    "snes_alien_vs_predator",
+    "snes_captain_commando",
+    "snes_knights_of_the_round"
   ]
 }

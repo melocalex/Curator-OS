@@ -46,7 +46,7 @@
     },
     {
       "prop_id": "pizzaria_mesa_96",
-      "x": 2,
+      "x": 5,
       "y": 11,
       "interaction": {
         "label": "Mesa do Gol · Futebol 96 / Soccer Table",
@@ -59,16 +59,11 @@
       "prop_id": "pizzaria_mesa_96",
       "x": 14,
       "y": 11
-    },
-    {
-      "prop_id": "quadro",
-      "x": 15,
-      "y": 7
     }
   ],
   "spots": [
     {
-      "x": 9,
+      "x": 10,
       "y": 6,
       "actor": "padaria_atendente",
       "label": "Seu Chico",

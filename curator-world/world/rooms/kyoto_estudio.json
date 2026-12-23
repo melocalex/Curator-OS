@@ -31,23 +31,9 @@
       ],
       "to": "kyoto_santuario",
       "arrival": [
-        6,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
+        7,
         9,
-        2,
-        1
-      ],
-      "to": "kyoto_cartas",
-      "arrival": [
-        14,
-        21,
-        1
+        0
       ]
     }
   ],
@@ -63,5 +49,6 @@
         "jp_kyoto_chrono"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

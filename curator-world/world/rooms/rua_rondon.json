@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -90,12 +90,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "antonieta",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
@@ -108,21 +108,21 @@
       ],
       "to": "av_walfrido",
       "arrival": [
-        20,
-        21,
+        18,
+        19,
         1
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "bela_vista",
       "arrival": [
-        20,
+        18,
         8,
         0
       ]
@@ -132,25 +132,25 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "igreja_parque",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15
@@ -189,36 +189,6 @@
       "y": 8
     },
     {
-      "prop_id": "vizinho",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "ocre",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 29,
-      "y": 23
-    },
-    {
-      "prop_id": "player_house",
-      "x": 35,
-      "y": 23
-    },
-    {
       "prop_id": "bike",
       "x": 26,
       "y": 10
@@ -251,18 +221,23 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 36,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 13,
+      "y": 12
     }
   ],
   "spots": [
     {
-      "x": 15,
-      "y": 19,
+      "x": 30,
+      "y": 9,
       "w": 3,
       "h": 1,
       "actor": "",

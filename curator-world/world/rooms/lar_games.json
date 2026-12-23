@@ -1,0 +1,45 @@
+{
+  "key": "lar_games",
+  "pt": "Casa",
+  "en": "House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "br",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_lar_games",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        7,
+        14,
+        6,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        5,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

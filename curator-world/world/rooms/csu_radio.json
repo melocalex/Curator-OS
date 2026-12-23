@@ -31,8 +31,8 @@
       ],
       "to": "csu_fundos",
       "arrival": [
-        10,
-        10,
+        13,
+        9,
         0
       ]
     }
@@ -54,6 +54,21 @@
       "prop_id": "farmacia_planta_vaso",
       "x": 2,
       "y": 12
+    },
+    {
+      "prop_id": "video",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "prop_id": "phone",
+      "x": 16,
+      "y": 11
+    },
+    {
+      "prop_id": "sofa",
+      "x": 12,
+      "y": 11
     }
   ],
   "spots": [

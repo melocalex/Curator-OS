@@ -1,0 +1,45 @@
+{
+  "key": "lar_cozinha",
+  "pt": "Casa",
+  "en": "House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "br",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_lar_cozinha",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        14,
+        4,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        5,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

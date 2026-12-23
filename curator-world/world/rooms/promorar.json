@@ -39,69 +39,69 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       20,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       31,
       13,
       2,
-      4
+      5
     ]
   ],
   "doors": [
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "saci",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     },
     {
       "area": [
         0,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "fabrica_brahma",
       "arrival": [
-        37,
-        15,
+        38,
+        9,
         3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 31
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 31
@@ -135,39 +135,9 @@
       "y": 8
     },
     {
-      "prop_id": "azulejos",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 11,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 18,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 30,
-      "y": 23
-    },
-    {
       "prop_id": "frutas",
-      "x": 6,
-      "y": 20,
+      "x": 11,
+      "y": 19,
       "interaction": {
         "label": "Feira do Promorar / Promorar Market",
         "nodes": [
@@ -178,11 +148,11 @@
     {
       "prop_id": "azul_feira",
       "x": 25,
-      "y": 20
+      "y": 19
     },
     {
       "prop_id": "bench_blue",
-      "x": 14,
+      "x": 17,
       "y": 19
     },
     {
@@ -203,12 +173,22 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 35,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
     }
   ],
   "spots": [

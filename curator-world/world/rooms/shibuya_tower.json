@@ -24,30 +24,16 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "shibuya_97",
       "arrival": [
         14,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
         9,
-        2,
-        1
-      ],
-      "to": "center_gai",
-      "arrival": [
-        14,
-        21,
-        1
+        0
       ]
     }
   ],
@@ -63,5 +49,6 @@
         "jp_shibuya_spy"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

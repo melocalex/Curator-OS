@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "q30",
@@ -39,22 +39,6 @@
   ],
   "lanes": [],
   "objects": [
-    {
-      "prop_id": "banca_desk_radio",
-      "x": 7,
-      "y": 7,
-      "interaction": {
-        "label": "Bicicletaria / Bicycle workshop",
-        "nodes": [
-          "q30"
-        ]
-      }
-    },
-    {
-      "prop_id": "oferta",
-      "x": 13,
-      "y": 7
-    },
     {
       "prop_id": "bike",
       "x": 2,
@@ -78,15 +62,26 @@
       }
     },
     {
-      "prop_id": "fan_table",
-      "x": 16,
-      "y": 7
+      "prop_id": "bike",
+      "x": 3,
+      "y": 12
     },
     {
-      "prop_id": "chest",
-      "x": 2,
-      "y": 7
+      "prop_id": "bike",
+      "x": 15,
+      "y": 12
     }
   ],
-  "spots": []
+  "spots": [
+    {
+      "x": 5,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "label": "Bicicletaria / Bicycle workshop",
+      "nodes": [
+        "q30"
+      ]
+    }
+  ]
 }

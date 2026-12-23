@@ -1,0 +1,316 @@
+{
+  "key": "chicago_parque",
+  "pt": "Chicago · Parque da esquina",
+  "en": "Chicago · Corner park",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "us",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      26,
+      12,
+      14,
+      5
+    ],
+    [
+      "road",
+      26,
+      9,
+      4,
+      4
+    ],
+    [
+      "cross",
+      33,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      26,
+      11,
+      4,
+      1
+    ],
+    [
+      "grass",
+      0,
+      12,
+      25,
+      18
+    ],
+    [
+      "grass",
+      25,
+      18,
+      15,
+      12
+    ],
+    [
+      "lajeado",
+      0,
+      18,
+      40,
+      2
+    ],
+    [
+      "lajeado",
+      12,
+      12,
+      2,
+      18
+    ],
+    [
+      "areia",
+      3,
+      22,
+      6,
+      5
+    ],
+    [
+      "quadra",
+      27,
+      21,
+      11,
+      8
+    ],
+    [
+      "lajeado",
+      23,
+      18,
+      2,
+      12
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        25,
+        9,
+        6,
+        1
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        25,
+        28,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_c",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_f",
+      "x": 20,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 22,
+      "y": 21
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 39,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 27
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 1,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 15
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 16,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 16,
+      "y": 24
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 1,
+      "y": 29
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 17,
+      "y": 29
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 4,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 29,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 35,
+      "y": 20
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 22,
+      "y": 16
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 25,
+      "y": 11
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 20,
+      "y": 21,
+      "interaction": {
+        "label": "Cachorro-quente / Hot dogs",
+        "nodes": [
+          "us_parque_lanche"
+        ]
+      }
+    },
+    {
+      "prop_id": "bike",
+      "x": 5,
+      "y": 17
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 6,
+      "y": 25
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 14,
+      "y": 13
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 14,
+      "y": 25
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 25,
+      "y": 17
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 31,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 29,
+      "y": 17
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

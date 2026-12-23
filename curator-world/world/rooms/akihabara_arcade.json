@@ -31,23 +31,9 @@
       ],
       "to": "akihabara",
       "arrival": [
-        23,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
+        15,
         9,
-        2,
-        1
-      ],
-      "to": "osaka_den",
-      "arrival": [
-        14,
-        21,
-        1
+        0
       ]
     }
   ],
@@ -63,5 +49,27 @@
         "jp_taito_94"
       ]
     }
+  ],
+  "region": "jp",
+  "arcade": [
+    "SMS_bubble_bobble",
+    "snes_darius_twin",
+    "nes_elevator_action",
+    "nes_arkanoid",
+    "snes_bust_a_move",
+    "SMS_taito_chase_h_q",
+    "snes_space_invaders",
+    "nes_galaga",
+    "nes_pac_man",
+    "nes_dig_dug",
+    "nes_xevious",
+    "nes_mappy",
+    "SMS_operation_wolf",
+    "snes_street_fighter_ii",
+    "snes_samurai_shodown",
+    "snes_fatal_fury_special",
+    "snes_parodius",
+    "snes_gradius_iii",
+    "snes_final_fight"
   ]
 }

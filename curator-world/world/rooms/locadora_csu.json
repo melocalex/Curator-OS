@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "praca_csu",
@@ -52,7 +52,7 @@
     },
     {
       "prop_id": "ilha",
-      "x": 1,
+      "x": 2,
       "y": 9,
       "interaction": {
         "label": "Fitas Multiplayer / Co-op Shelf",
@@ -74,13 +74,8 @@
     },
     {
       "prop_id": "fan",
-      "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "x": 17,
+      "y": 12
     }
   ],
   "spots": [
@@ -96,13 +91,23 @@
       ]
     },
     {
-      "x": 4,
-      "y": 8,
+      "x": 7,
+      "y": 10,
       "actor": "echo_mercenary",
       "label": "Eco 1997 · Guerreiro / 1997 Echo · Mercenary",
       "nodes": [
         "echo_mercenary_97"
       ]
     }
+  ],
+  "arcade": [
+    "snes_street_fighter_ii",
+    "nes_double_dragon",
+    "sega_outrun",
+    "SMS_shinobi",
+    "nes_1943_the_battle_of_midway",
+    "sega_altered_beast",
+    "sega_ghouls_n_ghosts",
+    "snes_knights_of_the_round"
   ]
 }

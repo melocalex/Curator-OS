@@ -30,45 +30,47 @@
     [
       "road",
       0,
-      14,
+      13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
-      14,
+      13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
-      14,
+      13,
       2,
-      4
+      5
     ],
     [
       "road",
       4,
       9,
       4,
-      6
+      5
     ],
     [
       "cross",
       4,
-      13,
+      12,
       4,
       1
+    ],
+    [
+      "estacionamento",
+      14,
+      9,
+      10,
+      4
     ]
   ],
   "objects": [
-    {
-      "prop_id": "muro_flor",
-      "x": 0,
-      "y": 8
-    },
     {
       "prop_id": "fabrica_brahma_facade",
       "x": 13,
@@ -79,11 +81,6 @@
           "fabrica_brahma_fala"
         ]
       }
-    },
-    {
-      "prop_id": "muro_flor",
-      "x": 28,
-      "y": 8
     },
     {
       "prop_id": "caminhao_brahma",
@@ -109,81 +106,96 @@
     {
       "prop_id": "streetlamp",
       "x": 11,
-      "y": 13
+      "y": 12
     },
     {
       "prop_id": "streetlamp",
       "x": 28,
-      "y": 13
+      "y": 12
     },
     {
       "prop_id": "corsa_96",
-      "x": 24,
+      "x": 22,
       "y": 19,
       "interaction": {
         "label": "Corsa 96 · Av. da Brahma / Drive 96 Corsa",
         "nodes": [
-          "corsa"
+          "corsa_rua"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 15,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
-        4,
+        3,
         9,
-        5,
+        6,
         1
       ],
       "to": "lourival_parente",
       "arrival": [
-        20,
-        20,
+        18,
+        19,
         1
       ]
     },
     {
       "area": [
         0,
-        13,
+        9,
         1,
-        6
+        12
       ],
       "to": "clube_dos_100",
       "arrival": [
-        37,
-        15,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        13,
+        9,
         1,
-        6
+        12
       ],
       "to": "promorar",
       "arrival": [
-        2,
-        14,
+        1,
+        9,
         2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 486,
-      "direction": "right",
-      "speed": 5,
-      "cars": 31
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 540,
-      "direction": "left",
-      "speed": 5,
-      "cars": 15
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
     }
   ],
   "spots": [

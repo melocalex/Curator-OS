@@ -34,10 +34,10 @@ def index():
 
 def sources():
     names = {s["sheet"] for k in ["assets","tiles","cast"] for s in composer.load(k+".json").values()}
-    names.update(s["file"] for s in build.read("direction.json")["assets"].values())
-    names.add("traffic_cars.png")
+    direction = build.read("direction.json")
+    names.update(s["file"] for s in direction["assets"].values())
+    names.update(direction["insert"]["reels"].values())
     names.update("history/"+key+".png" for key in ("playing_pov","consoles_pov") if (ROOT/"assets"/"history"/(key+".png")).is_file())
-    names.add("props/bus_706_traffic.png")
     names.update(p[0] for p in composer.load("portraits.json"))
     indexed={}
     for name in sorted(names):
@@ -46,6 +46,8 @@ def sources():
             key=str(Path(name).with_suffix("")).replace("/","_")
         build.require(key not in indexed, f"Duplicate source {key}")
         indexed[key]=name
+    for folder in ("cidade","chao"):  # Street pictures, one file each, placed by street.py.
+        indexed.update((folder+"_"+p.stem,folder+"/"+p.name) for p in sorted((ROOT/"assets"/folder).glob("*.png")))
     return indexed
 
 
@@ -54,6 +56,8 @@ def jobs(files):
     catalog = composer.load("assets.json")
     cast = composer.load("cast.json")
     for key,name in files.items():
+        if name.startswith(("cidade/","chao/")):  # Painted for the street camera, see art/STYLE.md.
+            continue
         specs = {k:v for k,v in (catalog|cast).items() if v["sheet"]==name}
         materials = {k:v for k,v in composer.load("tiles.json").items() if v["sheet"]==name}
         rules = ("Opaque floor and wall only. Keep the whole walkable area free of props and people."
@@ -118,7 +122,7 @@ def editor():
     for room in rooms:
         w,h = room["w"],room["h"]
         bg = Image.new("RGB",(w,h))
-        composer.tiles(bg,room["ground"],[[1]*(w//32) for _ in range(h//32)])
+        composer.tiles(bg,room["ground"])
         images["@"+room["key"]] = png(bg)
     page = (ROOT/"review.html").read_text()
     obj = json.dumps(dict(rooms=rooms,images=images,catalog=catalog)).replace("<","\\u003c")

@@ -24,38 +24,21 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "electric_sul",
       "arrival": [
-        10,
-        10,
+        9,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "radio_kaikan_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_radio_kaikan",
@@ -70,6 +53,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 6,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "radio_kaikan_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

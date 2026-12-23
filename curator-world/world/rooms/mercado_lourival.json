@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_venda",
+      "floor_mercado_in",
       0,
       0,
       20,
@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -41,8 +41,8 @@
   "objects": [
     {
       "prop_id": "balanca",
-      "x": 8,
-      "y": 7,
+      "x": 9,
+      "y": 8,
       "interaction": {
         "label": "Feira do Lourival / Market Stall",
         "nodes": [
@@ -52,34 +52,54 @@
     },
     {
       "prop_id": "horta",
-      "x": 2,
-      "y": 10
+      "x": 13,
+      "y": 12
     },
     {
       "prop_id": "graos",
-      "x": 14,
-      "y": 10
+      "x": 3,
+      "y": 12
     },
     {
-      "prop_id": "crate",
-      "x": 1,
-      "y": 6
+      "prop_id": "pastel",
+      "x": 3,
+      "y": 8,
+      "interaction": {
+        "label": "Bolo de Goma / Tapioca Cakes",
+        "nodes": [
+          "lourival_iara"
+        ]
+      }
     },
     {
-      "prop_id": "bebidas",
-      "x": 15,
-      "y": 6
+      "prop_id": "sol_feira",
+      "x": 12,
+      "y": 8
     },
     {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
+      "prop_id": "caixas",
+      "x": 6,
+      "y": 12
     },
     {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 14
     }
   ],
-  "spots": []
+  "spots": [
+    {
+      "x": 5,
+      "y": 7,
+      "actor": "iara_tapioca",
+      "label": "Iara · Bolo de Goma / Iara · Tapioca Cakes",
+      "nodes": [
+        "lourival_iara"
+      ],
+      "hours": [
+        6,
+        12
+      ]
+    }
+  ]
 }

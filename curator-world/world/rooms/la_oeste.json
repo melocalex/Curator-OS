@@ -2,116 +2,366 @@
   "key": "la_oeste",
   "pt": "Los Angeles · Entrada Oeste",
   "en": "Los Angeles · West Gate",
-  "w": 960,
-  "h": 768,
+  "w": 1280,
+  "h": 960,
   "indoor": 0,
   "wind": 1,
+  "land": "california",
   "bounds": [
     0,
     9,
-    30,
-    14
+    40,
+    21
   ],
   "ground": [
     [
-      "floor_us_la_e3",
+      "cement",
       0,
       0,
-      30,
-      24
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      5
+    ],
+    [
+      "road",
+      18,
+      16,
+      4,
+      14
+    ],
+    [
+      "cross",
+      5,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      15,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      23,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      34,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      18,
+      28,
+      4,
+      1
+    ],
+    [
+      "grass",
+      0,
+      18,
+      16,
+      12
+    ],
+    [
+      "lajeado",
+      0,
+      22,
+      16,
+      2
+    ],
+    [
+      "lajeado",
+      7,
+      18,
+      2,
+      12
+    ],
+    [
+      "terra",
+      23,
+      24,
+      17,
+      5
     ]
   ],
   "doors": [
     {
       "area": [
-        14,
-        22,
-        2,
-        1
+        0,
+        9,
+        1,
+        21
       ],
-      "to": "la_e3_hall",
+      "to": "la_garagem",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "la_e3_plaza",
       "arrival": [
         1,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        3,
         9,
-        2,
-        1
-      ],
-      "to": "west_hall",
-      "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        10,
-        9,
-        2,
-        1
-      ],
-      "to": "south_hall",
-      "arrival": [
-        9,
-        12,
-        1
+        2
       ]
     },
     {
       "area": [
         17,
-        9,
-        2,
+        29,
+        6,
         1
       ],
-      "to": "la_press",
+      "to": "venice",
       "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_west_hall",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "west_hall",
         9,
         12,
         1
       ]
     },
     {
-      "area": [
-        24,
-        9,
-        2,
-        1
-      ],
-      "to": "garage_valley",
-      "arrival": [
+      "prop_id": "us_la_press",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "la_press",
         9,
         12,
         1
       ]
-    }
-  ],
-  "lanes": [],
-  "objects": [
+    },
     {
-      "prop_id": "banca_desk_radio",
-      "x": 20,
-      "y": 16,
+      "prop_id": "us_gas",
+      "x": 16,
+      "y": 8
+    },
+    {
+      "prop_id": "us_diner",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_g",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 24,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 33,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 24
+    },
+    {
+      "prop_id": "palm",
+      "x": 2,
+      "y": 19
+    },
+    {
+      "prop_id": "palm",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 2,
+      "y": 26
+    },
+    {
+      "prop_id": "palm",
+      "x": 11,
+      "y": 26
+    },
+    {
+      "prop_id": "palm",
+      "x": 31,
+      "y": 28
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 14,
+      "y": 21
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 24
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 28
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 34,
+      "y": 28
+    },
+    {
+      "prop_id": "uno",
+      "x": 27,
+      "y": 17
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 9,
+      "y": 21,
       "interaction": {
         "label": "Pista / Clue",
         "nodes": [
           "la_oeste_pista"
         ]
       }
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 17,
+      "y": 17
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 28,
+      "y": 11
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 35,
+      "y": 11
     }
   ],
+  "lanes": [
+    {
+      "y": 426,
+      "direction": "left",
+      "speed": 4,
+      "cars": 64
+    },
+    {
+      "y": 502,
+      "direction": "right",
+      "speed": 4,
+      "cars": 64
+    }
+  ],
+  "zones": [],
   "spots": [
     {
       "actor": "decoy_la_oeste",
-      "x": 8,
-      "y": 14,
+      "x": 20,
+      "y": 10,
       "label": "Mo",
       "nodes": [
         "la_oeste_caso",
@@ -122,5 +372,6 @@
         23
       ]
     }
-  ]
+  ],
+  "region": "us"
 }

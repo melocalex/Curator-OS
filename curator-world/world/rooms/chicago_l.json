@@ -1,7 +1,7 @@
 {
   "key": "chicago_l",
-  "pt": "Estação do L",
-  "en": "L Station",
+  "pt": "Chicago · Estação de trem",
+  "en": "Chicago · Union Station",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_estacao_metro",
+      "floor_chicago_l",
       0,
       0,
       20,
@@ -25,14 +25,42 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "chicago_blvd",
       "arrival": [
-        3,
         10,
+        9,
+        0
+      ]
+    },
+    {
+      "area": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        25,
+        9,
+        0
+      ]
+    },
+    {
+      "area": [
+        13,
+        5,
+        1,
+        1
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        18,
+        9,
         0
       ]
     }
@@ -40,20 +68,34 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 12,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "chicago_l_pista"
-        ]
-      }
+      "prop_id": "us_banco",
+      "x": 3,
+      "y": 11
     },
     {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
+      "prop_id": "us_banco",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 12,
+      "y": 11
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 12,
+      "y": 6
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 18,
+      "y": 7
     }
   ],
   "spots": [
@@ -70,6 +112,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "chicago_l_pista"
+      ]
     }
-  ]
+  ],
+  "region": "us"
 }

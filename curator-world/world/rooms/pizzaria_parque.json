@@ -24,14 +24,14 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "praca_csu",
       "arrival": [
-        4,
+        3,
         9,
         0
       ]
@@ -86,7 +86,7 @@
     },
     {
       "x": 12,
-      "y": 8,
+      "y": 9,
       "actor": "garcom_tonho",
       "motion": "idle",
       "facing": 0,

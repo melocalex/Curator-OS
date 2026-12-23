@@ -31,7 +31,7 @@
       "terra",
       9,
       8,
-      18,
+      20,
       2
     ],
     [
@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -63,11 +63,11 @@
       "y": 8
     },
     {
-      "prop_id": "sacolao",
-      "x": 10,
+      "prop_id": "hall",
+      "x": 9,
       "y": 8,
       "interaction": {
-        "label": "Bolo Frito do Mafuá / Mafuá Fried Cake",
+        "label": "Mercado do Mafuá / Mafuá Market",
         "nodes": [
           "mafua_bolo_frito"
         ]
@@ -75,17 +75,17 @@
     },
     {
       "prop_id": "padaria",
-      "x": 20,
+      "x": 30,
       "y": 8
     },
     {
-      "prop_id": "sobrado",
-      "x": 32,
+      "prop_id": "mercado_panelada_stall",
+      "x": 23,
       "y": 8
     },
     {
       "prop_id": "faveira_tree",
-      "x": 17,
+      "x": 33,
       "y": 11
     },
     {
@@ -99,19 +99,14 @@
       "y": 12
     },
     {
-      "prop_id": "rosa",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 17,
+      "y": 18
     },
     {
-      "prop_id": "sobrado",
-      "x": 14,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 11,
+      "y": 18
     }
   ],
   "doors": [
@@ -120,35 +115,35 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "aeroporto",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "encontro_rios",
       "arrival": [
-        37,
-        12,
+        38,
+        9,
         3
       ]
     }
   ],
   "spots": [
     {
-      "x": 13,
-      "y": 11,
-      "w": 2,
+      "x": 23,
+      "y": 8,
+      "w": 6,
       "h": 1,
       "label": "Banca de Café & Bolo Frito / Dawn Coffee Stall",
       "nodes": [
@@ -173,15 +168,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

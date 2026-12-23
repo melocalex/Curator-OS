@@ -1,0 +1,5491 @@
+{
+ "floor_lia": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    5,
+    5,
+    1,
+    "Panelas de cobre / Copper pans",
+    "As panelas brilham tanto que dá pra se ver nelas. Aqui ninguém sai sem comer, viu?",
+    "These pans shine like mirrors. Nobody leaves here hungry, you hear?"
+   ],
+   [
+    7,
+    5,
+    2,
+    1,
+    "Foto antiga / Old photo",
+    "Uma moça e duas crianças, tudo sério. Naquele tempo, sorrir gastava filme!",
+    "A lady and two kids, all dead serious. Back then, smiling must have wasted film!"
+   ],
+   [
+    12,
+    5,
+    7,
+    1,
+    "Janela / Window",
+    "Buganvília rosa, bananeira e um solão de rachar. A cortina de renda é que sofre.",
+    "Pink bougainvillea, a banana tree and a blazing sun. That poor lace curtain takes it all."
+   ]
+  ]
+ },
+ "floor_loja": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####............####",
+   "####............####",
+   "####.............###",
+   "###..............###",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    2,
+    1,
+    "Cartuchos / Cartridges",
+    "Duas fileiras de cartucho cinza e um console em cima. Quem nunca soprou um desses?",
+    "Two rows of gray cartridges with a console on top. Who hasn't blown into one of these?"
+   ],
+   [
+    7,
+    5,
+    1,
+    1,
+    "TV fora do ar / Color bars TV",
+    "Só barra colorida na tela. Fico olhando mesmo assim, vai que começa um desenho.",
+    "Nothing but color bars. I keep watching anyway, in case a cartoon comes on."
+   ],
+   [
+    14,
+    5,
+    2,
+    1,
+    "Fitas e jogos / Tapes & games",
+    "Fita, caixa de jogo, mais fita... Quem viu por último que rebobine, rapaz!",
+    "Tapes, game boxes, more tapes... Whoever watched last had better rewind, buddy!"
+   ],
+   [
+    1,
+    9,
+    2,
+    1,
+    "Lançamentos / New releases",
+    "Só capa novinha! Todo mundo julga o jogo pelo desenho da frente, eu também.",
+    "Brand-new covers! Everybody judges a game by the art on the front. Me too."
+   ],
+   [
+    17,
+    8,
+    1,
+    2,
+    "Clássicos 16-bit / 16-bit classics",
+    "Os clássicos de 16 bits, com umas plantinhas morando em cima. Planta de bom gosto!",
+    "The 16-bit classics, with houseplants living on top. Plants with good taste!"
+   ]
+  ]
+ },
+ "floor_casa": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    3,
+    5,
+    2,
+    1,
+    "Bandeira / Brazil flag",
+    "Bandeira do Brasil com franja dourada, de 94 ainda! Ninguém tem coragem de tirar.",
+    "A Brazil flag with gold fringe, still up since '94! Nobody has the heart to take it down."
+   ],
+   [
+    5,
+    5,
+    3,
+    1,
+    "Janela / Window",
+    "O sol entra pelas folhas e desenha no chão. Hora boa de não fazer nada.",
+    "Sunlight slips through the leaves and draws on the floor. Perfect time to do nothing."
+   ],
+   [
+    12,
+    5,
+    1,
+    1,
+    "Flâmula / Pennant",
+    "Flâmula verde e amarela, meio torta na parede. Torta, mas com muito orgulho.",
+    "A green and yellow pennant, a bit crooked on the wall. Crooked, but very proud."
+   ],
+   [
+    13,
+    5,
+    2,
+    1,
+    "Aviãozinho / Toy plane",
+    "Aviãozinho pendurado no teto. Quando bate um vento, ele faz até acrobacia.",
+    "A toy plane hanging from the ceiling. When a breeze blows in, it does stunts."
+   ]
+  ]
+ },
+ "floor_mercado_in": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "...................."
+  ],
+  "things": [
+   [
+    1,
+    5,
+    2,
+    1,
+    "Banca de banana / Banana stand",
+    "Penca pendurada, penca no balcão... O cheiro de banana madura acha a gente primeiro.",
+    "Bunches hanging, bunches on the counter... The ripe banana smell finds you first."
+   ],
+   [
+    11,
+    5,
+    5,
+    1,
+    "Cobogó / Breeze blocks",
+    "O sol passa pelo cobogó e vira florzinha de luz. Refresca mais que ventilador!",
+    "Sun slips through the breeze blocks and turns into little flowers. Beats any fan!"
+   ],
+   [
+    17,
+    5,
+    2,
+    1,
+    "Frutas e verduras / Fruit & veggies",
+    "Banana pendurada e caixote cheinho debaixo da telhinha. Minha barriga até roncou!",
+    "Hanging bananas and full crates under a little tile roof. My stomach just growled!"
+   ]
+  ]
+ },
+ "floor_banca": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "...............#####",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "####################"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    2,
+    1,
+    "Rádio de madeira / Wooden radio",
+    "Lá em cima, na parede, um rádio de madeira. Chia um bocado, mas gol ele não perde.",
+    "Up on the wall, an old wooden radio. It crackles plenty, but never misses a goal."
+   ],
+   [
+    6,
+    5,
+    3,
+    1,
+    "Gibis / Comic books",
+    "Quatro prateleiras de gibi! A gente lê a capa bem devagar, que é pra render.",
+    "Four shelves of comics! I read the covers nice and slow to make them last."
+   ],
+   [
+    10,
+    5,
+    3,
+    1,
+    "Jornais / Newspapers",
+    "Pilha de jornal com cheiro de tinta fresca. O caderno de esporte acaba primeiro.",
+    "Stacks of papers smelling of fresh ink. The sports section always goes first."
+   ],
+   [
+    15,
+    6,
+    2,
+    1,
+    "Caixa registradora / Cash register",
+    "Caixa registradora das antigas. A gaveta abre fazendo PLIM, e o troco vem em bala.",
+    "An old-school cash register. The drawer goes DING, and your change comes in candy."
+   ],
+   [
+    18,
+    6,
+    2,
+    1,
+    "Vitrine de doces / Sweets case",
+    "Docinho atrás do vidro, me chamando pelo nome. Já embacei tudo de tanto olhar.",
+    "Sweets behind the glass, calling my name. I've fogged it up just from staring."
+   ]
+  ]
+ },
+ "floor_padaria": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##########....######",
+   "####.............###",
+   "####.............###",
+   "####..............##",
+   "####..............##",
+   "###................#",
+   "##.................#",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    5,
+    6,
+    5,
+    1,
+    "Forno a lenha / Brick oven",
+    "É fogo de lenha mesmo! No B-R-O-Bró, o difícil é saber onde tá mais quente.",
+    "A real wood fire! In the hot season it's hard to say which is hotter, in there or out here."
+   ],
+   [
+    11,
+    5,
+    3,
+    1,
+    "Quadro do dia / Menu board",
+    "Pão francês, bolo de macaxeira, bolo de milho e café. Li tudo e já quero repetir.",
+    "French rolls, cassava cake, corn cake and coffee. I read it once and want seconds."
+   ],
+   [
+    14,
+    6,
+    2,
+    1,
+    "Geladeira / Drinks fridge",
+    "Refri de toda cor, geladinho. Abrir a porta só pra pegar um ventinho não vale!",
+    "Sodas in every color, ice cold. Opening the door just for the breeze doesn't count!"
+   ],
+   [
+    3,
+    8,
+    1,
+    3,
+    "Pães e bolos / Breads & cakes",
+    "Pão quentinho em cima, bolo embalado embaixo. Só o cheiro já vale a viagem.",
+    "Warm bread on top, wrapped cakes below. The smell alone is worth the trip."
+   ],
+   [
+    17,
+    8,
+    2,
+    1,
+    "Café e doces / Coffee & sweets",
+    "Pacote de café, pote de doce e, lá embaixo, biscoito. Tão baixinho assim, só pode ser de propósito!",
+    "Coffee bags, jars of jam and, way down low, cookies. That low shelf is no accident!"
+   ]
+  ]
+ },
+ "floor_farmacia": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "########.......#####",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "#..................#",
+   "...................#",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    3,
+    5,
+    3,
+    1,
+    "Remédios / Medicine shelf",
+    "Tudo caixinha arrumada, uma do lado da outra. Dá até medo de espirrar aqui perto.",
+    "Little boxes, all lined up side by side. I'm scared to sneeze anywhere near them."
+   ],
+   [
+    6,
+    5,
+    2,
+    1,
+    "Balança / Scale",
+    "Balança daquelas de correr o pesinho. Subir de mochila nas costas não vale!",
+    "The kind of scale with a little sliding weight. Wearing your backpack is cheating!"
+   ],
+   [
+    10,
+    4,
+    1,
+    1,
+    "Cartaz da família / Family poster",
+    "Uma família toda sorridente no cartaz. Pelo visto ninguém ali tomou injeção hoje.",
+    "A whole family smiling on the poster. Clearly nobody got a shot today."
+   ],
+   [
+    15,
+    5,
+    2,
+    1,
+    "Geladeira / Cold case",
+    "Vidrinho verde, azul e rosa no gelado. Parece poção, mas deve ter gosto de remédio.",
+    "Little green, blue and pink bottles on ice. They look like potions, but I bet they taste awful."
+   ],
+   [
+    18,
+    8,
+    1,
+    3,
+    "Perfumaria / Perfume shelf",
+    "Vidro rosa, roxo e dourado. Uma borrifada e a loja toda fica cheirando a domingo.",
+    "Pink, purple and gold bottles. One spritz and the whole store smells like Sunday."
+   ]
+  ]
+ },
+ "floor_eletronica": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....###############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    5,
+    5,
+    2,
+    1,
+    "TV na bancada / TV on the Bench",
+    "Barra colorida no talo! Vixe, tomara que a imagem volte antes do desenho.",
+    "Color bars at full blast! I hope the picture comes back before the cartoons start."
+   ],
+   [
+    7,
+    5,
+    2,
+    1,
+    "Osciloscópio / Oscilloscope",
+    "Uma linha verde que não para de pular. Parece jogo de nave, só que sem a nave.",
+    "A green line that won't stop jumping. It's like a space game, minus the ship."
+   ],
+   [
+    11,
+    5,
+    2,
+    1,
+    "Videogame aberto / Opened Console",
+    "Eita, abriram o bichinho! A placa verde parece uma cidade vista do avião.",
+    "Whoa, they opened the poor thing up! The green board looks like a city seen from a plane."
+   ],
+   [
+    13,
+    5,
+    2,
+    1,
+    "Videogame preto / Black Console",
+    "Tiraram a tampa e o fio tá pendurado. Mesmo assim, ele tem pinta de veloz.",
+    "Its lid is off and its cord is dangling. It still looks fast, though."
+   ],
+   [
+    15,
+    5,
+    5,
+    1,
+    "Estante de peças / Parts Shelf",
+    "TV pequena, som de fita, gavetinha de parafuso... Aqui nada é lixo, tudo é peça.",
+    "A tiny TV, a tape stereo, little bins of screws... Nothing here is junk, it's all parts."
+   ]
+  ]
+ },
+ "floor_comercial": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##............######",
+   "#..................#",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    3,
+    1,
+    "Garrafas / Bottle Shelf",
+    "As garrafas douradas brilham que nem o sol das três. Dá sede só de olhar.",
+    "The golden bottles glow like the three o'clock sun. Just looking makes me thirsty."
+   ],
+   [
+    7,
+    5,
+    3,
+    1,
+    "Latas e pacotes / Cans and Boxes",
+    "Tudo empilhado certinho. Se eu puxar a lata de baixo, vixe, nem quero ver.",
+    "All stacked just right. If I pulled out a bottom can... yikes, I don't want to know."
+   ],
+   [
+    10,
+    5,
+    3,
+    1,
+    "Sacos de grãos / Sacks of Grain",
+    "Dá uma vontade danada de enfiar a mão até o cotovelo. Mas mãe sempre descobre.",
+    "I really want to stick my arm in up to the elbow. But moms always find out."
+   ],
+   [
+    13,
+    5,
+    1,
+    1,
+    "Relógios / Wall Clocks",
+    "Um relógio diz três horas, o outro jura que é meio-dia. Fico com o da merenda.",
+    "One clock says three, the other swears it's noon. I'm going with snack time."
+   ],
+   [
+    14,
+    6,
+    2,
+    1,
+    "Caixa registradora / Cash Register",
+    "Cada tecla é dura que só. Quando a gaveta abre, a rua inteira escuta o plim.",
+    "Those keys are stiff as anything. When the drawer pops, the whole street hears the ding."
+   ]
+  ]
+ },
+ "floor_escola": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##................##",
+   "##................##",
+   "##.................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#...................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    0,
+    9,
+    1,
+    1,
+    "Janela / Window",
+    "O sol entra fatiado e se deita no chão. Lá fora, o recreio demora que só.",
+    "The sun comes in slices and lies down on the floor. Out there, recess is taking forever."
+   ],
+   [
+    4,
+    5,
+    2,
+    1,
+    "Mapa do Brasil / Map of Brazil",
+    "Um dedo no mapa e já atravessei o país. De ônibus demora um tiquinho mais.",
+    "One finger on the map and I've crossed the country. By bus it takes a tiny bit longer."
+   ],
+   [
+    7,
+    5,
+    6,
+    1,
+    "Quadro-negro / Blackboard",
+    "No cantinho tem um rabisco de giz. Pelo visto a professora ainda não reparou.",
+    "There's a chalk doodle in the corner. Looks like the teacher hasn't noticed it yet."
+   ],
+   [
+    14,
+    5,
+    2,
+    1,
+    "Mapa do estado / State Map",
+    "Comprido, meio torto, com um tiquinho de mar lá em cima. Pouquinho, mas é nosso!",
+    "Long, a bit crooked, with a tiny sip of sea at the top. It's not much, but it's ours!"
+   ]
+  ]
+ },
+ "floor_oficina": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "###..####........###",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": [
+   [
+    1,
+    6,
+    2,
+    1,
+    "Pilha de pneus / Stack of Tires",
+    "Dava um balanço, um barco e um forte. Pneu velho nunca fica à toa.",
+    "That's a swing, a boat and a fort right there. An old tire is never out of work."
+   ],
+   [
+    5,
+    6,
+    3,
+    1,
+    "Ferramentas / Tool Bench",
+    "Cada chave no seu lugar do painel. Se sumir uma, vixe, a bronca é grande.",
+    "Every wrench has its own spot on the board. If one goes missing, somebody's in trouble."
+   ],
+   [
+    8,
+    6,
+    1,
+    1,
+    "Morsa / Bench Vise",
+    "Aperta mais que abraço de tia em dia de festa. Melhor deixar o dedo longe.",
+    "Squeezes harder than an aunt at a party. Better keep my fingers away."
+   ],
+   [
+    12,
+    5,
+    3,
+    1,
+    "Óleos / Oil Shelf",
+    "Frasco de toda cor. Parece suco, mas o cheiro entrega: é óleo de motor.",
+    "Bottles in every color. They look like juice, but the smell gives it away: motor oil."
+   ],
+   [
+    15,
+    5,
+    2,
+    1,
+    "Câmaras de ar / Inner Tubes",
+    "Penduradas assim, não parecem nada. Cheias, viram a melhor boia do rio.",
+    "Hanging there they look like nothing. Pump them up and they're the best floats on the river."
+   ]
+  ]
+ },
+ "floor_venda": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##............######",
+   "#..................#",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    3,
+    1,
+    "Garrafas / Bottle Shelf",
+    "As garrafas douradas brilham que nem o sol das três. Dá sede só de olhar.",
+    "The golden bottles glow like the three o'clock sun. Just looking makes me thirsty."
+   ],
+   [
+    7,
+    5,
+    3,
+    1,
+    "Latas e pacotes / Cans and Boxes",
+    "Tudo empilhado certinho. Se eu puxar a lata de baixo, vixe, nem quero ver.",
+    "All stacked just right. If I pulled out a bottom can... yikes, I don't want to know."
+   ],
+   [
+    10,
+    5,
+    3,
+    1,
+    "Sacos de grãos / Sacks of Grain",
+    "Dá uma vontade danada de enfiar a mão até o cotovelo. Mas mãe sempre descobre.",
+    "I really want to stick my arm in up to the elbow. But moms always find out."
+   ],
+   [
+    13,
+    5,
+    1,
+    1,
+    "Relógios / Wall Clocks",
+    "Um relógio diz três horas, o outro jura que é meio-dia. Fico com o da merenda.",
+    "One clock says three, the other swears it's noon. I'm going with snack time."
+   ],
+   [
+    14,
+    6,
+    2,
+    1,
+    "Caixa registradora / Cash Register",
+    "Cada tecla é dura que só. Quando a gaveta abre, a rua inteira escuta o plim.",
+    "Those keys are stiff as anything. When the drawer pops, the whole street hears the ding."
+   ]
+  ]
+ },
+ "floor_lanchonete": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....##########.....",
+   ".....##########.....",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    6,
+    6,
+    2,
+    1,
+    "Estufa de salgados / Snack Case",
+    "Coxinha e pastel, tudo douradinho. Tem marca de nariz no vidro, e não é só a minha.",
+    "Golden coxinhas and pastéis. There are nose prints on the glass, and not all of them are mine."
+   ],
+   [
+    10,
+    6,
+    3,
+    1,
+    "Bacia de frutas / Fruit Bowl",
+    "Mamão aberto, laranja de sobra, e uma que rolou pra fora. Fugiu do liquidificador!",
+    "Cut papaya, plenty of oranges, and one that rolled away. It escaped the blender!"
+   ],
+   [
+    13,
+    6,
+    1,
+    1,
+    "Caixa registradora / Cash Register",
+    "A notinha já tá saindo. As teclas fazem mais barulho que o liquidificador.",
+    "The receipt is already poking out. Those keys are louder than the blender."
+   ],
+   [
+    14,
+    6,
+    1,
+    1,
+    "Molhos / Sauce Bottles",
+    "Um molho escuro e um vermelho. Aposto que um deles arde que só!",
+    "One dark sauce, one red. I bet one of them burns like crazy!"
+   ],
+   [
+    16,
+    4,
+    3,
+    1,
+    "Cobogó / Lattice Window",
+    "O sol passa pelos furinhos e desenha renda no chão. Enfeite de graça!",
+    "Sun slips through the little holes and draws lace on the floor. Free decoration!"
+   ]
+  ]
+ },
+ "floor_fliperama": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#####..######..#####",
+   "####............####",
+   "###..............###",
+   "###..............###",
+   "##................##",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    1,
+    1,
+    "Guichê de fichas / Token Booth",
+    "Uma ficha na mão vale mais que nota grande. Pena que acaba num piscar de olhos.",
+    "One token in your hand beats a big bill. Too bad it's gone in the blink of an eye."
+   ],
+   [
+    7,
+    5,
+    6,
+    1,
+    "Máquinas do fundo / Back Row Cabinets",
+    "Quatro máquinas lado a lado, uma querendo apitar mais alto que a outra.",
+    "Four machines side by side, each one trying to beep louder than the next."
+   ],
+   [
+    14,
+    4,
+    1,
+    1,
+    "Quadro de recordes / High Score Board",
+    "Os melhores da casa, escritos a giz. Letra miúda, orgulho grande que só.",
+    "The best players in the house, written in chalk. Tiny letters, enormous pride."
+   ],
+   [
+    15,
+    5,
+    1,
+    1,
+    "Geladeira / Drinks Fridge",
+    "Garrafinha de toda cor, parece até fase de bônus. Encostar no vidro já refresca.",
+    "Little bottles in every color, like a bonus stage. Just leaning on the glass cools you off."
+   ],
+   [
+    18,
+    10,
+    2,
+    1,
+    "Máquina do carrão / Race Car Cabinet",
+    "Tem um carrão vermelho pintado na lateral. Mesmo parado, parece que já tá ganhando.",
+    "There's a big red car painted on the side. Even standing still, it looks like it's winning."
+   ]
+  ],
+  "cabinets": [
+   [
+    247,
+    180
+   ],
+   [
+    295,
+    180
+   ],
+   [
+    344,
+    180
+   ],
+   [
+    392,
+    180
+   ],
+   [
+    100,
+    215
+   ],
+   [
+    72,
+    252
+   ],
+   [
+    540,
+    215
+   ],
+   [
+    568,
+    252
+   ],
+   [
+    45,
+    290
+   ],
+   [
+    595,
+    290
+   ]
+  ]
+ },
+ "floor_sorveteria": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".......#############",
+   ".......#############",
+   ".......#############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": [
+   [
+    16,
+    7,
+    4,
+    1,
+    "Freezer de sorvete / Ice cream freezer",
+    "Tem rosa, tem verde, tem creme. Encostei o nariz no vidro só pra roubar um friozinho. Ô calor medonho!",
+    "Pink, green, cream. I pressed my nose to the glass just to steal some cold air. This heat is brutal!"
+   ],
+   [
+    11,
+    7,
+    5,
+    1,
+    "Cubas de sorvete / Ice cream tubs",
+    "Tudo alisadinho, dá até pena. Lá atrás, uma torre de casquinhas que eu derrubava em dois segundos.",
+    "So smooth it's almost a shame to scoop it. Behind it, a tower of cones I'd knock over in two seconds."
+   ],
+   [
+    2,
+    4,
+    2,
+    1,
+    "Janela / Window",
+    "O sol desenha uns quadradinhos no chão. Parece fase de videogame: só vale pisar no claro!",
+    "The sun draws little squares on the floor. Like a video game level: only step on the light!"
+   ],
+   [
+    0,
+    4,
+    2,
+    1,
+    "Samambaia / Hanging fern",
+    "Igualzinha à da minha avó. Se eu esbarrar, já escuto ela gritando lá de casa.",
+    "Just like my grandma's. If I bump it, I'll hear her yelling all the way from home."
+   ]
+  ]
+ },
+ "floor_armazem": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    0,
+    5,
+    3,
+    1,
+    "Televisões / TV sets",
+    "Nove televisões na prateleira e nenhuma ligada. Isso é maldade com quem perdeu o desenho!",
+    "Nine TVs on the shelf and not one is on. That's just mean to a kid who missed his cartoons!"
+   ],
+   [
+    3,
+    5,
+    3,
+    1,
+    "Micro-ondas / Microwave",
+    "Micro-ondas em OFERTA! Vovó não confia: diz que comida que roda sozinha não presta.",
+    "Microwave on SALE! Grandma doesn't trust it: she says food that spins by itself is no good."
+   ],
+   [
+    6,
+    5,
+    1,
+    1,
+    "Ventilador / Fan",
+    "Falei \"aaaaa\" bem na frente do ventilador. Desligado ele não faz voz de robô.",
+    "I said \"aaaaah\" right into the fan. Switched off, it won't do the robot voice."
+   ],
+   [
+    10,
+    5,
+    2,
+    1,
+    "Bicicletas / Bicycles",
+    "Cinco bicicletas lá no alto, nem na ponta do pé eu alcanço. A vermelha já é minha, só falta o dinheiro.",
+    "Five bikes way up there, out of reach even on tiptoe. The red one's already mine, I just need the money."
+   ],
+   [
+    12,
+    5,
+    2,
+    1,
+    "Máquina de lavar / Washing machine",
+    "Novinha, branquinha! Mamãe olha pra essa máquina do jeito que eu olho pra fliperama.",
+    "Brand new and so white! Mom looks at this washer the way I look at an arcade machine."
+   ]
+  ]
+ },
+ "floor_bar_estadio": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "..........##########",
+   "..........##########",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    0,
+    5,
+    3,
+    1,
+    "TV do jogo / Match on TV",
+    "A TV fica lá no alto pra ninguém trocar de canal bem na hora do pênalti.",
+    "The TV sits way up high so nobody can change the channel right at the penalty kick."
+   ],
+   [
+    4,
+    5,
+    2,
+    1,
+    "Camisa na moldura / Framed jersey",
+    "Camisa amarela na moldura, sem uma manchinha de molho. Aqui dentro, isso é milagre.",
+    "A framed yellow jersey without a single sauce stain. In here, that's a miracle."
+   ],
+   [
+    7,
+    5,
+    3,
+    1,
+    "Flâmulas / Pennants",
+    "Duas flâmulas penduradas lado a lado. Se dão melhor que muita torcida!",
+    "Two pennants hanging side by side. They get along better than most fans do!"
+   ],
+   [
+    12,
+    7,
+    1,
+    1,
+    "Caixa registradora / Cash register",
+    "Faz PLIM quando abre. Aposto que a gaveta tá é cheia de bala pra dar de troco.",
+    "It goes DING when it opens. I bet the drawer is full of candy to hand out as change."
+   ],
+   [
+    17,
+    7,
+    3,
+    1,
+    "Balcão / Counter",
+    "Lá na prateleira tem dois potes de amendoim. Um deles tá me chamando pelo nome.",
+    "There are two jars of peanuts up on the shelf. One of them is calling my name."
+   ]
+  ]
+ },
+ "floor_biblioteca": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    6,
+    5,
+    2,
+    1,
+    "Janela / Window",
+    "O sol entra de banda e mostra a poeira dançando. Dá até dó de varrer.",
+    "The slanting sun shows off the dust dancing. Almost a shame to sweep it up."
+   ],
+   [
+    10,
+    5,
+    1,
+    1,
+    "Globo terrestre / Globe",
+    "Girei, fechei o olho e parei com o dedo: caí no meio do mar. De novo!",
+    "I spun it, closed my eyes and stopped it with a finger: middle of the ocean. Again!"
+   ],
+   [
+    12,
+    5,
+    1,
+    1,
+    "Luminária verde / Green lamp",
+    "Luminária de gente importante. Debaixo dela até minha letra ia ficar bonita.",
+    "A lamp for important people. Under it, even my handwriting would look good."
+   ],
+   [
+    13,
+    5,
+    2,
+    1,
+    "Mapa antigo / Old map",
+    "Mapa amarelado, todo manchado. Procurei o X do tesouro e só achei marca de café.",
+    "A yellowed, blotchy old map. I looked for the treasure X and only found coffee stains."
+   ],
+   [
+    16,
+    5,
+    4,
+    1,
+    "Estante de livros / Bookcase",
+    "Livro até o teto! Lá na última prateleira deve morar uma aranha muito estudada.",
+    "Books up to the ceiling! A very well-read spider must live on that top shelf."
+   ]
+  ]
+ },
+ "floor_artesanato": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#.....##############",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    3,
+    5,
+    3,
+    1,
+    "Janela / Window",
+    "Janela de madeira escancarada. O sol entra sem bater e se deita no chão.",
+    "Wooden shutters wide open. The sun comes in without knocking and lies down on the floor."
+   ],
+   [
+    6,
+    6,
+    6,
+    1,
+    "Potes de barro / Clay pots",
+    "Encostei a orelha no pote maior. Faz um barulhinho de mar, juro por tudo!",
+    "I put my ear to the biggest pot. It sounds like the sea, I swear!"
+   ],
+   [
+    12,
+    6,
+    3,
+    1,
+    "Boi de barro / Clay ox",
+    "Lá em cima tem um boi de barro tomando conta das panelas. Com essa cara, ninguém mexe!",
+    "Up top, a clay ox is guarding the pots. With a face like that, nobody touches a thing!"
+   ],
+   [
+    16,
+    6,
+    3,
+    1,
+    "Bichos de barro / Clay critters",
+    "Um tatu e dois passarinhos de barro. O tatu tá com jeito de quem vai fugir da prateleira.",
+    "A clay armadillo and two little birds. That armadillo looks ready to bolt off the shelf."
+   ]
+  ]
+ },
+ "floor_csu_clube": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".......#############",
+   "....#...............",
+   "#####...............",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    4,
+    7,
+    1,
+    1,
+    "Microfone / Microphone",
+    "Alô, som, testando! Tá desligado, mas a plateia da minha cabeça foi à loucura.",
+    "Testing, one, two! It's off, but the crowd inside my head went wild."
+   ],
+   [
+    1,
+    5,
+    1,
+    1,
+    "Caixa de som / Speaker",
+    "Caixa de som quase do meu tamanho. Quando liga, treme até o umbigo.",
+    "A speaker almost my size. When it's on, even your belly button shakes."
+   ],
+   [
+    10,
+    6,
+    3,
+    1,
+    "Troféus / Trophies",
+    "Um monte de taça dourada e uma prateada. A de prata deve ter uma história triste.",
+    "A pile of golden cups and a single silver one. There must be a sad story behind the silver."
+   ],
+   [
+    14,
+    6,
+    3,
+    1,
+    "Mural de avisos / Notice board",
+    "Aviso em cima de aviso, tudo na tachinha. O de baixo deve ser de 1987.",
+    "Notices pinned on top of notices. The one at the bottom must be from 1987."
+   ]
+  ]
+ },
+ "floor_museu": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#........###....####",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    5,
+    3,
+    1,
+    "Janela / Window",
+    "O sol entra e estende um tapete de luz no piso. Dá vontade de pisar descalço.",
+    "The sun comes in and rolls out a carpet of light on the tiles. Makes you want to go barefoot."
+   ],
+   [
+    9,
+    6,
+    3,
+    1,
+    "Pedras pintadas / Painted rocks",
+    "Bicho vermelho pintado na pedra há milhares de anos. E eu levo bronca por riscar a carteira!",
+    "Red animals painted on rock thousands of years ago. And I get in trouble for doodling on my desk!"
+   ],
+   [
+    12,
+    5,
+    3,
+    1,
+    "Placa dourada / Brass plaque",
+    "Placa tão lustrada que dá pra ajeitar o cabelo nela. Ajeitei.",
+    "A plaque so shiny you can fix your hair in it. So I did."
+   ],
+   [
+    16,
+    6,
+    3,
+    1,
+    "Potes antigos / Ancient pots",
+    "Três potes velhos que só. Será que ainda tem merenda de antigamente lá no fundo?",
+    "Three really, really old pots. I wonder if there's still some ancient snack at the bottom."
+   ]
+  ]
+ },
+ "floor_estacao_metro": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.###.######.###.##",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    8,
+    5,
+    3,
+    1,
+    "Bilheteria / Ticket Booth",
+    "O buraco do vidro é bem na altura do meu nariz. E os papéis colados ali têm uma letra miúda que só.",
+    "The hole in the glass is right at nose height. And the notices taped up there have tiny, tiny print."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Relógio / Station Clock",
+    "Relógio de número romano. Demorei tanto pra ler que, quando acertei, a hora já era outra.",
+    "A clock with Roman numerals. It took me so long to read that by then it was already later."
+   ],
+   [
+    6,
+    4,
+    1,
+    1,
+    "Trilhos / Tracks",
+    "Dá pra ver os trilhos lá fora. Eu fico atrás da faixa amarela, que não sou besta nem nada.",
+    "You can see the tracks out there. I'm staying behind the yellow line, I'm no fool."
+   ],
+   [
+    17,
+    4,
+    1,
+    1,
+    "Vitral / Fan Window",
+    "Ferro fininho que nem renda, com vidro azul no meio. Parece a cortina da minha avó.",
+    "Iron as fine as lace, with blue glass in between. It looks like my grandma's curtains."
+   ]
+  ]
+ },
+ "floor_aeroporto": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..######..######..#",
+   "#..######..######..#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    4,
+    2,
+    1,
+    "Avião na pista / Plane Outside",
+    "Um avião branco e azul descansando no sol. De perto o bicho é maior que a minha rua!",
+    "A white and blue plane resting in the sun. Up close, the thing is bigger than my street!"
+   ],
+   [
+    3,
+    6,
+    5,
+    1,
+    "Computador / Computer",
+    "Computador bege, desses que esquentam mais que o meio-dia. O teclado faz um tec-tec bonito.",
+    "A beige computer, the kind that runs hotter than noon. The keyboard makes a lovely clack-clack."
+   ],
+   [
+    9,
+    4,
+    2,
+    1,
+    "Painel de partidas / Departures Board",
+    "Tanta letrinha amarela, tanto destino! E eu aqui só com o dinheiro do lanche.",
+    "So many little yellow letters, so many places to go! And all I've got is snack money."
+   ],
+   [
+    14,
+    6,
+    2,
+    1,
+    "Balança de mala / Luggage Scale",
+    "Balança de mala. Se eu subir com a barriga cheia de cuscuz, pago excesso de bagagem.",
+    "A luggage scale. If I hop on with a belly full of couscous, they'll charge me for excess baggage."
+   ],
+   [
+    17,
+    4,
+    2,
+    1,
+    "Telefones / Pay Phones",
+    "Dois telefones de ficha na parede. Ligação pra longe come ficha que nem formiga come açúcar.",
+    "Two pay phones on the wall. A long-distance call eats tokens the way ants eat sugar."
+   ]
+  ]
+ },
+ "floor_pizzaria": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "###..............###",
+   "###...............##",
+   "###................#",
+   "##..................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": [
+   [
+    6,
+    7,
+    2,
+    1,
+    "Cardápio / Menu Board",
+    "Calabresa, mussarela, portuguesa e cajuína. Quatro linhas de giz e minha barriga já roncou.",
+    "Sausage, mozzarella, ham-and-egg and cajuína. Four lines of chalk and my tummy is growling."
+   ],
+   [
+    8,
+    7,
+    4,
+    1,
+    "Forno a lenha / Wood Oven",
+    "Vixe, que calor! E eu achando que quente era a minha rua ao meio-dia.",
+    "Whew, that's hot! And here I thought my street at noon was hot."
+   ],
+   [
+    12,
+    7,
+    1,
+    1,
+    "Pás de pizza / Pizza Peels",
+    "Cada pá é maior do que eu. Parece remo de canoa, só que pra navegar em queijo.",
+    "Each one is taller than me. Like canoe paddles, only for sailing through cheese."
+   ],
+   [
+    13,
+    7,
+    2,
+    1,
+    "Geladeira / Fridge",
+    "Três prateleiras de garrafinha dourada, tudo geladinho. Posso abrir só pra sentir o vento?",
+    "Three shelves of little golden bottles, ice cold. Can I open it just to feel the breeze?"
+   ],
+   [
+    18,
+    9,
+    1,
+    1,
+    "Retratos antigos / Old Photos",
+    "Três retratos em preto e branco. Povo sério desse jeito com certeza sabia abrir massa.",
+    "Three black and white portraits. Folks that serious surely knew how to stretch dough."
+   ]
+  ]
+ },
+ "floor_hospital": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####..........######",
+   "####.............###",
+   "###...............##",
+   "##.................#",
+   "....................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": [
+   [
+    4,
+    6,
+    1,
+    1,
+    "Bebedouro / Water Cooler",
+    "Torneirinha azul é gelada, vermelha é quente. Num calor desses, quem é que usa a vermelha?",
+    "Blue tap is cold, red tap is hot. In heat like this, who on earth uses the red one?"
+   ],
+   [
+    5,
+    6,
+    1,
+    1,
+    "Folhetos / Leaflets",
+    "Folheto de tudo que é cor. Minha mãe leva um de cada e guarda na gaveta pra sempre.",
+    "Leaflets in every color. My mom takes one of each and keeps them in a drawer forever."
+   ],
+   [
+    7,
+    6,
+    1,
+    1,
+    "Relógio / Wall Clock",
+    "Relógio de sala de espera anda mais devagar que os outros. Isso é ciência, pode perguntar.",
+    "Waiting room clocks run slower than the others. That's science, ask anybody."
+   ],
+   [
+    14,
+    7,
+    2,
+    1,
+    "Cartaz da vacina / Vaccine Poster",
+    "Por cima das plantas, um cartaz com uma seringa enorme. Ainda bem que a de verdade é pequenininha.",
+    "Above the plants, a poster with a giant syringe. Good thing the real one is teeny tiny."
+   ],
+   [
+    1,
+    10,
+    1,
+    1,
+    "Palmeira no vaso / Potted Palm",
+    "Essa palmeira pega sol na janela o dia todinho. É a paciente mais saudável daqui.",
+    "This palm gets sun from the window all day long. It's the healthiest patient in here."
+   ]
+  ]
+ },
+ "floor_quintal_tio": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".........#....#....#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    0,
+    5,
+    1,
+    1,
+    "Galhos no muro / Leafy Branches",
+    "Os galhos passam por cima do muro e dão sombra de graça. Árvore boa é árvore de vizinho.",
+    "The branches reach over the wall and give free shade. The best tree is a neighbor's tree."
+   ],
+   [
+    1,
+    5,
+    3,
+    1,
+    "Samambaias / Ferns",
+    "Quem joga bola aqui sabe: quebrou vaso de samambaia, acabou o jogo e começou a carreira.",
+    "Every kid who plays ball here knows it: break a fern pot and the game turns into a chase."
+   ],
+   [
+    5,
+    5,
+    2,
+    1,
+    "Buganvília / Bougainvillea",
+    "Tanta flor rosa que pulou o muro todinho. Beija-flor aqui deve até pegar fila.",
+    "So many pink flowers they spilled right over the wall. Hummingbirds must have to wait in line."
+   ],
+   [
+    9,
+    6,
+    1,
+    1,
+    "Coluna / Pillar",
+    "Dessa coluna até a outra dá um gol certinho. O reboco descascado conta que já teve campeonato.",
+    "From this pillar to the next makes a perfect goal. The chipped plaster says there's been a championship."
+   ],
+   [
+    15,
+    5,
+    4,
+    1,
+    "Rede / Hammock",
+    "Rede armada na sombra, a melhor invenção do mundo. Se eu deitar agora, só levanto amanhã.",
+    "A hammock in the shade, best invention ever. If I lie down now, I won't get up till tomorrow."
+   ]
+  ]
+ },
+ "floor_jp_narita_terminal": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..######..######..#",
+   "#..######..######..#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    4,
+    2,
+    1,
+    "Janelão / Big Window",
+    "Avião, carrinho de bagagem e pista até onde a vista alcança. Dá um frio na barriga, mas do bom.",
+    "A plane, a baggage truck and runway as far as I can see. It gives me the good kind of butterflies."
+   ],
+   [
+    3,
+    6,
+    5,
+    1,
+    "Check-in / Check-in Desk",
+    "Dois computadores bege e nenhuma fila. Se todo balcão fosse assim, o povo viajava mais.",
+    "Two beige computers and no line. If every counter were like this, folks would travel more."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Carrinhos de mala / Luggage Carts",
+    "Carrinhos de mala, um engatado no outro. Com um pinguinho de óleo, dava uma corrida das boas.",
+    "Luggage carts, hooked together. A tiny drop of oil and we'd have ourselves a fine race."
+   ],
+   [
+    12,
+    6,
+    5,
+    1,
+    "Esteira de malas / Baggage Belt",
+    "A mala sobe nessa esteira e some lá pra dentro. Queria ir junto só pra ver aonde vai dar.",
+    "Bags ride up this belt and vanish inside. I'd love to tag along just to see where it goes."
+   ],
+   [
+    17,
+    4,
+    2,
+    1,
+    "Telefones / Pay Phones",
+    "Dois telefones, um do lado do outro. Dava pra ligar de um pro outro e bater papo de mim pra mim.",
+    "Two phones side by side. I could call one from the other and have a nice chat with myself."
+   ]
+  ]
+ },
+ "floor_jp_akihabara": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   ".####.#####.##.#############..",
+   "..#............##..........#..",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".#.......................#....",
+   "##......###......##....#.#####",
+   "..............................",
+   "..............................",
+   "..............................",
+   "##......##.......##......#####",
+   "###.....###......##.....######"
+  ],
+  "things": [
+   [
+    3,
+    7,
+    2,
+    1,
+    "TVs empilhadas / Stacked TVs",
+    "Tanta TV de tubo junta! A lá de casa só pega com palha de aço na antena.",
+    "So many tube TVs in one pile! Ours back home only works with steel wool on the antenna."
+   ],
+   [
+    6,
+    7,
+    2,
+    1,
+    "Caixa de cartuchos / Cartridge Box",
+    "Cartucho usado aos montes, bem na calçada. Não leio uma letra, mas queria tudinho!",
+    "Heaps of used cartridges, right on the sidewalk. I can't read a letter, but I want them all!"
+   ],
+   [
+    8,
+    7,
+    2,
+    1,
+    "Máquinas de bebida / Drink Machines",
+    "Latinha de toda cor e nenhum vendedor por perto! Lá em casa, refri é na bodega da esquina.",
+    "Cans of every color and no seller in sight! Back home, you get your soda at the corner store."
+   ],
+   [
+    12,
+    7,
+    2,
+    1,
+    "Parede de TVs / Wall of TVs",
+    "Quatro TVs, duas em cima de duas. Dava pra turma toda jogar sem briga.",
+    "Four TVs, two on top of two. The whole gang could play without fighting."
+   ],
+   [
+    25,
+    7,
+    1,
+    1,
+    "Quadro de giz / Chalkboard",
+    "Tudo escrito a giz, igual lanchonete de bairro. Só que aqui eu não leio nem o preço.",
+    "All written in chalk, like a corner snack bar. Except here I can't even read the prices."
+   ]
+  ]
+ },
+ "floor_jp_super_potato": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.##############.##",
+   "#..##############..#",
+   "##.................#",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "....................",
+   "########....########",
+   "########....########"
+  ],
+  "things": [
+   [
+    2,
+    3,
+    1,
+    1,
+    "Estante de fitas / Game shelf",
+    "É fita até o teto, oxe! Se eu ler uma lombada por dia, só termino na virada do milênio.",
+    "Games up to the ceiling! Reading one spine a day, I'd finish around the year 2000."
+   ],
+   [
+    6,
+    5,
+    3,
+    1,
+    "Portáteis / Handhelds",
+    "Vermelho, azul, verde, amarelo... parece caixa de lápis de cor, só que com botão.",
+    "Red, blue, green, yellow... like a box of crayons, except with buttons."
+   ],
+   [
+    12,
+    5,
+    2,
+    1,
+    "Caixa / Cash register",
+    "Esse caixa deve fazer um plim tão bonito que dá até gosto ver o povo gastando.",
+    "That register must go ding so sweetly, it's a joy watching people spend."
+   ],
+   [
+    1,
+    6,
+    1,
+    3,
+    "Vitrine da parede / Wall case",
+    "Vidro limpinho, limpinho. Encostei o nariz e deixei minha marca na história.",
+    "Spotless glass. I pressed my nose on it and left my mark on history."
+   ],
+   [
+    18,
+    7,
+    1,
+    2,
+    "Estante torta / Slanted rack",
+    "É tanta lombada colorida que a estante entortou. Ou fui eu que entortei a cabeça.",
+    "So many colorful spines the rack went crooked. Or maybe I just tilted my head."
+   ]
+  ]
+ },
+ "floor_jp_taito_arcade": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.####.####.####..#",
+   "##................##",
+   "###..............###",
+   "###..............###",
+   "###..............###",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########",
+   "########....########"
+  ],
+  "things": [
+   [
+    3,
+    5,
+    4,
+    1,
+    "Treze fliperamas / Thirteen cabinets",
+    "Treze máquinas lado a lado, contei duas vezes. É mais tela que loja de TV no centro.",
+    "Thirteen machines side by side, I counted twice. More screens than a TV shop downtown."
+   ],
+   [
+    10,
+    5,
+    1,
+    1,
+    "Jogo de luta / Fighting game",
+    "Dois lutadores na areia e nenhum sua a camisa. Já esse banquinho deve estar é quente!",
+    "Two fighters on the sand and neither breaks a sweat. This stool must be warm, though!"
+   ],
+   [
+    18,
+    4,
+    1,
+    1,
+    "Máquina de venda / Vending machine",
+    "Luz laranja, um monte de botão e uma fenda que engole moeda. Juro que ouvi ela roncar.",
+    "Orange light, lots of buttons and a slot that swallows coins. I swear I heard it growl."
+   ],
+   [
+    2,
+    7,
+    1,
+    3,
+    "Banquinhos / Red stools",
+    "Vermelho, redondo e sem encosto. Quem senta aí esquece até a hora do almoço.",
+    "Red, round and no backrest. Whoever sits here forgets all about lunchtime."
+   ],
+   [
+    0,
+    10,
+    1,
+    3,
+    "Bolinhas surpresa / Capsule machines",
+    "Um globo cheio de bolinha colorida. Cada uma guarda um segredo do tamanho de um umbu.",
+    "A globe full of colorful capsules, each one hiding a secret the size of a plum."
+   ]
+  ],
+  "cabinets": [
+   [
+    59,
+    150
+   ],
+   [
+    97,
+    150
+   ],
+   [
+    138,
+    150
+   ],
+   [
+    178,
+    150
+   ],
+   [
+    219,
+    150
+   ],
+   [
+    259,
+    150
+   ],
+   [
+    300,
+    150
+   ],
+   [
+    339,
+    150
+   ],
+   [
+    379,
+    150
+   ],
+   [
+    421,
+    150
+   ],
+   [
+    462,
+    150
+   ],
+   [
+    503,
+    150
+   ],
+   [
+    543,
+    150
+   ],
+   [
+    50,
+    232
+   ],
+   [
+    50,
+    270
+   ],
+   [
+    50,
+    307
+   ],
+   [
+    592,
+    232
+   ],
+   [
+    592,
+    270
+   ],
+   [
+    592,
+    307
+   ]
+  ]
+ },
+ "floor_jp_kyoto": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "#########################..###",
+   "#########################..###",
+   "########################...###",
+   "#......#######..########...###",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".#.......#..........#......#..",
+   "###########........###########",
+   "###########........###########",
+   "###...........................",
+   "###..........................#",
+   "###......#..........#......###",
+   "###########........###########"
+  ],
+  "things": [
+   [
+    7,
+    8,
+    1,
+    1,
+    "Caixa de madeira / Wooden Box",
+    "Uma caixinha de madeira com tampa de telhadinho. Tá bem fechada. Será que é de carta?",
+    "A little wooden box with a roof for a lid. It's shut tight. Is it for letters?"
+   ],
+   [
+    18,
+    8,
+    1,
+    1,
+    "Árvore vermelha / Red Maple",
+    "Folha vermelha que nem fogo! Lá em casa o pé de manga é verde o ano todo.",
+    "Leaves as red as fire! Back home the mango tree stays green all year long."
+   ],
+   [
+    27,
+    6,
+    1,
+    1,
+    "Portal vermelho / Red Gate",
+    "Um portão enorme e sem porta nenhuma. Dá vontade de passar bem caladinho.",
+    "A huge gate with no door at all. It makes you want to walk through nice and quiet."
+   ],
+   [
+    2,
+    20,
+    1,
+    3,
+    "Cerejeira / Cherry Tree",
+    "Chove pétala cor-de-rosa em cima de mim. Parece confete em câmera lenta!",
+    "Pink petals are raining on me. It's like confetti in slow motion!"
+   ],
+   [
+    9,
+    22,
+    1,
+    1,
+    "Lanterna de pedra / Stone Lantern",
+    "Lanterna de pedra, pesada que só. Pelo menos essa aí não gasta pilha!",
+    "A stone lantern, heavy as can be. At least this one doesn't eat up batteries!"
+   ]
+  ]
+ },
+ "floor_jp_kyoto_studio": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "#########..#########",
+   "####################"
+  ],
+  "things": [
+   [
+    3,
+    4,
+    2,
+    1,
+    "Prancheta / Drafting desk",
+    "Tudo desenhado na régua, no lápis e na paciência. Minha borracha já tinha acabado.",
+    "All drawn with a ruler, a pencil and patience. My eraser would be gone by now."
+   ],
+   [
+    6,
+    4,
+    2,
+    1,
+    "Computador / Computer",
+    "Letrinha verde na tela escura. Ou é programa, ou é receita de bolo em código.",
+    "Green letters on a dark screen. It's either a program or a cake recipe in code."
+   ],
+   [
+    9,
+    4,
+    3,
+    1,
+    "Protótipos / Prototypes",
+    "Placa verde, fio solto e aparelho sem tampa. Isso é bagunça de gente inteligente, viu?",
+    "Green board, loose wire, a gadget with no lid. That's what a smart person's mess looks like."
+   ],
+   [
+    1,
+    5,
+    1,
+    2,
+    "Baralho de flores / Flower cards",
+    "Baralho sem rei, sem dama e sem valete: aqui quem manda é a flor.",
+    "No king, no queen, no jack in this deck: here the flowers are in charge."
+   ],
+   [
+    18,
+    7,
+    1,
+    2,
+    "Ferramentas / Tool shelf",
+    "Cada ferramenta pendurada no seu lugar. Quem guarda assim nunca perde um parafuso.",
+    "Every tool hanging in its own place. Someone here never loses a screw."
+   ]
+  ]
+ },
+ "floor_jp_shibuya": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "#####################...######",
+   "########.#..##########.#######",
+   "..............................",
+   "..............................",
+   "#####.#....##....##....#.#####",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".###..........................",
+   "###...........................",
+   "###...........................",
+   "####.........................."
+  ],
+  "things": [
+   [
+    2,
+    21,
+    1,
+    2,
+    "Cachorro de bronze / Dog Statue",
+    "Um cachorro de bronze bem sentadinho, esperando alguém. Bicho fiel, dá até um aperto no peito.",
+    "A bronze dog sitting up straight, waiting for someone. So loyal it tugs at your heart."
+   ],
+   [
+    17,
+    9,
+    1,
+    1,
+    "Estante de CDs / CD Rack",
+    "CD até na calçada, tudo enfileirado! Eu ia passar a tarde só olhando as capas.",
+    "CDs even out on the sidewalk, all lined up! I could spend all afternoon looking at covers."
+   ],
+   [
+    19,
+    9,
+    2,
+    1,
+    "Maquininhas / Little Machines",
+    "Duas maquininhas na porta da loja, uma de telinha acesa. Pra que serve? Sei lá, mas quero!",
+    "Two little machines by the shop door, one with a lit screen. What for? No idea, but I want one!"
+   ],
+   [
+    3,
+    12,
+    2,
+    1,
+    "Boca do metrô / Subway Stairs",
+    "Uma escada que some pra debaixo da rua. Sobe um ventinho morno com barulho de trem.",
+    "Stairs that vanish under the street. A warm little breeze comes up, with train noise."
+   ],
+   [
+    6,
+    12,
+    1,
+    1,
+    "Sinal de pedestre / Crossing Signal",
+    "Tem faixa até na diagonal! Quando esse sinal abre, vem gente de tudo que é lado.",
+    "There are even diagonal crosswalks! When this light changes, people come from everywhere."
+   ]
+  ]
+ },
+ "floor_jp_shibuya_tower": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.##############.##",
+   "#..##############..#",
+   "##.................#",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "....................",
+   "########....########",
+   "########....########"
+  ],
+  "things": [
+   [
+    17,
+    3,
+    1,
+    1,
+    "Estante cheia / Packed shelf",
+    "Tem tanta fita nessa estante que uma já se encostou na outra pra caber todo mundo.",
+    "So many games on this shelf that one is already leaning on the next so they all fit."
+   ],
+   [
+    3,
+    5,
+    3,
+    1,
+    "Vitrine de fitas / Cartridge case",
+    "Fita enfileirada e sem um pingo de poeira. Aqui ninguém precisa soprar!",
+    "Cartridges all lined up, not a speck of dust. Nobody has to blow on these!"
+   ],
+   [
+    6,
+    5,
+    3,
+    1,
+    "TVs empilhadas / Stacked TVs",
+    "Quatro TVs empilhadas atrás do balcão, cada uma num jogo. Lá em casa uma só já dá briga.",
+    "Four TVs stacked behind the counter, each on its own game. At home, one is enough for a fight."
+   ],
+   [
+    14,
+    5,
+    3,
+    1,
+    "Vitrine / Glass case",
+    "Cada aparelho deitado no seu cantinho, igual santo no altar de vó.",
+    "Every gadget resting in its own spot, like the saints on Grandma's altar."
+   ],
+   [
+    18,
+    9,
+    1,
+    3,
+    "Vitrine do canto / Corner case",
+    "Lá embaixo tem um vermelhinho olhando pra mim. Ou sou eu que tô olhando pra ele.",
+    "There's a little red one down there staring at me. Or maybe I'm staring at it."
+   ]
+  ]
+ },
+ "floor_us_intl_terminal": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..######..######..#",
+   "#..######..######..#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    4,
+    2,
+    1,
+    "Janelão / Big window",
+    "Avião azul e branco paradinho no sol. Daqui parece brinquedo, mas cabe minha rua toda dentro.",
+    "A blue and white plane parked in the sun. Looks like a toy from here, but my whole street would fit inside."
+   ],
+   [
+    3,
+    6,
+    2,
+    1,
+    "Balcão / Check-in desk",
+    "Computador, balança e esteira. Minha mochila só pesa por causa da farofa.",
+    "Computer, scale and conveyor belt. My backpack is only heavy because of the farofa."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Carrinhos / Luggage carts",
+    "Dois carrinhos engatados num abraço. Aposto que um tem aquela roda que puxa pro lado.",
+    "Two carts tangled in a hug. I bet one of them has that wheel that pulls sideways."
+   ],
+   [
+    12,
+    6,
+    5,
+    1,
+    "Guichê vazio / Empty counter",
+    "Cadeira vazia e o relógio marcando três horas. Só pode ser a hora do cafezinho.",
+    "An empty chair and the clock says three. It has to be the coffee break."
+   ],
+   [
+    17,
+    4,
+    2,
+    1,
+    "Telefones / Pay phones",
+    "Dois telefones públicos na parede. Ligar daqui pra casa ia comer moeda que só!",
+    "Two pay phones on the wall. Calling home from here would gobble coins like crazy!"
+   ]
+  ]
+ },
+ "floor_us_chicago": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "########################...###",
+   "########################...###",
+   "########################...###",
+   "####.#####.####.########...##.",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".....##.......................",
+   "#....####.............#.....##",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".............................."
+  ],
+  "things": [
+   [
+    2,
+    10,
+    2,
+    1,
+    "Vitrine de pizza / Pizza Window",
+    "Pizza funda que nem forma de bolo! Uma fatia dessas é almoço e janta.",
+    "Pizza as deep as a cake pan! One slice of that is lunch and dinner."
+   ],
+   [
+    16,
+    10,
+    2,
+    1,
+    "Vitrine do arcade / Arcade Window",
+    "Tem máquina de fliperama brilhando até na vitrine. A mão já começou a coçar!",
+    "There are arcade machines glowing right in the window. My hands are itching already!"
+   ],
+   [
+    5,
+    18,
+    3,
+    1,
+    "Caixas de jornal / Newspaper Boxes",
+    "Jornal numas caixinhas na calçada e ninguém vigiando. Oxe, aqui um confia no outro mesmo!",
+    "Newspapers in little boxes on the sidewalk and nobody watching. Wow, folks here really trust each other!"
+   ],
+   [
+    8,
+    18,
+    1,
+    1,
+    "Hidrante / Fire Hydrant",
+    "Hidrante igualzinho ao dos filmes! No calorão lá de casa, isso ia virar banho de rua.",
+    "A hydrant just like in the movies! In the heat back home, this would be a street shower."
+   ],
+   [
+    22,
+    18,
+    1,
+    1,
+    "Latas de lixo / Trash Cans",
+    "Lata de lixo de ferro, dessas que gato derruba de madrugada nos desenhos.",
+    "A metal trash can, the kind cats knock over in the middle of the night in cartoons."
+   ]
+  ]
+ },
+ "floor_us_midway_lab": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#.#.#.............##",
+   "#..................#",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##.................#",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    2,
+    4,
+    1,
+    1,
+    "Câmera / Camera",
+    "Câmera, luz e um pano azul enorme. Fiz pose de golpe, mas acho que ninguém gravou.",
+    "Camera, light and a huge blue sheet. I struck a fighting pose, but I doubt it was rolling."
+   ],
+   [
+    6,
+    3,
+    3,
+    1,
+    "Computador / Computer",
+    "Monitor de tubo e uma caixa cheia de disquete. Se sumir o disco 7, acabou-se o mundo.",
+    "A tube monitor and a box full of floppies. If disk 7 goes missing, it's all over."
+   ],
+   [
+    17,
+    3,
+    1,
+    1,
+    "Mural / Notice board",
+    "Um monte de papel pregado, e um deles já tá fugindo pela beirada.",
+    "So many papers pinned up, and one of them is already escaping off the edge."
+   ],
+   [
+    18,
+    4,
+    1,
+    1,
+    "Fliperama / Arcade cabinet",
+    "Todo colorido e de tela apagada. Até máquina tira um cochilo depois do almoço.",
+    "All those colors and the screen is off. Even machines take a nap after lunch."
+   ],
+   [
+    18,
+    10,
+    1,
+    2,
+    "Geladeirinha / Mini fridge",
+    "Latinha gelada, uma do lado da outra. É o combustível de quem vira a noite.",
+    "Cold cans, side by side. That's the fuel of people who work all night."
+   ]
+  ],
+  "cabinets": [
+   [
+    234,
+    115
+   ],
+   [
+    344,
+    115
+   ],
+   [
+    494,
+    115
+   ],
+   [
+    590,
+    125
+   ]
+  ]
+ },
+ "floor_us_la_e3": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   ".#....#######....#######....#.",
+   "..........##......##..........",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".##......##........##......##.",
+   ".##......###......###......##.",
+   "#......##..#......#..##......#",
+   "#......##............##......#",
+   "###...#####........#####...###",
+   "###...#####........#####...###",
+   ".............................."
+  ],
+  "things": [
+   [
+    7,
+    9,
+    2,
+    1,
+    "Faixa do controle / Controller Banner",
+    "Um controle maior do que eu pintado na faixa! Quem será que tem polegar pra isso?",
+    "A controller bigger than me, painted on a banner! Who has thumbs for that?"
+   ],
+   [
+    21,
+    9,
+    2,
+    1,
+    "Faixa 3D / 3D Banner",
+    "Era 3D! Diz que agora o boneco anda até pra dentro da tela. Eu só acredito vendo.",
+    "3D era! They say the hero can even walk INTO the screen now. I'll believe it when I see it."
+   ],
+   [
+    10,
+    10,
+    2,
+    1,
+    "Palmeira na caixa / Boxed Palm Tree",
+    "Desse tamanho e plantada numa caixinha! A carnaúba lá de casa ia achar graça.",
+    "That tall and planted in a little box! The wild palms back home would have a laugh."
+   ],
+   [
+    6,
+    22,
+    5,
+    1,
+    "Canteiro / Planter",
+    "Cada planta no seu canto, tudo aparadinho. O jardineiro daqui deve usar régua.",
+    "Every plant in its spot, all neatly trimmed. The gardener here must use a ruler."
+   ]
+  ]
+ },
+ "floor_us_e3_floor": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##................##",
+   "##...............###",
+   "##................##",
+   "##................##",
+   "###..............###",
+   "##................##",
+   "##................##",
+   "##................##",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    6,
+    1,
+    2,
+    "Estande / Little booth",
+    "TV, cartaz e balcão num cantinho só. É bem mais arrumado que meu quarto.",
+    "TV, poster and counter in one little nook. Way tidier than my bedroom."
+   ],
+   [
+    3,
+    4,
+    2,
+    1,
+    "Três monitores / Three monitors",
+    "Três telas apagadas embaixo de um letreiro aceso. Já, já começa alguma coisa, tô sentindo.",
+    "Three dark screens under a glowing sign. Something's about to start, I can feel it."
+   ],
+   [
+    11,
+    4,
+    2,
+    1,
+    "Fliperamas / Arcade row",
+    "Um fliperama encostado no outro, tudo de tela acesa. Parece fila da merenda.",
+    "Cabinets shoulder to shoulder, every screen lit. Looks like the school lunch line."
+   ],
+   [
+    13,
+    4,
+    2,
+    1,
+    "Telão / Giant screen",
+    "Morro verde e céu azul numa tela desse tamanho. O pescoço dói, mas o olho agradece.",
+    "Green hills and blue sky on a screen this big. My neck hurts, but my eyes say thanks."
+   ],
+   [
+    16,
+    4,
+    1,
+    1,
+    "Cabine futurista / Future booth",
+    "Luz roxa, luz azul e duas máquinas lá no fundo. É uma nave, só falta a escotilha.",
+    "Purple light, blue light, two machines in the back. It's a spaceship minus the hatch."
+   ]
+  ],
+  "cabinets": [
+   [
+    40,
+    145
+   ],
+   [
+    108,
+    145
+   ],
+   [
+    180,
+    145
+   ],
+   [
+    235,
+    145
+   ],
+   [
+    318,
+    145
+   ],
+   [
+    390,
+    145
+   ],
+   [
+    463,
+    145
+   ],
+   [
+    525,
+    145
+   ],
+   [
+    592,
+    145
+   ],
+   [
+    62,
+    215
+   ],
+   [
+    60,
+    295
+   ],
+   [
+    60,
+    365
+   ],
+   [
+    566,
+    215
+   ],
+   [
+    566,
+    300
+   ],
+   [
+    570,
+    365
+   ]
+  ]
+ },
+ "floor_us_california": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############.###############",
+   "#############...##############",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".##........................##.",
+   ".###......##########......###.",
+   "####......................####",
+   "###........................###",
+   "############......############",
+   "############......############",
+   "##..........................##",
+   "##..........................##"
+  ],
+  "things": [
+   [
+    9,
+    7,
+    2,
+    1,
+    "Prancha de surfe / Surfboard",
+    "Uma prancha mais alta que eu! No rio lá de casa não tem onda, mas eu ia tentar.",
+    "A board taller than me! The river back home has no waves, but I'd still try."
+   ],
+   [
+    14,
+    5,
+    1,
+    1,
+    "Vista do mar / Ocean View",
+    "Roda-gigante, montanha-russa e o mar atrás. Queria levar esse vento pra casa!",
+    "A Ferris wheel, a roller coaster and the sea behind them. I wish I could take this breeze home!"
+   ],
+   [
+    20,
+    7,
+    2,
+    1,
+    "Balcão da barraca / Snack Stand",
+    "Caixa registradora e uns copos coloridos. Será que aqui tem suco de caju?",
+    "A cash register and some colorful cups. Think they have cashew juice here?"
+   ],
+   [
+    19,
+    7,
+    1,
+    1,
+    "Quadro de giz / Chalkboard",
+    "Tudo escrito a giz e em inglês. Se eu só apontar com o dedo, será que me entendem?",
+    "All in chalk, and all in English. If I just point at it, think they'll understand me?"
+   ],
+   [
+    12,
+    17,
+    6,
+    1,
+    "Mureta / Ledge",
+    "Mureta comprida, com rampinha na ponta e quina gasta. Aqui passou foi skate, viu?",
+    "A long ledge with sloped ends and worn edges. Plenty of skateboards came through here!"
+   ]
+  ]
+ },
+ "floor_us_seattle": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "#################..###########",
+   "########.######.......###.####",
+   "..#........#...............#..",
+   "..#........#...............#..",
+   "#.#........#...............#.#",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "#.............................",
+   "####......................####",
+   "####......................####",
+   "####......................####",
+   "####......................####",
+   "###..#.###..........###.#..###",
+   "############......############"
+  ],
+  "things": [
+   [
+    22,
+    8,
+    2,
+    1,
+    "Barraca de café / Coffee Stand",
+    "Máquina de café que chia feito panela de pressão. Vovó ia perguntar cadê o cuscuz.",
+    "A coffee machine that hisses like a pressure cooker. Grandma would ask where the couscous is."
+   ],
+   [
+    4,
+    8,
+    4,
+    1,
+    "Bicicletário / Bike Rack",
+    "Lugar pra um monte de bicicleta e não tem nenhuma. Nesse frio, eu também vinha era de ônibus.",
+    "Room for a bunch of bikes and not one here. In this cold, I'd take the bus too."
+   ],
+   [
+    9,
+    8,
+    2,
+    1,
+    "Moitas redondas / Round Bushes",
+    "Moita redondinha, parece que cortaram com uma cuia. Igual ao meu cabelo!",
+    "Perfectly round bushes, like someone trimmed them with a bowl. Just like my haircut!"
+   ],
+   [
+    7,
+    22,
+    2,
+    1,
+    "Banco de madeira / Wooden Bench",
+    "Banco bom pra ver o povo passar. Só falta a cadeira de macarrão da vizinha do lado.",
+    "A good bench for people-watching. All it needs is the neighbor's porch chair beside it."
+   ],
+   [
+    3,
+    18,
+    1,
+    2,
+    "Lixeira de pedra / Stone Bin",
+    "Até a lixeira é chique, toda de pedra. Dá é pena de jogar papel de bala.",
+    "Even the trash bin is fancy, all stone. I'd feel bad tossing a candy wrapper in it."
+   ]
+  ]
+ },
+ "floor_mercado_hall": {
+  "rows": [
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "##############################",
+   "#########..########..#########",
+   "#########..########..#########",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   "..............................",
+   ".............................."
+  ],
+  "things": [
+   [
+    4,
+    11,
+    2,
+    1,
+    "Grelha / Wall Vent",
+    "Sai um ventinho fresco daqui. Com a cara bem pertinho, é meu ar-condicionado particular.",
+    "A cool little breeze comes out of here. Face up close, it's my own private air conditioner."
+   ],
+   [
+    13,
+    11,
+    4,
+    1,
+    "Azulejos / Painted Tiles",
+    "Florzinha por florzinha, tudo igualzinho. Fui contar, cheguei em quarenta e me perdi.",
+    "Flower after flower, all exactly alike. I tried counting, got to forty and lost track."
+   ],
+   [
+    17,
+    11,
+    1,
+    1,
+    "Coluna de tijolo / Brick Pillar",
+    "Tijolo velho e geladinho. Lugar perfeito pra contar até dez de olho fechado no esconde-esconde.",
+    "Cool old bricks. The perfect spot to shut your eyes and count to ten for hide-and-seek."
+   ],
+   [
+    23,
+    11,
+    4,
+    1,
+    "Bandeirinhas / Party Flags",
+    "Bandeirinha de São João lá no alto: verde, azul, vermelha, amarela. Só faltou o milho assado.",
+    "June festival flags way up there: green, blue, red, yellow. All that's missing is roasted corn."
+   ]
+  ]
+ },
+ "la_press": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "garage_valley": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "###..####........###",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": []
+ },
+ "floor_mall_games": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####............####",
+   "####............####",
+   "####.............###",
+   "###..............###",
+   "##................##",
+   "....................",
+   "....................",
+   "#######......#######",
+   "#######......#######"
+  ],
+  "things": [],
+  "cabinets": [
+   [
+    237,
+    165
+   ]
+  ]
+ },
+ "floor_santa_monica": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#####..######..#####",
+   "####............####",
+   "###..............###",
+   "###..............###",
+   "##................##",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": [],
+  "cabinets": [
+   [
+    247,
+    180
+   ],
+   [
+    295,
+    180
+   ],
+   [
+    344,
+    180
+   ],
+   [
+    392,
+    180
+   ],
+   [
+    100,
+    215
+   ],
+   [
+    72,
+    252
+   ],
+   [
+    540,
+    215
+   ],
+   [
+    568,
+    252
+   ],
+   [
+    45,
+    290
+   ],
+   [
+    595,
+    290
+   ]
+  ]
+ },
+ "floor_deep_dish": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "###..............###",
+   "###...............##",
+   "###................#",
+   "##..................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": []
+ },
+ "floor_lar_sala": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##............######",
+   "#..................#",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_cozinha": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".......#############",
+   ".......#############",
+   ".......#############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": []
+ },
+ "floor_lar_taipa": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#.....##############",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_moderna": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##########....######",
+   "####.............###",
+   "####.............###",
+   "####..............##",
+   "####..............##",
+   "###................#",
+   "##.................#",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_avos": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#........###....####",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_costura": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....###############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_games": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####............####",
+   "####............####",
+   "####.............###",
+   "###..............###",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": []
+ },
+ "floor_lar_musica": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_tatami": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_apto_jp": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##....#.......#................#####",
+   "##................................##",
+   "#####...##########...###############",
+   "#####...##########...###############",
+   "#####...##########...###############",
+   "#####...##########...###############",
+   "#####......#######...######...######",
+   "##...................##.###...######",
+   "##...###.....####.................##",
+   "##...###...#.####......#..........##",
+   "##.........#.####......#..........##",
+   "##.........#...........#..........##",
+   "################..##################",
+   "################..##################",
+   "################..##################",
+   "################..##################",
+   "##........#####...###.............##",
+   "##................................##",
+   "##############################...###",
+   "##############################...###",
+   "##############################...###",
+   "##############################...###"
+  ],
+  "things": [
+   [
+    6,
+    5,
+    1,
+    1,
+    "Roupa na varanda / Balcony Laundry",
+    "Cada camisa no seu cabide, tudo na mesma distância. Aqui até a roupa respeita a fila.",
+    "Each shirt on its own hanger, all evenly spaced. Even the laundry stands in line here."
+   ],
+   [
+    17,
+    4,
+    5,
+    1,
+    "Vista dos telhados / Rooftop View",
+    "Tem tanto fio no céu que parece pauta de música. Só falta passarinho pra virar nota.",
+    "So many wires in the sky, it looks like sheet music. All it needs is birds for the notes."
+   ],
+   [
+    31,
+    5,
+    3,
+    1,
+    "Máquina de lavar / Washing Machine",
+    "Mora na varanda e sai andando quando centrifuga. O vizinho de baixo sabe de cor o dia da lavagem.",
+    "It lives on the balcony and goes for a walk when it spins. The downstairs neighbor knows laundry day by heart."
+   ],
+   [
+    2,
+    11,
+    3,
+    1,
+    "Cômoda / Chest of Drawers",
+    "Cinco gavetas e nenhuma emperrada. Lá em casa, gaveta boa é a que abre com chute.",
+    "Five drawers and not one sticks. Back home, a good drawer is one that opens with a kick."
+   ],
+   [
+    5,
+    13,
+    3,
+    2,
+    "Mesa baixa / Low Table",
+    "Três copinhos de chá e nenhuma cadeira. Ajoelhei, e a perna dormiu antes de mim.",
+    "Three little teacups and no chairs. I knelt down, and my legs fell asleep before I did."
+   ],
+   [
+    12,
+    11,
+    6,
+    1,
+    "Cozinha do apê / Apartment Kitchen",
+    "Duas bocas de fogão, e daqui sai janta pra quatro. Minha tia ia pedir pra ver de novo.",
+    "Two burners, and dinner for four comes out of here. My aunt would ask to see it again."
+   ],
+   [
+    21,
+    12,
+    2,
+    1,
+    "Geladeira de recados / Message Fridge",
+    "A família conversa por bilhete com ímã. O maior de todos é a conta de luz.",
+    "The family talks through notes and magnets. The biggest one is the electric bill."
+   ],
+   [
+    24,
+    11,
+    3,
+    2,
+    "Cama e pôsteres / Bed & Posters",
+    "Três pôsteres bem em cima do travesseiro. Dormir com tanto herói olhando deve cansar.",
+    "Three posters right above the pillow. Sleeping with that many heroes watching must be tiring."
+   ],
+   [
+    30,
+    12,
+    4,
+    1,
+    "TV do quarto / Bedroom TV",
+    "Dois controles, revista aberta e o dever de casa embaixo de tudo. Isso é igual em todo canto do mundo.",
+    "Two controllers, an open magazine and the homework under it all. Some things are the same all over the world."
+   ],
+   [
+    10,
+    21,
+    3,
+    1,
+    "Sapateira / Shoe Rack",
+    "Sapato fica do lado de fora. Ainda bem que hoje eu vim com a meia sem furo.",
+    "Shoes stay outside. Good thing I wore the socks without holes today."
+   ]
+  ]
+ },
+ "floor_lar_kotatsu": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#.....##############",
+   "#...................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_us_sala": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##########....######",
+   "####.............###",
+   "####.............###",
+   "####..............##",
+   "####..............##",
+   "###................#",
+   "##.................#",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_lar_us_cozinha": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".......#############",
+   ".......#############",
+   ".......#############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": []
+ },
+ "floor_lar_us_porao": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####............####",
+   "####............####",
+   "####.............###",
+   "###..............###",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "#######......#######"
+  ],
+  "things": []
+ },
+ "floor_loja_ramen": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "######...####.###........###########",
+   "####..........###........###########",
+   "##.................#.....###########",
+   "#####################...############",
+   "#####################...############",
+   "#####################...############",
+   "#####################...############",
+   "####################.....###########",
+   "#########...####.........###########",
+   "##.................#.....##.......##",
+   "####################.....##.......##",
+   "####################..............##",
+   "####################..............##",
+   "####################.....##...######",
+   "####################.....##.......##",
+   "##.##############........##.......##",
+   "##.......................####.....##",
+   "##.###...###..###..#.....#####....##",
+   "##.###...###..###..#.....######...##",
+   "##.###...###..###..#.....######...##",
+   "##.###...###..###..#.....#####....##",
+   "#####################..#############",
+   "#####################..#############"
+  ],
+  "things": [
+   [
+    4,
+    4,
+    2,
+    1,
+    "Quarto do cozinheiro / Cook's Room",
+    "O dono mora em cima da loja. O despertador dele é o cheiro do caldo.",
+    "The owner lives above the shop. His alarm clock is the smell of the broth."
+   ],
+   [
+    9,
+    4,
+    4,
+    1,
+    "TV de cima / Upstairs TV",
+    "Depois do último freguês, ela passa sumô bem baixinho. Quando o chão treme, é o trem.",
+    "After the last customer it plays sumo, very quietly. When the floor shakes, that's just the train."
+   ],
+   [
+    2,
+    12,
+    7,
+    1,
+    "Panelões de caldo / Broth Pots",
+    "O caldo tá no fogo desde ontem. Ele dormiu menos que eu no avião.",
+    "The broth has been on since yesterday. It got less sleep than I did on the plane."
+   ],
+   [
+    12,
+    12,
+    4,
+    1,
+    "Pia da cozinha / Kitchen Sink",
+    "A tigela é lavada, enxuta e guardada antes de o freguês chegar na esquina.",
+    "The bowl is washed, dried and put away before the customer reaches the corner."
+   ],
+   [
+    3,
+    19,
+    14,
+    1,
+    "Balcão do ramen / Ramen Counter",
+    "Sete bancos e nenhuma conversa. Quem fala deixa o macarrão esfriar.",
+    "Seven stools and not one conversation. Whoever talks lets the noodles go cold."
+   ],
+   [
+    9,
+    21,
+    3,
+    4,
+    "Pauzinhos / Chopsticks",
+    "Um copo cheio de pauzinhos em cada mesa. O meu par sempre quebra torto.",
+    "A cup full of chopsticks on every table. My pair always splits crooked."
+   ],
+   [
+    27,
+    12,
+    2,
+    1,
+    "Máquina do beco / Alley Drink Machine",
+    "Brilha sozinha no beco. Suco gelado e café quente, os dois em lata. Ainda não sei como.",
+    "It glows all alone in the alley. Cold juice and hot coffee, both in cans. I still don't know how."
+   ],
+   [
+    30,
+    17,
+    4,
+    1,
+    "Bicicleta de entrega / Delivery Bike",
+    "Entrega sopa sem derramar uma gota. Eu, de bicicleta, já perdi um pão inteiro.",
+    "It delivers soup without spilling a drop. On my bike, I once lost an entire loaf of bread."
+   ]
+  ]
+ },
+ "floor_loja_konbini": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "######.#####.####...######........##",
+   "#####.............................##",
+   "##..............##.............#..##",
+   "##.........#........#............###",
+   "#####..#############################",
+   "#####..#############################",
+   "#####..#############################",
+   "#####..#############################",
+   "##.......##################....#####",
+   "##........................#....#####",
+   "##..###....###....###.....##########",
+   "##..###....###....###.....##########",
+   "##..###....###....###.............##",
+   "##..###....###....###.............##",
+   "##..###....###....###.........######",
+   "##..###....###....###.........######",
+   "##..###....###....###.........######",
+   "##................................##",
+   "##................................##",
+   "##.#######...##...##..............##",
+   "##.#######...##...##..............##",
+   "###############...##################",
+   "###############...##################"
+  ],
+  "things": [
+   [
+    2,
+    4,
+    3,
+    2,
+    "Caixas do estoque / Stock Boxes",
+    "Cada caixa tem dia, hora e lugar. No meu quarto nem eu tenho lugar.",
+    "Every box has a day, a time and a place. In my room, not even I have a place."
+   ],
+   [
+    13,
+    4,
+    4,
+    1,
+    "Mesa dos funcionários / Staff Desk",
+    "TV, telefone e um relógio bem em cima. O intervalo dura quinze minutos, e o relógio não perdoa.",
+    "A TV, a phone and a clock right above. Breaks last fifteen minutes, and that clock shows no mercy."
+   ],
+   [
+    21,
+    4,
+    5,
+    1,
+    "Engradados / Bottle Crates",
+    "Garrafa vazia separada por cor. Até o lixo daqui é mais arrumado que a minha gaveta.",
+    "Empty bottles sorted by color. Even the trash here is tidier than my drawer."
+   ],
+   [
+    31,
+    6,
+    1,
+    1,
+    "Pé de caqui / Persimmon Tree",
+    "Um pé de caqui nos fundos da loja. É a única coisa por aqui sem código de barras.",
+    "A persimmon tree behind the shop. It's the only thing around here without a barcode."
+   ],
+   [
+    9,
+    12,
+    16,
+    1,
+    "Parede de bebidas / Wall of Drinks",
+    "Tem mais chá sem açúcar que refrigerante. Li três rótulos e escolhi pela cor.",
+    "There's more unsweetened tea than soda. I read three labels and picked by color."
+   ],
+   [
+    4,
+    14,
+    3,
+    7,
+    "Macarrão de copo / Cup Noodles",
+    "Fica pronto em três minutos. Passei vinte escolhendo.",
+    "Ready in three minutes. It took me twenty to choose."
+   ],
+   [
+    18,
+    14,
+    3,
+    7,
+    "Bolinhos de arroz / Rice Balls",
+    "Triângulo de arroz com embalagem de três abas. Puxei a errada e a alga ficou no plástico.",
+    "A rice triangle in a three-tab wrapper. I pulled the wrong one and the seaweed stayed in the plastic."
+   ],
+   [
+    31,
+    15,
+    3,
+    1,
+    "Estufa do caixa / Hot Case",
+    "Pãozinho no vapor, coladinho no caixa. É aqui que some o troco de todo mundo.",
+    "Steamed buns, right next to the register. This is where everybody's change disappears."
+   ],
+   [
+    3,
+    23,
+    7,
+    2,
+    "Revistas / Magazines",
+    "Tem quem leia a revista inteira em pé. Ninguém compra e ninguém reclama.",
+    "Some people read the whole magazine standing up. Nobody buys and nobody complains."
+   ]
+  ]
+ },
+ "floor_loja_diner": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##########################.....#####",
+   "##................#...####........##",
+   "##...######.......#...#####.......##",
+   "##...######.......#......#........##",
+   "##................#......#........##",
+   "#########..##########..#####..######",
+   "#########..##########..#####..######",
+   "#########..##########..#####..######",
+   "##.............................##.##",
+   "##..####################.......##.##",
+   "##..#####################.........##",
+   "##..####################..........##",
+   "##................................##",
+   "##................................##",
+   "##.##########.........##########..##",
+   "##.##########.........##########..##",
+   "##.##########.........##########..##",
+   "##.##########.........##########..##",
+   "##................................##",
+   "##................................##",
+   "##................................##",
+   "################...#################",
+   "################...#################"
+  ],
+  "things": [
+   [
+    2,
+    4,
+    6,
+    1,
+    "Chapa / Griddle",
+    "Hambúrguer na chapa chia que nem rádio fora da estação. Quando muda o chiado, tá no ponto.",
+    "Burgers on the griddle hiss like a radio between stations. When the hiss changes, they're done."
+   ],
+   [
+    5,
+    6,
+    6,
+    2,
+    "Bancada / Prep Table",
+    "Prato, pão, alface e uma faca do tamanho do meu braço. Vou ficar do lado de cá.",
+    "Plates, buns, lettuce and a knife as long as my arm. I'll stay on this side."
+   ],
+   [
+    19,
+    4,
+    2,
+    1,
+    "Espelho / Mirror",
+    "Treinei três caras de quem mora aqui. Nenhuma convenceu.",
+    "I practiced three faces of someone who lives here. None of them worked."
+   ],
+   [
+    26,
+    6,
+    1,
+    1,
+    "Cesta de basquete / Basketball Hoop",
+    "A cesta fica do lado das lixeiras. Errou, tem que buscar a bola pelo cheiro.",
+    "The hoop is right by the trash cans. Miss, and you find the ball by smell."
+   ],
+   [
+    4,
+    13,
+    3,
+    3,
+    "Tortas / Pies",
+    "Duas tortas debaixo do vidro. Numa falta um pedaço e ninguém se entregou.",
+    "Two pies under glass. One is missing a slice, and nobody has confessed."
+   ],
+   [
+    8,
+    13,
+    16,
+    3,
+    "Balcão comprido / Long Counter",
+    "Onze bancos vermelhos que giram. Só sossego depois de testar todos.",
+    "Eleven red stools that spin. I can't relax until I've tested every one."
+   ],
+   [
+    31,
+    12,
+    2,
+    2,
+    "Jukebox / Jukebox",
+    "Três músicas por uma moeda. Alguém escolheu a mesma nas três.",
+    "Three songs for one coin. Somebody picked the same one all three times."
+   ],
+   [
+    3,
+    18,
+    10,
+    4,
+    "Sofás vermelhos / Red Booths",
+    "No verão o sofá gruda na perna. Levantar faz um barulho que todo mundo finge que não ouviu.",
+    "In summer the seat sticks to your legs. Getting up makes a noise everyone pretends not to hear."
+   ]
+  ]
+ },
+ "floor_loja_esquina": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "########.......#####",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "##................##",
+   "#..................#",
+   "...................#",
+   "....................",
+   "#########..#########"
+  ],
+  "things": []
+ },
+ "floor_chicago_l": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "######.######.######",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    8,
+    5,
+    3,
+    1,
+    "Bilheteria / Ticket Booth",
+    "O buraco do vidro é bem na altura do meu nariz. E os papéis colados ali têm uma letra miúda que só.",
+    "The hole in the glass is right at nose height. And the notices taped up there have tiny, tiny print."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Relógio / Station Clock",
+    "Relógio de número romano. Demorei tanto pra ler que, quando acertei, a hora já era outra.",
+    "A clock with Roman numerals. It took me so long to read that by then it was already later."
+   ],
+   [
+    7,
+    5,
+    1,
+    1,
+    "Trem pra Los Angeles / Los Angeles train",
+    "Los Angeles: duas noites de trem. Eu fico atrás da faixa amarela, que não sou besta nem nada.",
+    "Los Angeles: two nights by train. I'm staying behind the yellow line, I'm no fool."
+   ],
+   [
+    14,
+    5,
+    1,
+    1,
+    "Trem pra Seattle / Seattle train",
+    "Seattle: duas noites de trem, lá em cima, quase no Canadá. Dizem que você sai com sol e chega com chuva.",
+    "Seattle: two nights by train, way up near Canada. They say you leave in the sun and arrive in the rain."
+   ]
+  ]
+ },
+ "floor_kyoto_trem": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.###.######.###.##",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    8,
+    5,
+    3,
+    1,
+    "Bilheteria / Ticket Booth",
+    "O buraco do vidro é bem na altura do meu nariz. E os papéis colados ali têm uma letra miúda que só.",
+    "The hole in the glass is right at nose height. And the notices taped up there have tiny, tiny print."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Relógio / Station Clock",
+    "Relógio de número romano. Demorei tanto pra ler que, quando acertei, a hora já era outra.",
+    "A clock with Roman numerals. It took me so long to read that by then it was already later."
+   ],
+   [
+    2,
+    4,
+    1,
+    1,
+    "Trilhos / Tracks",
+    "Dá pra ver os trilhos, mas daqui não sai trem. O de Tóquio é no arco do lado.",
+    "You can see the tracks, but no train leaves from here. The one to Tokyo is the next arch over."
+   ],
+   [
+    17,
+    4,
+    1,
+    1,
+    "Vitral / Fan Window",
+    "Ferro fininho que nem renda, com vidro azul no meio. O trem de Osaka é no arco do lado.",
+    "Iron as fine as lace, with blue glass in between. The train to Osaka is the next arch over."
+   ]
+  ]
+ },
+ "floor_tokyo_lock": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "##.###.######.###.##",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    8,
+    5,
+    3,
+    1,
+    "Bilheteria / Ticket Booth",
+    "O buraco do vidro é bem na altura do meu nariz. E os papéis colados ali têm uma letra miúda que só.",
+    "The hole in the glass is right at nose height. And the notices taped up there have tiny, tiny print."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Relógio / Station Clock",
+    "Relógio de número romano. Demorei tanto pra ler que, quando acertei, a hora já era outra.",
+    "A clock with Roman numerals. It took me so long to read that by then it was already later."
+   ],
+   [
+    2,
+    4,
+    1,
+    1,
+    "Trilhos / Tracks",
+    "Dá pra ver os trilhos, mas daqui não sai trem. O de Kyoto é no arco do lado.",
+    "You can see the tracks, but no train leaves from here. The one to Kyoto is the next arch over."
+   ],
+   [
+    17,
+    4,
+    1,
+    1,
+    "Vitral / Fan Window",
+    "Ferro fininho que nem renda, com vidro azul no meio. O trem de Akihabara é no arco do lado.",
+    "Iron as fine as lace, with blue glass in between. The train to Akihabara is the next arch over."
+   ]
+  ]
+ },
+ "floor_narita_terminal": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..######..######..#",
+   "#..######..######..#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    4,
+    2,
+    1,
+    "Janelão / Big Window",
+    "Avião, carrinho de bagagem e pista até onde a vista alcança. Dá um frio na barriga, mas do bom.",
+    "A plane, a baggage truck and runway as far as I can see. It gives me the good kind of butterflies."
+   ],
+   [
+    3,
+    6,
+    5,
+    1,
+    "Check-in / Check-in Desk",
+    "Dois computadores bege e nenhuma fila. Se todo balcão fosse assim, o povo viajava mais.",
+    "Two beige computers and no line. If every counter were like this, folks would travel more."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Carrinhos de mala / Luggage Carts",
+    "Carrinhos de mala, um engatado no outro. Com um pinguinho de óleo, dava uma corrida das boas.",
+    "Luggage carts, hooked together. A tiny drop of oil and we'd have ourselves a fine race."
+   ],
+   [
+    12,
+    6,
+    5,
+    1,
+    "Esteira de malas / Baggage Belt",
+    "A mala sobe nessa esteira e some lá pra dentro. Queria ir junto só pra ver aonde vai dar.",
+    "Bags ride up this belt and vanish inside. I'd love to tag along just to see where it goes."
+   ],
+   [
+    17,
+    4,
+    2,
+    1,
+    "Telefones / Pay Phones",
+    "Dois telefones, um do lado do outro. Dava pra ligar de um pro outro e bater papo de mim pra mim.",
+    "Two phones side by side. I could call one from the other and have a nice chat with myself."
+   ]
+  ]
+ },
+ "floor_usa_terminal": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#..######..######..#",
+   "#..######..######..#",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    4,
+    2,
+    1,
+    "Janelão / Big window",
+    "Avião azul e branco paradinho no sol. Daqui parece brinquedo, mas cabe minha rua toda dentro.",
+    "A blue and white plane parked in the sun. Looks like a toy from here, but my whole street would fit inside."
+   ],
+   [
+    3,
+    6,
+    2,
+    1,
+    "Balcão / Check-in desk",
+    "Computador, balança e esteira. Minha mochila só pesa por causa da farofa.",
+    "Computer, scale and conveyor belt. My backpack is only heavy because of the farofa."
+   ],
+   [
+    11,
+    5,
+    1,
+    1,
+    "Carrinhos / Luggage carts",
+    "Dois carrinhos engatados num abraço. Aposto que um tem aquela roda que puxa pro lado.",
+    "Two carts tangled in a hug. I bet one of them has that wheel that pulls sideways."
+   ],
+   [
+    12,
+    6,
+    5,
+    1,
+    "Guichê vazio / Empty counter",
+    "Cadeira vazia e o relógio marcando três horas. Só pode ser a hora do cafezinho.",
+    "An empty chair and the clock says three. It has to be the coffee break."
+   ],
+   [
+    17,
+    4,
+    2,
+    1,
+    "Telefones / Pay phones",
+    "Dois telefones públicos na parede. Ligar daqui pra casa ia comer moeda que só!",
+    "Two pay phones on the wall. Calling home from here would gobble coins like crazy!"
+   ]
+  ]
+ },
+ "floor_retro_seattle": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#........###....####",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    5,
+    3,
+    1,
+    "Janela / Window",
+    "O sol entra e estende um tapete de luz no piso. Dá vontade de pisar descalço.",
+    "The sun comes in and rolls out a carpet of light on the tiles. Makes you want to go barefoot."
+   ],
+   [
+    9,
+    6,
+    3,
+    1,
+    "Vitrine de controles / Controller case",
+    "Tem controle de um botão só e tem controle de seis. Minha mão quis os dois ao mesmo tempo.",
+    "This one has a single button, that one has six. My hands want both at once."
+   ],
+   [
+    12,
+    5,
+    3,
+    1,
+    "Placa dourada / Brass plaque",
+    "Placa tão lustrada que dá pra ajeitar o cabelo nela. Ajeitei.",
+    "A plaque so shiny you can fix your hair in it. So I did."
+   ],
+   [
+    16,
+    6,
+    3,
+    1,
+    "Controles gastos / Worn-out controllers",
+    "Três controles com o direcional liso de tanto golpe especial. O dedão do dono merecia uma vitrine também.",
+    "Three controllers, their D-pads worn smooth from all those special moves. The owner's thumb deserves a case too."
+   ]
+  ]
+ },
+ "floor_museu_cinema": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#........###....####",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#..................#",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    1,
+    5,
+    3,
+    1,
+    "Janela / Window",
+    "O sol entra e estende um tapete de luz no piso. Dá vontade de pisar descalço.",
+    "The sun comes in and rolls out a carpet of light on the tiles. Makes you want to go barefoot."
+   ],
+   [
+    9,
+    6,
+    3,
+    1,
+    "Pedras pintadas / Painted rocks",
+    "Bicho vermelho pintado na pedra há milhares de anos. E eu levo bronca por riscar a carteira!",
+    "Red animals painted on rock thousands of years ago. And I get in trouble for doodling on my desk!"
+   ],
+   [
+    12,
+    5,
+    3,
+    1,
+    "Placa dourada / Brass plaque",
+    "Placa tão lustrada que dá pra ajeitar o cabelo nela. Ajeitei.",
+    "A plaque so shiny you can fix your hair in it. So I did."
+   ],
+   [
+    16,
+    6,
+    3,
+    1,
+    "Potes antigos / Ancient pots",
+    "Três potes velhos que só. Será que ainda tem merenda de antigamente lá no fundo?",
+    "Three really, really old pots. I wonder if there's still some ancient snack at the bottom."
+   ]
+  ]
+ },
+ "floor_electric_norte": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....###############",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    5,
+    5,
+    2,
+    1,
+    "TV na bancada / TV on the Bench",
+    "Barra colorida no talo! Vixe, tomara que a imagem volte antes do desenho.",
+    "Color bars at full blast! I hope the picture comes back before the cartoons start."
+   ],
+   [
+    7,
+    5,
+    2,
+    1,
+    "Osciloscópio / Oscilloscope",
+    "Uma linha verde que não para de pular. Parece jogo de nave, só que sem a nave.",
+    "A green line that won't stop jumping. It's like a space game, minus the ship."
+   ],
+   [
+    11,
+    5,
+    2,
+    1,
+    "Videogame aberto / Opened Console",
+    "Eita, abriram o bichinho! A placa verde parece uma cidade vista do avião.",
+    "Whoa, they opened the poor thing up! The green board looks like a city seen from a plane."
+   ],
+   [
+    13,
+    5,
+    2,
+    1,
+    "Videogame preto / Black Console",
+    "Tiraram a tampa e o fio tá pendurado. Mesmo assim, ele tem pinta de veloz.",
+    "Its lid is off and its cord is dangling. It still looks fast, though."
+   ],
+   [
+    15,
+    5,
+    5,
+    1,
+    "Estante de peças / Parts Shelf",
+    "TV pequena, som de fita, gavetinha de parafuso... Aqui nada é lixo, tudo é peça.",
+    "A tiny TV, a tape stereo, little bins of screws... Nothing here is junk, it's all parts."
+   ]
+  ]
+ },
+ "floor_cafe_retro": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....##########.....",
+   ".....##########.....",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    6,
+    6,
+    2,
+    1,
+    "Estufa de salgados / Snack Case",
+    "Croquete e guioza, tudo douradinho. Tem marca de nariz no vidro, e não é só a minha.",
+    "Golden croquettes and gyoza. There are nose prints on the glass, and not all of them are mine."
+   ],
+   [
+    10,
+    6,
+    3,
+    1,
+    "Bacia de frutas / Fruit Bowl",
+    "Laranja de sobra, e uma que rolou pra fora. Fugiu do liquidificador!",
+    "Plenty of oranges, and one that rolled away. It escaped the blender!"
+   ],
+   [
+    13,
+    6,
+    1,
+    1,
+    "Caixa registradora / Cash Register",
+    "A notinha já tá saindo. As teclas fazem mais barulho que o liquidificador.",
+    "The receipt is already poking out. Those keys are louder than the blender."
+   ],
+   [
+    14,
+    6,
+    1,
+    1,
+    "Molhos / Sauce Bottles",
+    "Um molho escuro e um vermelho. Aposto que um deles arde que só!",
+    "One dark sauce, one red. I bet one of them burns like crazy!"
+   ],
+   [
+    16,
+    4,
+    3,
+    1,
+    "Janela de treliça / Lattice Window",
+    "O sol passa pelos furinhos e desenha renda no chão. Enfeite de graça!",
+    "Sun slips through the little holes and draws lace on the floor. Free decoration!"
+   ]
+  ]
+ },
+ "floor_cafe_seattle": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   ".....##########.....",
+   ".....##########.....",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "#########..#########"
+  ],
+  "things": [
+   [
+    6,
+    6,
+    2,
+    1,
+    "Vitrine de doces / Pastry Case",
+    "Rosquinha, torta de maçã e um pão com furo no meio que eles chamam de bagel. Pedi o furo de brinde.",
+    "Donuts, apple pie and a roll with a hole in it called a bagel. I asked for the hole for free."
+   ],
+   [
+    10,
+    6,
+    3,
+    1,
+    "Máquina de café / Espresso Machine",
+    "Chia, apita e solta fumaça que nem trem. Tanto barulho pra encher uma xicrinha!",
+    "It hisses, whistles and puffs like a train. All that noise for one tiny cup!"
+   ],
+   [
+    13,
+    6,
+    1,
+    1,
+    "Caixa registradora / Cash Register",
+    "A notinha já tá saindo. As teclas fazem mais barulho que a máquina de café.",
+    "The receipt is already poking out. Those keys are louder than the coffee machine."
+   ],
+   [
+    14,
+    6,
+    1,
+    1,
+    "Xaropes / Syrup Bottles",
+    "Um é de baunilha, o outro de caramelo. Café com gosto de bala: minha avó ia rir uma semana.",
+    "One is vanilla, the other caramel. Coffee that tastes like candy: my grandma would laugh for a week."
+   ],
+   [
+    16,
+    4,
+    3,
+    1,
+    "Janela / Window",
+    "A chuva escorre no vidro e a rua vira aquarela. Por isso que aqui se toma tanto café.",
+    "Rain runs down the glass and turns the street into a watercolor. No wonder they drink so much coffee here."
+   ]
+  ]
+ },
+ "floor_times_square": {
+  "rows": [
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "####################",
+   "#####..######..#####",
+   "####............####",
+   "###..............###",
+   "###..............###",
+   "##................##",
+   "##................##",
+   "....................",
+   "....................",
+   "....................",
+   "########....########"
+  ],
+  "things": [
+   [
+    4,
+    5,
+    1,
+    1,
+    "Guichê de fichas / Token Booth",
+    "Uma ficha na mão vale mais que nota grande. Pena que acaba num piscar de olhos.",
+    "One token in your hand beats a big bill. Too bad it's gone in the blink of an eye."
+   ],
+   [
+    7,
+    5,
+    6,
+    1,
+    "Máquinas do fundo / Back Row Cabinets",
+    "Quatro máquinas lado a lado, uma querendo apitar mais alto que a outra.",
+    "Four machines side by side, each one trying to beep louder than the next."
+   ],
+   [
+    14,
+    4,
+    1,
+    1,
+    "Quadro de recordes / High Score Board",
+    "Os melhores da casa, escritos a giz. No topo tá o dono: veio de Nova York e botou Times Square até no letreiro.",
+    "The best players in the house, in chalk. The owner is on top: he came from New York and even put Times Square on the sign."
+   ],
+   [
+    15,
+    5,
+    1,
+    1,
+    "Geladeira / Drinks Fridge",
+    "Garrafinha de toda cor, parece até fase de bônus. Encostar no vidro já refresca.",
+    "Little bottles in every color, like a bonus stage. Just leaning on the glass cools you off."
+   ],
+   [
+    18,
+    10,
+    2,
+    1,
+    "Máquina do carrão / Race Car Cabinet",
+    "Tem um carrão vermelho pintado na lateral. Mesmo parado, parece que já tá ganhando.",
+    "There's a big red car painted on the side. Even standing still, it looks like it's winning."
+   ]
+  ],
+  "cabinets": [
+   [
+    247,
+    180
+   ],
+   [
+    295,
+    180
+   ],
+   [
+    344,
+    180
+   ],
+   [
+    392,
+    180
+   ],
+   [
+    100,
+    215
+   ],
+   [
+    72,
+    252
+   ],
+   [
+    540,
+    215
+   ],
+   [
+    568,
+    252
+   ],
+   [
+    45,
+    290
+   ],
+   [
+    595,
+    290
+   ]
+  ]
+ },
+ "floor_casa_quintal": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "#####.......######..........########",
+   "##...................#....#.########",
+   "##....##..........................##",
+   "##................................##",
+   "####..............................##",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "#############..#...#################",
+   "####................####.####..#####",
+   "##########........................##",
+   "##########.....#...#..............##",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "#########...###......#.##.####.#####",
+   "####............####......####....##",
+   "####............####......####....##",
+   "####.............###.#............##",
+   "####.................#............##",
+   "#########..#########################",
+   "#########..#########################"
+  ],
+  "things": [
+   [
+    6,
+    6,
+    2,
+    1,
+    "Mangueira / Mango Tree",
+    "As mangas caem sozinhas de madrugada. Todo mundo aqui já pulou da cama achando que era ladrão.",
+    "The mangoes drop by themselves in the middle of the night. Everyone here has jumped out of bed thinking it was a burglar."
+   ],
+   [
+    12,
+    4,
+    4,
+    1,
+    "Tanque / Wash Tank",
+    "Um lado lava a farda da escola, o outro já foi piscina de boneco. O sabão é o mesmo.",
+    "One side washes my school uniform, the other has been a swimming pool for action figures. Same soap."
+   ],
+   [
+    21,
+    5,
+    1,
+    1,
+    "Varal / Clothesline",
+    "Duas camisas, uma calça e a toalha amarela. Começou a chover, a casa inteira corre pra cá. É o nosso esporte coletivo.",
+    "Two shirts, a pair of jeans and the yellow towel. When it starts raining, the whole house races out here. It's our team sport."
+   ],
+   [
+    28,
+    5,
+    6,
+    1,
+    "Banheiro de fora / Outhouse",
+    "A porta azul só tranca pelo lado de fora. Quem tá lá dentro canta alto, pra ninguém abrir.",
+    "The blue door only locks from the outside. Whoever's in there sings loudly so nobody opens it."
+   ],
+   [
+    7,
+    12,
+    1,
+    1,
+    "Filtro de barro / Clay Water Filter",
+    "Água do filtro de barro tem gosto de casa de vó. A da geladeira tem gosto de cebola.",
+    "Water from the clay filter tastes like Grandma's house. The water in the fridge tastes like onion."
+   ],
+   [
+    11,
+    12,
+    2,
+    1,
+    "Geladeira azul / Blue Fridge",
+    "Tem um pote de sorvete no congelador. Eu sei que é feijão, mas toda vez abro com esperança.",
+    "There's an ice cream tub in the freezer. I know it's beans, but I still open it with hope every time."
+   ],
+   [
+    4,
+    14,
+    6,
+    2,
+    "Mesa da cozinha / Kitchen Table",
+    "Garrafa térmica cheia e banana na cesta. Visita que fala \"é rapidinho\" só sai depois da janta.",
+    "A full thermos and bananas in the basket. Guests who say \"just for a minute\" leave after dinner."
+   ],
+   [
+    20,
+    13,
+    4,
+    1,
+    "Beliche / Bunk Bed",
+    "Em cima faz calor, embaixo cai farelo de biscoito. A gente resolve no par ou ímpar.",
+    "The top bunk is hot, the bottom one gets cookie crumbs. We settle it with odds or evens."
+   ],
+   [
+    12,
+    20,
+    3,
+    1,
+    "Retratos da família / Family Photos",
+    "No porta-retrato, eu na primeira série, sem os dentes da frente. A mãe mostra pra toda visita.",
+    "That's me in first grade, front teeth missing. Mom shows it to every single guest."
+   ],
+   [
+    26,
+    20,
+    4,
+    3,
+    "Cama de casal / Double Bed",
+    "Colcha esticada que nem campo de futebol de botão. Se eu deitar, vão descobrir pela marca.",
+    "A quilt as flat as a tabletop soccer pitch. If I lie down, the dent will give me away."
+   ]
+  ]
+ },
+ "floor_casa_sobrado": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##..####..###.#......#####.####.####",
+   "##..####......#......#####........##",
+   "##..####..........................##",
+   "##................................##",
+   "##............#......#............##",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "##############.......###############",
+   "##......................####......##",
+   "##.######.........................##",
+   "##.######............#.........#..##",
+   "##..####.............#............##",
+   "#########...##########............##",
+   "#########...##########............##",
+   "#########...##########............##",
+   "########......###....#..#.....#...##",
+   "####.................#............##",
+   "####............######........######",
+   "####............######........######",
+   "####..............####........######",
+   "#########..#########################",
+   "#########..#########################"
+  ],
+  "things": [
+   [
+    17,
+    3,
+    3,
+    1,
+    "Janela de cima / Upstairs Window",
+    "Da rua parece casa de um andar só. O de cima foi crescendo nos fundos, um décimo terceiro de cada vez.",
+    "From the street it looks like a one-storey house. The upstairs grew at the back, one Christmas bonus at a time."
+   ],
+   [
+    15,
+    3,
+    2,
+    1,
+    "Quadro do santo / Holy Picture",
+    "O santo fica bem no alto da escada. A vó diz que é pra ele ver quem desce correndo.",
+    "The holy picture hangs at the top of the stairs. Grandma says it's there to spot anyone who runs down."
+   ],
+   [
+    4,
+    4,
+    4,
+    3,
+    "Cama da vó / Grandma's Bed",
+    "Colcha de flor, dois travesseiros e um radinho escondido embaixo do esquerdo. É pra ouvir o terço, diz ela.",
+    "A flowered quilt, two pillows and a tiny radio hidden under the left one. For the rosary, she says."
+   ],
+   [
+    10,
+    4,
+    3,
+    1,
+    "Penteadeira / Vanity",
+    "Escova, perfume de alfazema e um espelho que a casa inteira usa escondido.",
+    "A brush, lavender perfume and a mirror the whole house uses in secret."
+   ],
+   [
+    22,
+    4,
+    4,
+    2,
+    "Beliche dos netos / Grandkids' Bunks",
+    "Quatro primos, duas camas e um lençol. Nas férias essa conta fecha.",
+    "Four cousins, two beds and one sheet. On vacation, that math works out."
+   ],
+   [
+    27,
+    4,
+    4,
+    1,
+    "Videogame dos netos / Grandkids' Console",
+    "Dois controles verdes com o fio esticado até o limite. O recorde da vó tá anotado no caderno.",
+    "Two green controllers with their cords stretched to the limit. Grandma's record is written down in the notebook."
+   ],
+   [
+    10,
+    12,
+    2,
+    1,
+    "Fogão / Stove",
+    "Duas panelas no fogo. Quem perguntar se falta muito vai descascar o alho.",
+    "Two pots on the go. Whoever asks if it's ready yet gets to peel the garlic."
+   ],
+   [
+    3,
+    14,
+    6,
+    2,
+    "Mesa de seis / Table for Six",
+    "Seis cadeiras e sempre tem sete pessoas. A vó almoça em pé e diz que prefere.",
+    "Six chairs and there are always seven people. Grandma eats standing up and says she likes it that way."
+   ],
+   [
+    14,
+    20,
+    3,
+    1,
+    "Cômoda dos retratos / Photo Cabinet",
+    "Batizado, formatura, casamento. No porta-retrato do canto, a vó de controle na mão.",
+    "A christening, a graduation, a wedding. And in the corner frame, Grandma holding a controller."
+   ],
+   [
+    31,
+    15,
+    1,
+    1,
+    "Cajueiro / Cashew Tree",
+    "A castanha fica pendurada do lado de fora do caju. É fruta que já vem com brinde.",
+    "The nut hangs on the outside of the cashew apple. A fruit that comes with a free gift."
+   ],
+   [
+    30,
+    22,
+    4,
+    3,
+    "Casinha do Fubá / Fubá's House",
+    "Era galinheiro e virou casinha do Fubá. Ele agradeceu e continua dormindo no pé da vó.",
+    "It was a henhouse, then it became Fubá's place. He said thanks and still sleeps at Grandma's feet."
+   ]
+  ]
+ },
+ "floor_casa_taipa": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##..........................########",
+   "##..........###.............########",
+   "##..........####..................##",
+   "##...##.....####....#.....#......###",
+   "##..............................####",
+   "##...........................#######",
+   "######..#########..#################",
+   "######..#########..#################",
+   "######..#########..#################",
+   "######..#########..#################",
+   "######....####.#...###....####.#####",
+   "######..###...............####....##",
+   "###.....###...#.......#...####....##",
+   "##...........##.......#...........##",
+   "######..#########..####...........##",
+   "######..#########..####...........##",
+   "######..#########..#####..........##",
+   "######..#########..######.........##",
+   "#####................#######......##",
+   "###..............###..######......##",
+   "#####............###..#####.......##",
+   "##########...#######################",
+   "##########...#######################"
+  ],
+  "things": [
+   [
+    12,
+    5,
+    3,
+    3,
+    "Cacimba / Well",
+    "Grita teu nome lá dentro que ele volta molhado. O tio jura que é a água mais gelada da rua.",
+    "Shout your name down there and it comes back wet. Uncle swears it's the coldest water on the street."
+   ],
+   [
+    5,
+    7,
+    2,
+    1,
+    "Mangueira do tio / Uncle's Mango Tree",
+    "Esse ano não deu manga, só sombra. O tio diz que sombra não deixa fiapo no dente.",
+    "No mangoes this year, just shade. Uncle says at least shade doesn't get stuck in your teeth."
+   ],
+   [
+    20,
+    7,
+    1,
+    1,
+    "Varal da tia / Auntie's Clothesline",
+    "Estender roupa em dia de churrasco dá nisso: a calça azul já tá defumada.",
+    "That's what you get for hanging laundry on barbecue day: the blue pants are already smoked."
+   ],
+   [
+    29,
+    5,
+    4,
+    1,
+    "Casinha do fundo / Outhouse Out Back",
+    "De noite ninguém vem aqui sozinho. Um entra e dois seguram a lanterna.",
+    "Nobody comes out here alone at night. One goes in, two hold the flashlight."
+   ],
+   [
+    2,
+    14,
+    4,
+    2,
+    "Fogão a lenha / Wood Stove",
+    "A chaminé solta fumaça e a tia solta conselho. Os dois de graça, o dia todo.",
+    "The chimney gives off smoke and Auntie gives out advice. Both free, all day long."
+   ],
+   [
+    10,
+    14,
+    4,
+    1,
+    "Panelas de alumínio / Aluminum Pans",
+    "Tão ariadas que viraram espelho. Dá pra conferir o penteado na tampa.",
+    "Scrubbed until they turned into mirrors. You can check your hair in the lid."
+   ],
+   [
+    19,
+    14,
+    3,
+    1,
+    "Rádio de pilha / Battery Radio",
+    "Domingo ele narra o jogo inteiro. Quando a pilha enfraquece, o tio bota no sol e ela ressuscita.",
+    "On Sundays it calls the whole match. When the batteries fade, Uncle leaves them in the sun and they come back to life."
+   ],
+   [
+    26,
+    14,
+    4,
+    3,
+    "Mosquiteiro / Mosquito Net",
+    "De dia parece véu de noiva, de noite é castelo. Muriçoca nenhuma tem a senha.",
+    "A bridal veil by day, a castle by night. No mosquito knows the password."
+   ],
+   [
+    25,
+    22,
+    2,
+    3,
+    "Rede / Hammock",
+    "Rede depois do almoço é igual cadeira de ônibus: quem levanta perde o lugar.",
+    "A hammock after lunch is like a seat on the bus: get up and you lose it."
+   ],
+   [
+    17,
+    23,
+    3,
+    2,
+    "Banco de balanço / Rocking Bench",
+    "Range no mesmo tom do portão. Daqui o tio sabe quem chegou sem abrir o olho.",
+    "It creaks in the same note as the gate. From here Uncle knows who's coming without opening his eyes."
+   ]
+  ]
+ },
+ "floor_fliperama_galeria": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##.########.....########..........##",
+   "##.########.....########..#####...##",
+   "##.########.....########..#####...##",
+   "##........................#####...##",
+   "############...#####################",
+   "############...#####################",
+   "############...#####################",
+   "############...#####################",
+   "############...#####################",
+   "##..................################",
+   "##.########.........################",
+   "##.########.....########.###########",
+   "##.########.....########.###########",
+   "##.########.....########.###########",
+   "##.......................##.......##",
+   "##.########.....########.....#######",
+   "##.########.....########.....#######",
+   "##.########.....########.##..#######",
+   "##.########.....########.##.......##",
+   "##.......................##..####.##",
+   "##.......................##..####.##",
+   "############...#####################",
+   "############...#####################"
+  ],
+  "things": [
+   [
+    11,
+    3,
+    5,
+    1,
+    "Letreiro / Neon Sign",
+    "O F pisca quando a geladeira liga. Já tem gente marcando encontro no \"LIPERAMA\".",
+    "The F flickers when the fridge kicks in. People now say \"meet me at the LIPERAMA\"."
+   ],
+   [
+    16,
+    6,
+    8,
+    1,
+    "Máquinas de cima / Upstairs Machines",
+    "Essas cinco têm dono, com nome riscado no painel. Dono de sábado, porque na segunda são de todo mundo.",
+    "These five have owners, with names scratched on the panels. Saturday owners, that is. On Monday they're anybody's."
+   ],
+   [
+    26,
+    5,
+    5,
+    3,
+    "Sinuca / Pool Table",
+    "A bola branca já desceu a escada inteira, degrau por degrau. Ninguém respirou até ela parar.",
+    "The cue ball once went down the whole staircase, step by step. Nobody breathed until it stopped."
+   ],
+   [
+    5,
+    8,
+    3,
+    1,
+    "Grade da galeria / Gallery Railing",
+    "Daqui de cima dá pra ver quem tá ganhando lá embaixo. E gritar a dica errada.",
+    "From up here you can see who's winning downstairs. And shout the wrong tips."
+   ],
+   [
+    3,
+    12,
+    2,
+    1,
+    "Cartaz de ação / Action Poster",
+    "O herói do cartaz tem músculo até no cabelo. O do jogo tem doze quadradinhos.",
+    "The hero on the poster has muscles in his hair. The one in the game is twelve little squares."
+   ],
+   [
+    16,
+    12,
+    3,
+    1,
+    "Cordão de luz / String Lights",
+    "Cordão de lâmpada do São João que ninguém tirou. Já virou decoração oficial.",
+    "June festival lights that nobody ever took down. By now they're official decor."
+   ],
+   [
+    32,
+    17,
+    1,
+    1,
+    "Geladeira de refri / Soda Fridge",
+    "Quando a porta abre, a turma inteira chega mais perto. Ninguém tá com sede, é pelo vento.",
+    "When the door opens, the whole crowd steps closer. Nobody's thirsty, it's for the breeze."
+   ],
+   [
+    29,
+    20,
+    5,
+    2,
+    "Vitrine da lanchonete / Snack Bar Case",
+    "Pastel de ontem pela metade do preço. O de hoje também tem cara de ontem.",
+    "Yesterday's pastéis at half price. Today's look a lot like yesterday's too."
+   ],
+   [
+    29,
+    23,
+    4,
+    2,
+    "Mesinha / Little Table",
+    "Reunião de time acontece aqui: dois bancos, cinco jogadores, um refri e quatro canudos.",
+    "This is where the team meets: two stools, five players, one soda and four straws."
+   ]
+  ],
+  "cabinets": [
+   [
+    119,
+    543
+   ],
+   [
+    171,
+    543
+   ],
+   [
+    223,
+    543
+   ],
+   [
+    277,
+    543
+   ],
+   [
+    329,
+    543
+   ],
+   [
+    535,
+    543
+   ],
+   [
+    587,
+    543
+   ],
+   [
+    639,
+    543
+   ],
+   [
+    691,
+    543
+   ],
+   [
+    745,
+    543
+   ],
+   [
+    171,
+    705
+   ],
+   [
+    223,
+    705
+   ],
+   [
+    277,
+    705
+   ],
+   [
+    535,
+    705
+   ],
+   [
+    587,
+    705
+   ],
+   [
+    639,
+    705
+   ],
+   [
+    691,
+    705
+   ],
+   [
+    745,
+    705
+   ],
+   [
+    119,
+    190
+   ],
+   [
+    171,
+    190
+   ],
+   [
+    223,
+    190
+   ],
+   [
+    277,
+    190
+   ],
+   [
+    329,
+    190
+   ]
+  ]
+ },
+ "floor_casa_kyoto": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "#######....###.......###......######",
+   "##.............#...#..............##",
+   "##.............#...#..............##",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "#####..###......................####",
+   "#####.......#..#...#.....###......##",
+   "######....######...#.....###......##",
+   "#####....#######...#..............##",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "################...#################",
+   "########............####.....#######",
+   "##..######........................##",
+   "##..######.....#...#....######....##",
+   "##.............#...#....######....##",
+   "##.............#...#.....####.....##",
+   "################...#################",
+   "################...#################"
+  ],
+  "things": [
+   [
+    2,
+    5,
+    5,
+    1,
+    "Futons dobrados / Folded Futons",
+    "De manhã a cama se dobra e o quarto vira sala. A minha, em casa, só vira bagunça.",
+    "In the morning the bed folds up and the bedroom becomes a living room. Mine back home just becomes a mess."
+   ],
+   [
+    21,
+    5,
+    3,
+    1,
+    "Escrivaninha / Study Desk",
+    "Livro aberto, lápis apontado e nenhum farelo. Ou é muito estudo ou esconderam o lanche.",
+    "An open book, sharp pencils and not one crumb. Either that's serious studying or they hid the snacks."
+   ],
+   [
+    30,
+    5,
+    4,
+    1,
+    "Boneca na vitrine / Doll in a Case",
+    "Uma boneca de quimono dentro do vidro. Troquei de lado duas vezes e ela continua olhando pra mim.",
+    "A doll in a kimono behind glass. I've switched sides twice and she's still looking at me."
+   ],
+   [
+    7,
+    12,
+    3,
+    1,
+    "Jardim de pedra / Rock Garden",
+    "Alguém penteou o chão com um ancinho. Pisei de leve e já quero pedir desculpa.",
+    "Someone combed the ground with a rake. I barely stepped on it and I already want to apologize."
+   ],
+   [
+    4,
+    13,
+    1,
+    1,
+    "Bordo do quintal / Courtyard Maple",
+    "Uma árvore bem no meio da casa! Quando chove, chove dentro, e todo mundo acha bonito.",
+    "A tree right in the middle of the house! When it rains, it rains indoors, and everyone thinks it's lovely."
+   ],
+   [
+    10,
+    14,
+    3,
+    2,
+    "Bacia de pedra / Stone Basin",
+    "A água cai do bambu, pinguinho por pinguinho. Dá uma calma... e uma vontade de ir no banheiro.",
+    "Water trickles from the bamboo, drip by drip. So peaceful... and now I need the bathroom."
+   ],
+   [
+    32,
+    12,
+    2,
+    1,
+    "Altar da família / Family Altar",
+    "As portinhas douradas ficam abertas o dia todo. Falei baixinho, igual na missa.",
+    "The little golden doors stay open all day. I lowered my voice, just like at Mass."
+   ],
+   [
+    25,
+    13,
+    3,
+    2,
+    "Mesa com edredom / Quilted Table",
+    "Mesa com edredom e aquecedor embaixo! Em Teresina isso seria castigo.",
+    "A table with a quilt and a heater underneath! In Teresina this would be a punishment."
+   ],
+   [
+    2,
+    20,
+    6,
+    1,
+    "Prateleira de chá / Tea Shelves",
+    "Cada lata tem um chá e cada chá tem uma hora. Eu só conheço dois: com açúcar e sem.",
+    "Every tin has its tea and every tea has its hour. I only know two kinds: with sugar and without."
+   ],
+   [
+    22,
+    20,
+    2,
+    1,
+    "Fogão de azulejo / Tiled Stove",
+    "Panela de ferro pro arroz, com tampa de madeira. Só a tampa pesa mais que a minha mochila.",
+    "An iron pot for the rice, with a wooden lid. The lid alone weighs more than my backpack."
+   ],
+   [
+    11,
+    5,
+    3,
+    1,
+    "Videogame no tatame / Console on the Tatami",
+    "Aqui se joga sentado no chão, sem sofá por perto. Em dez minutos eu já tava deitado.",
+    "Here you play sitting on the floor, no sofa in sight. Ten minutes in, I was lying down."
+   ]
+  ]
+ },
+ "floor_casa_americana": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "##.###...##.#......#######.###..####",
+   "##.###..............##..........####",
+   "##.###..........................####",
+   "##..........#......#.....#........##",
+   "##############...###################",
+   "##############...###################",
+   "##############...###################",
+   "##############...###################",
+   "##..####.###.........#########....##",
+   "##......................####......##",
+   "##..#####...........#...####......##",
+   "##..#####...........#.............##",
+   "#############...###########..#######",
+   "#############...###########..#######",
+   "#############...###########..#######",
+   "#####......#....####..............##",
+   "#######....#.......#..............##",
+   "#######............#...#######.##.##",
+   "#######............#...#######....##",
+   "#######....#.......#...#######....##",
+   "######.....#.......#..............##",
+   "##############..####################",
+   "##############..####################"
+  ],
+  "things": [
+   [
+    3,
+    4,
+    3,
+    3,
+    "Colcha de retalhos / Patchwork Quilt",
+    "Cada quadradinho já foi camisa de alguém. É um álbum de família que esquenta.",
+    "Every square used to be somebody's shirt. It's a family album that keeps you warm."
+   ],
+   [
+    14,
+    3,
+    4,
+    1,
+    "Retratos da escada / Staircase Photos",
+    "A mesma família em quatro verões. Só o corte de cabelo do pai não mudou.",
+    "The same family over four summers. The only thing that didn't change is Dad's haircut."
+   ],
+   [
+    20,
+    5,
+    2,
+    1,
+    "Banheira / Bathtub",
+    "Banheira com cortina e tudo! Lá em casa é chuveiro e alguém batendo na porta.",
+    "A bathtub, curtain and all! Back home it's a shower and somebody banging on the door."
+   ],
+   [
+    24,
+    13,
+    4,
+    2,
+    "Pote de biscoito / Cookie Jar",
+    "Fica bem no meio do balcão, que é pra todo mundo ver quem pega. Peguei dois, um pra cada testemunha.",
+    "It sits right in the middle of the counter so everyone can see who's taking one. I took two, one per witness."
+   ],
+   [
+    32,
+    4,
+    2,
+    3,
+    "Cama de beisebol / Baseball Bed",
+    "Uma bola de costura vermelha no cobertor. Procurei a trave no quarto inteiro e nada.",
+    "A ball with red stitches on the blanket. I looked for the goalposts all over the room. Nothing."
+   ],
+   [
+    9,
+    12,
+    3,
+    1,
+    "Lareira / Fireplace",
+    "Fogueira dentro de casa, com chaminé e tudo! Em Teresina é do lado de fora, e só em junho.",
+    "A bonfire inside the house, chimney and all! In Teresina it's outside, and only in June."
+   ],
+   [
+    4,
+    14,
+    5,
+    2,
+    "Sofá xadrez / Plaid Sofa",
+    "Virado pra TV e com um buraco em cada lugar. Dá pra saber quem senta onde pelo fundo.",
+    "Facing the TV, with a dent in every seat. You can tell who sits where by the depth."
+   ],
+   [
+    28,
+    12,
+    2,
+    1,
+    "Geladeira de ímãs / Magnet Fridge",
+    "Lista de compra, desenho e boletim. O boletim tá escondido embaixo da pizzaria.",
+    "A shopping list, a drawing and a report card. The report card is hiding under the pizza place."
+   ],
+   [
+    16,
+    19,
+    3,
+    1,
+    "Telefone do corredor / Hallway Phone",
+    "O telefone divide a linha com a internet. Quando a vó deles liga, o torneio acaba.",
+    "The phone shares its line with the internet. When their grandma calls, the tournament's over."
+   ],
+   [
+    6,
+    20,
+    1,
+    4,
+    "Carro na garagem / Car in the Garage",
+    "Vermelho, encerado e mais limpo que a cozinha. Encostei o dedo e já limpei com a camisa.",
+    "Red, waxed and cleaner than the kitchen. I touched it with one finger and wiped it off with my shirt."
+   ],
+   [
+    23,
+    21,
+    7,
+    3,
+    "Piscina de encher / Inflatable Pool",
+    "Água até a canela e todo mundo de óculos de mergulho. Tem até regra de não correr.",
+    "Ankle-deep water and everybody in diving goggles. There's even a no-running rule."
+   ]
+  ]
+ },
+ "floor_venda_fundos": {
+  "rows": [
+   "####################################",
+   "####################################",
+   "####################################",
+   "####################################",
+   "#######...#########.......####....##",
+   "#######...#########.......####..####",
+   "#######...#########.............####",
+   "####......#########...............##",
+   "##................................##",
+   "#####..####################..#######",
+   "#####..####################..#######",
+   "#####..####################..#######",
+   "#####..####################..#######",
+   "##......###################..#######",
+   "##...................#####....######",
+   "##..###...###........#............##",
+   "##..###...###..#######...######...##",
+   "##..###...###..#######...######...##",
+   "##..###...###........#...######...##",
+   "##..###...###........#...######...##",
+   "##..###...###.....................##",
+   "##................................##",
+   "##...................#............##",
+   "##...................#............##",
+   "##...................#............##",
+   "##########...#######################",
+   "##########...#######################"
+  ],
+  "things": [
+   [
+    4,
+    4,
+    3,
+    3,
+    "Casa do cachorro / Doghouse",
+    "O cachorro saiu pra cobrar fiado. Dizem que é o melhor cobrador do bairro.",
+    "The dog is out collecting debts. They say he's the best bill collector in the neighborhood."
+   ],
+   [
+    10,
+    4,
+    9,
+    4,
+    "Caminhonete / Pickup Truck",
+    "Traz a mercadoria de madrugada e só pega no empurrão. A rua inteira já veio ajudar de pijama.",
+    "It hauls the goods in before dawn and only starts with a push. The whole street has come to help in pajamas."
+   ],
+   [
+    26,
+    4,
+    4,
+    2,
+    "Tanque duplo / Double Wash Tank",
+    "Um lado lava verdura, o outro lava graxa. Só trocaram uma vez.",
+    "One side is for vegetables, the other for grease. They only got it wrong once."
+   ],
+   [
+    8,
+    13,
+    11,
+    1,
+    "Prateleira de latas / Canned Goods",
+    "Óleo, sardinha, doce em lata. O que tá lá em cima só desce com vara e coragem.",
+    "Oil, sardines, canned sweets. Whatever's on top only comes down with a pole and some courage."
+   ],
+   [
+    4,
+    15,
+    3,
+    6,
+    "Pão e mantimento / Bread & Groceries",
+    "Pão comprido de um lado, lata do outro. A mãe pediu três coisas e eu só lembro do pão.",
+    "Long loaves on one side, cans on the other. Mom asked for three things and I only remember the bread."
+   ],
+   [
+    18,
+    16,
+    3,
+    2,
+    "Potes de bala / Candy Jars",
+    "Quando falta moeda, o troco vem em bala. Já voltei pra casa com quinze centavos de hortelã.",
+    "When they run out of coins, your change comes in candy. I've gone home with fifteen cents of peppermint."
+   ],
+   [
+    22,
+    14,
+    4,
+    1,
+    "Bancada de ferramentas / Tool Bench",
+    "Alicate, serrote, martelo. Aqui se conserta tudo, menos liquidificador e coração.",
+    "Pliers, saw, hammer. They fix everything here, except blenders and hearts."
+   ],
+   [
+    25,
+    16,
+    3,
+    4,
+    "TV aberta / TV in Pieces",
+    "A TV tá de barriga aberta e a roda da bicicleta espera a vez. É o hospital da quadra.",
+    "The TV has its belly open and a bicycle wheel is next in line. It's the block's hospital."
+   ],
+   [
+    30,
+    14,
+    4,
+    1,
+    "Armário de ferro / Metal Cabinet",
+    "Tem parafuso de toda medida, menos a que a gente precisa.",
+    "Screws in every size except the one you need."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+  "key": "chicago_lago",
+  "pt": "Chicago · Beira do lago",
+  "en": "Chicago · Lakefront",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "us",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      12,
+      14,
+      5
+    ],
+    [
+      "road",
+      10,
+      16,
+      4,
+      9
+    ],
+    [
+      "road",
+      0,
+      24,
+      14,
+      5
+    ],
+    [
+      "cross",
+      5,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      10,
+      19,
+      4,
+      2
+    ],
+    [
+      "cross",
+      5,
+      24,
+      2,
+      5
+    ],
+    [
+      "grass",
+      15,
+      12,
+      13,
+      18
+    ],
+    [
+      "lajeado",
+      14,
+      19,
+      16,
+      2
+    ],
+    [
+      "lajeado",
+      20,
+      9,
+      2,
+      21
+    ],
+    [
+      "lajeado",
+      27,
+      9,
+      4,
+      21
+    ],
+    [
+      "river_poti",
+      31,
+      0,
+      9,
+      30
+    ],
+    [
+      "deck",
+      30,
+      18,
+      9,
+      3
+    ],
+    [
+      "deck",
+      35,
+      16,
+      4,
+      7
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_f",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 12,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_h",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 1,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 24
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 28
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 38,
+      "y": 16
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 15
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 27
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 23,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 15,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 15,
+      "y": 24
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 22,
+      "y": 25
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 14,
+      "y": 28
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 22,
+      "y": 28
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 19,
+      "y": 21
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 9,
+      "y": 17
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 17,
+      "y": 10
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "bike",
+      "x": 25,
+      "y": 16
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 18,
+      "y": 27
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 9,
+      "y": 23
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 3,
+      "y": 11
+    },
+    {
+      "prop_id": "uno",
+      "x": 2,
+      "y": 17
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 23,
+      "y": 18
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 16,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 35,
+      "y": 17,
+      "interaction": {
+        "label": "Fim do deque / End of the jetty",
+        "nodes": [
+          "us_lago_vista"
+        ]
+      }
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

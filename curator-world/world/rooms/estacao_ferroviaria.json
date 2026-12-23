@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -94,19 +94,19 @@
       "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 2,
-      "y": 23
-    },
-    {
       "prop_id": "comercial",
       "x": 13,
       "y": 23
     },
     {
-      "prop_id": "sobrado",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 11,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 18,
+      "y": 18
     }
   ],
   "doors": [
@@ -115,12 +115,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "mercado_central",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
@@ -129,12 +129,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "picarra",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
@@ -162,21 +162,21 @@
       ],
       "label": "Carteiro Valdir · Correios / Mailman Valdir",
       "nodes": [
-        "carteiro_valdir_fala"
+        "carteiro_valdir_estacao"
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

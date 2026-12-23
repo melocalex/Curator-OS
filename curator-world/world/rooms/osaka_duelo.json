@@ -31,8 +31,8 @@
       ],
       "to": "osaka_den",
       "arrival": [
-        17,
-        10,
+        16,
+        9,
         0
       ]
     }
@@ -40,20 +40,15 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 9,
+      "prop_id": "loja_counter",
+      "x": 13,
+      "y": 11,
       "interaction": {
         "label": "Pista / Clue",
         "nodes": [
           "osaka_duelo_pista"
         ]
       }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
     }
   ],
   "spots": [
@@ -71,5 +66,27 @@
         2
       ]
     }
+  ],
+  "region": "jp",
+  "arcade": [
+    "sega_street_fighter_ii_special_champion_edition",
+    "sega_super_street_fighter_ii",
+    "snes_samurai_shodown",
+    "snes_fatal_fury_special",
+    "snes_fatal_fury_2",
+    "snes_art_of_fighting",
+    "snes_world_heroes_2",
+    "snes_killer_instinct",
+    "snes_street_fighter_alpha_2",
+    "snes_mortal_kombat_ii",
+    "32x_virtua_fighter",
+    "sega_virtua_fighter_2",
+    "snes_king_of_the_monsters",
+    "snes_final_fight",
+    "snes_super_double_dragon",
+    "snes_tekken_2",
+    "snes_street_fighter_ii",
+    "nes_double_dragon",
+    "snes_super_punch_out"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "key": "museu_oficina",
-  "pt": "Oficina do Museu",
-  "en": "Museum Workshop",
+  "pt": "Oficina do Museu · Eletrônica",
+  "en": "Museum Workshop · Electronics",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_oficina",
+      "floor_eletronica",
       0,
       0,
       20,
@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -40,20 +40,14 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "tv_lia",
-      "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "museu_oficina_pista"
-        ]
-      }
+      "prop_id": "blue_stool",
+      "x": 8,
+      "y": 6
     },
     {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
+      "prop_id": "blue_stool",
+      "x": 12,
+      "y": 6
     }
   ],
   "spots": [
@@ -69,6 +63,16 @@
       "hours": [
         9,
         21
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "label": "Pista / Clue",
+      "nodes": [
+        "museu_oficina_pista"
       ]
     }
   ]

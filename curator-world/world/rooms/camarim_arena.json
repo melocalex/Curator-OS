@@ -25,14 +25,14 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "arena_shows",
       "arrival": [
-        20,
-        11,
+        18,
+        7,
         0
       ]
     }
@@ -40,35 +40,35 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 5,
+      "prop_id": "video",
+      "x": 7,
       "y": 7,
       "interaction": {
-        "label": "Mesa de Som · Show 20h / Soundboard",
+        "label": "Rack de Som · Show 20h / Sound Rack",
         "nodes": [
-          "fotografo_96_fala"
+          "camarim_som"
         ]
       }
     },
     {
-      "prop_id": "bebidas",
-      "x": 15,
-      "y": 6
+      "prop_id": "sewing_set",
+      "x": 14,
+      "y": 8
     },
     {
-      "prop_id": "mesa",
-      "x": 12,
-      "y": 10
+      "prop_id": "sofa",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "tea",
+      "x": 6,
+      "y": 11
     },
     {
       "prop_id": "fan",
       "x": 18,
       "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [
@@ -82,7 +82,7 @@
         18,
         24
       ],
-      "label": "Beto Fotógrafo 96 / Photographer 96",
+      "label": "Beto Fotógrafo 96 / Beto the Photographer",
       "nodes": [
         "fotografo_96_fala"
       ]

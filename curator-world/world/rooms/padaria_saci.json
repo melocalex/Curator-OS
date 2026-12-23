@@ -40,13 +40,8 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "bebidas",
-      "x": 1,
-      "y": 6
-    },
-    {
       "prop_id": "vitrine",
-      "x": 5,
+      "x": 4,
       "y": 7,
       "interaction": {
         "label": "Bolo de Milho & Café / Corn Cake",
@@ -56,23 +51,13 @@
       }
     },
     {
-      "prop_id": "cafezinho",
-      "x": 15,
-      "y": 6
-    },
-    {
-      "prop_id": "mesa",
-      "x": 2,
+      "prop_id": "cafe",
+      "x": 4,
       "y": 11
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "cafe",
       "x": 13,
-      "y": 11
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
       "y": 11
     }
   ],

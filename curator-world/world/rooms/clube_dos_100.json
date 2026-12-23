@@ -37,45 +37,40 @@
     [
       "road",
       0,
-      14,
+      13,
       40,
-      4
+      5
     ],
     [
       "cross",
       11,
-      14,
+      13,
       2,
-      4
+      5
     ],
     [
       "cross",
       27,
-      14,
+      13,
       2,
-      4
+      5
     ],
     [
       "road",
       4,
       9,
       4,
-      6
+      5
     ],
     [
       "cross",
       4,
-      13,
+      12,
       4,
       1
     ]
   ],
   "objects": [
-    {
-      "prop_id": "muro_flor",
-      "x": 0,
-      "y": 8
-    },
     {
       "prop_id": "clube_100_facade",
       "x": 14,
@@ -86,11 +81,6 @@
           "clube_100_entrada"
         ]
       }
-    },
-    {
-      "prop_id": "muro_flor",
-      "x": 27,
-      "y": 8
     },
     {
       "prop_id": "faveira_tree",
@@ -115,12 +105,12 @@
     {
       "prop_id": "streetlamp",
       "x": 12,
-      "y": 13
+      "y": 12
     },
     {
       "prop_id": "streetlamp",
       "x": 27,
-      "y": 13
+      "y": 12
     },
     {
       "prop_id": "carrinho_hotdog",
@@ -129,9 +119,19 @@
       "interaction": {
         "label": "Lanche do Clube dos 100 / Club Hotdog",
         "nodes": [
-          "hotdog_praca"
+          "hotdog_clube"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 17,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 12
     }
   ],
   "doors": [
@@ -139,13 +139,13 @@
       "area": [
         4,
         9,
-        5,
+        4,
         1
       ],
       "to": "praca_csu",
       "arrival": [
-        19,
-        27,
+        18,
+        28,
         1
       ]
     },
@@ -159,49 +159,49 @@
       "to": "clube_dos_100_piscina",
       "arrival": [
         19,
-        20,
+        21,
         1
       ]
     },
     {
       "area": [
         39,
-        13,
+        9,
         1,
-        6
+        12
       ],
       "to": "fabrica_brahma",
       "arrival": [
-        2,
-        15,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        13,
+        9,
         1,
-        6
+        12
       ],
       "to": "estacao_metro_dirceu",
       "arrival": [
-        37,
-        14,
+        38,
+        9,
         3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 486,
-      "direction": "right",
+      "y": 458,
+      "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 540,
-      "direction": "left",
+      "y": 534,
+      "direction": "right",
       "speed": 4,
       "cars": 15
     }

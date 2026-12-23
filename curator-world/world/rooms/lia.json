@@ -2,21 +2,21 @@
   "key": "lia",
   "pt": "Casa da Vó Lia",
   "en": "Grandma Lia's",
-  "w": 640,
-  "h": 480,
+  "w": 1152,
+  "h": 864,
   "indoor": 1,
   "wind": 0,
   "doors": [
     {
       "area": [
         9,
-        13,
+        26,
         2,
         1
       ],
       "to": "vila",
       "arrival": [
-        32,
+        33,
         7,
         0
       ]
@@ -25,8 +25,8 @@
   "lanes": [],
   "spots": [
     {
-      "x": 4,
-      "y": 7,
+      "x": 10,
+      "y": 13,
       "w": 1,
       "h": 1,
       "actor": "lia_cook",
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "x": 10,
-      "y": 9,
+      "x": 5,
+      "y": 22,
       "w": 1,
       "h": 1,
       "actor": "lia_play",
@@ -69,8 +69,8 @@
       ]
     },
     {
-      "x": 12,
-      "y": 9,
+      "x": 7,
+      "y": 22,
       "w": 1,
       "h": 1,
       "actor": "juninho",
@@ -88,8 +88,8 @@
       ]
     },
     {
-      "x": 7,
-      "y": 10,
+      "x": 9,
+      "y": 6,
       "w": 1,
       "h": 1,
       "actor": "lia",
@@ -108,32 +108,26 @@
         22,
         6
       ]
+    },
+    {
+      "label": "TV & Top Gear",
+      "x": 3,
+      "y": 20,
+      "w": 5,
+      "h": 1,
+      "nodes": [
+        "tv",
+        "convite",
+        "replay",
+        "replay"
+      ]
     }
   ],
   "objects": [
     {
-      "prop_id": "pia",
-      "x": 2,
-      "y": 6
-    },
-    {
-      "prop_id": "tv_lia",
-      "x": 8,
-      "y": 6,
-      "interaction": {
-        "label": "TV & Top Gear",
-        "nodes": [
-          "tv",
-          "convite",
-          "replay",
-          "replay"
-        ]
-      }
-    },
-    {
       "prop_id": "sewing_set",
-      "x": 15,
-      "y": 6,
+      "x": 17,
+      "y": 20,
       "interaction": {
         "label": "Costura / Sewing",
         "nodes": [
@@ -142,19 +136,9 @@
       }
     },
     {
-      "prop_id": "sofa",
-      "x": 1,
-      "y": 9
-    },
-    {
-      "prop_id": "tea",
-      "x": 2,
-      "y": 11
-    },
-    {
       "prop_id": "wicker_chair",
-      "x": 7,
-      "y": 9,
+      "x": 8,
+      "y": 22,
       "interaction": {
         "label": "Cadeira Boa / Good Chair",
         "nodes": [
@@ -163,29 +147,44 @@
       }
     },
     {
-      "prop_id": "china",
-      "x": 16,
-      "y": 11
+      "prop_id": "frente_sobrado_cajueiro",
+      "x": 29,
+      "y": 15
     },
     {
-      "prop_id": "fern",
-      "x": 14,
-      "y": 11
+      "prop_id": "frente_sobrado_casinha",
+      "x": 30,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_sobrado_mesa_sala",
+      "x": 17,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_sobrado_varal",
+      "x": 24,
+      "y": 20
+    },
+    {
+      "prop_id": "frente_sobrado_mesa",
+      "x": 4,
+      "y": 16
     }
   ],
   "ground": [
     [
-      "floor_lia",
+      "floor_casa_sobrado",
       0,
       0,
-      20,
-      15
+      36,
+      27
     ]
   ],
   "bounds": [
-    1,
-    5,
-    18,
-    8
+    0,
+    0,
+    36,
+    27
   ]
 }

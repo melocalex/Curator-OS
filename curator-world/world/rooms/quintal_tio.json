@@ -2,36 +2,36 @@
   "key": "quintal_tio",
   "pt": "Quintal do Tio · Churrasco de Domingo",
   "en": "Uncle's Backyard · Sunday Barbecue",
-  "w": 640,
-  "h": 480,
+  "w": 1152,
+  "h": 864,
   "indoor": 1,
   "wind": 0,
   "bounds": [
-    1,
-    6,
-    18,
-    7
+    0,
+    0,
+    36,
+    27
   ],
   "ground": [
     [
-      "floor_quintal_tio",
+      "floor_casa_taipa",
       0,
       0,
-      20,
-      15
+      36,
+      27
     ]
   ],
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        10,
+        26,
+        3,
         1
       ],
       "to": "rua_tio",
       "arrival": [
-        19,
+        18,
         10,
         0
       ]
@@ -40,40 +40,74 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "churrasqueira",
+      "prop_id": "fridge",
+      "x": 14,
+      "y": 22
+    },
+    {
+      "prop_id": "frente_taipa_mangueira",
       "x": 3,
-      "y": 7,
-      "interaction": {
-        "label": "Churrasqueira do Tio / Uncle's BBQ Grill",
-        "nodes": [
-          "churrasco_tio_ze"
-        ]
-      }
+      "y": 7
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "frente_taipa_rede",
+      "x": 24,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_taipa_poste_a",
+      "x": 10,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_taipa_poste_b",
+      "x": 14,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_taipa_poco",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "prop_id": "frente_taipa_varal",
+      "x": 21,
+      "y": 7
+    },
+    {
+      "prop_id": "frente_taipa_mesa",
       "x": 8,
-      "y": 10
+      "y": 16
     },
     {
-      "prop_id": "bebidas",
-      "x": 15,
-      "y": 6
+      "prop_id": "frente_taipa_banco",
+      "x": 17,
+      "y": 24
     },
     {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
+      "prop_id": "frente_taipa_vasos",
+      "x": 2,
+      "y": 24
     },
     {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "frente_taipa_lenha",
+      "x": 29,
+      "y": 9
+    },
+    {
+      "prop_id": "frente_taipa_verga",
+      "x": 6,
+      "y": 21
+    },
+    {
+      "prop_id": "frente_taipa_cesto",
+      "x": 13,
+      "y": 17
     }
   ],
   "spots": [
     {
-      "x": 6,
+      "x": 31,
       "y": 7,
       "actor": "tio_ze",
       "motion": "idle",
@@ -84,19 +118,23 @@
       ]
     },
     {
-      "x": 13,
-      "y": 7,
+      "x": 9,
+      "y": 14,
       "actor": "tia_socorro",
       "motion": "idle",
       "facing": 0,
       "label": "Tia Socorro / Aunt Socorro",
       "nodes": [
         "churrasco_tia"
+      ],
+      "hours": [
+        5,
+        14
       ]
     },
     {
-      "x": 15,
-      "y": 10,
+      "x": 17,
+      "y": 6,
       "actor": "primo_lucas",
       "motion": "idle",
       "facing": 3,
@@ -107,6 +145,61 @@
       "label": "Primo Lucas / Cousin Lucas",
       "nodes": [
         "churrasco_lucas"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 8,
+      "actor": "tia_socorro",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Tia Socorro / Aunt Socorro",
+      "nodes": [
+        "churrasco_tia"
+      ],
+      "hours": [
+        14,
+        17
+      ]
+    },
+    {
+      "x": 20,
+      "y": 15,
+      "actor": "tia_socorro",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Tia Socorro / Aunt Socorro",
+      "nodes": [
+        "churrasco_tia"
+      ],
+      "hours": [
+        17,
+        21
+      ]
+    },
+    {
+      "x": 31,
+      "y": 16,
+      "actor": "tia_socorro",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Tia Socorro / Aunt Socorro",
+      "nodes": [
+        "churrasco_tia"
+      ],
+      "hours": [
+        21,
+        5
+      ]
+    },
+    {
+      "label": "Churrasqueira do Tio / Uncle's BBQ Grill",
+      "x": 32,
+      "y": 8,
+      "w": 2,
+      "h": 2,
+      "nodes": [
+        "churrasco_tio_ze"
       ]
     }
   ]

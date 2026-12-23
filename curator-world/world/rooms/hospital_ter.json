@@ -1,7 +1,7 @@
 {
   "key": "hospital_ter",
-  "pt": "Hospital de Urgência · Av. Miguel Rosa",
-  "en": "Teresina Emergency Hospital",
+  "pt": "Pronto-Socorro · Av. Miguel Rosa",
+  "en": "City Hospital ER · Miguel Rosa Ave",
   "w": 1280,
   "h": 768,
   "indoor": 0,
@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       30,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -85,8 +85,8 @@
     },
     {
       "prop_id": "ambulancia_96",
-      "x": 24,
-      "y": 11,
+      "x": 19,
+      "y": 10,
       "interaction": {
         "label": "Ambulância 1996 / Emergency Ambulance",
         "nodes": [
@@ -115,33 +115,33 @@
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 2,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 14,
-      "y": 23
-    },
-    {
       "prop_id": "comercial",
       "x": 26,
       "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 19,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "albertao",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     },
@@ -150,12 +150,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "picarra",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     }
@@ -168,7 +168,7 @@
       "h": 1,
       "label": "Parada 706 · Hospital / Bus 706 · Hospital",
       "nodes": [
-        "horario_onibus"
+        "parada_hospital"
       ]
     },
     {
@@ -200,15 +200,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

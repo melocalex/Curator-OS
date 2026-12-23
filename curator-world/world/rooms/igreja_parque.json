@@ -38,21 +38,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -94,7 +94,7 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 11,
+      "x": 7,
       "y": 12
     },
     {
@@ -113,24 +113,14 @@
       "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 1,
-      "y": 23
+      "prop_id": "uno",
+      "x": 21,
+      "y": 18
     },
     {
-      "prop_id": "rosa",
-      "x": 10,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 20,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 30,
-      "y": 23
+      "prop_id": "uno",
+      "x": 14,
+      "y": 18
     }
   ],
   "doors": [
@@ -139,26 +129,26 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "rua_rondon",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "praca_csu",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     }
@@ -170,7 +160,7 @@
       "actor": "fatima",
       "motion": "idle",
       "facing": 0,
-      "label": "Dona Socorro / Dona Socorro",
+      "label": "Dona Fátima",
       "nodes": [
         "paroquia_socorro"
       ],
@@ -213,13 +203,13 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15

@@ -50,26 +50,64 @@ python3 atelier.py import-room /tmp/padaria.json
 
 Outras operações incluem `{"op":"place","id":"fern","at":[1,8]}`, `{"op":"remove","id":"fern","from":[1,8]}` e `{"op":"paint","id":"cement","area":[1,8,3,1]}`.
 
+### Gente de passagem
+
+Quem passa pela rua não tem nome em cast.json. O motor monta cada pessoa com as camadas de assets/gente_camadas.png e colore pele, cabelo, roupa e calçado quando ela aparece. A aparência muda todo dia e não ocupa save. As cores, os nomes por região e os jeitos de andar ficam em [folk.json](world/folk.json). Cada jeito tem quadros por bloco, pixels entre um pé e outro, subida do corpo e pausa.
+
+Quem aparece, onde e quando fica em [crowds.json](world/crowds.json). Em kinds, cada linha diz do (stand, talk, watch, queue, walk ou loop), who, n, hours, days, chance, dress, gait e, se preciso, near com o objeto ou area com x, y, largura e altura. Em asphalt ficam as linhas de asfalto dos pisos pintados de uma peça só. Em rooms, cada sala recebe uma lista de kinds ou linhas próprias. O compilador escolhe os blocos livres, longe de portas, saídas e faixas, e avisa no fim o que não coube. Rode `python3 crowds.py` para ver o movimento de cada sala no horário de pico. A sala tem 40 pontos ao todo, e a multidão usa os que sobram.
+
+O dia da Vó Lia e o do Fubá também ficam ali, em cast e pets. A cada hora existe uma Vó Lia e o cachorro ao lado dela. Bichos entram em animals e nunca recebem conversa de gente. Rode `python3 art/folk.py` ou `python3 art/vo_lia.py` só se mudar o recorte das folhas.
+
 ### Ritmo e escala
 
-Edite [tuning.json](world/tuning.json) e recompile só o pacote. Um passo percorre 32 pixels. Menos quadros por passo significam mais velocidade. Ajuste walk_frames, run_frames e bike_frames entre 2 e 24, gait_frames entre 4 e 120 para a animação e npc_frames na ordem normal, infantil e passeio. bike_enabled controla o uso da bicicleta e bike_height a escala. shadows habilita sombras de contato. traffic_percent multiplica as velocidades por faixa de lanes, limitadas a 1–12 pixels por quadro. car_size aceita até 184×84. Defina a altura do herói em direction.json, hero.height, de 24 a 76. Alturas do elenco ficam em cast.json. A bicicleta usa seis quadros e os demais atores dividem o espaço restante do atlas com o herói.
+Edite [tuning.json](world/tuning.json) e recompile só o pacote. Um passo percorre 32 pixels. Menos quadros por passo significam mais velocidade. Ajuste walk_frames, run_frames e bike_frames entre 2 e 24, gait_px, os pixels de um ciclo de passada, e npc_frames na ordem normal, infantil e passeio. bike_enabled controla o uso da bicicleta e bike_height a escala. shadows habilita sombras de contato. traffic_percent multiplica as velocidades por faixa de lanes, limitadas a 1–12 pixels por quadro. Defina a altura do herói em direction.json, hero.height, de 24 a 76. Alturas do elenco ficam em cast.json. A bicicleta usa seis quadros e os demais atores dividem o espaço restante do atlas com o herói.
 
 
 ## Direção de arte
 
 Crie arte original em PNG com ferramenta de imagem ou editor de pixel art. Use o compilador para recortar, redimensionar, compor e empacotar. Evite desenhar arte em código. A luz vem de cima à esquerda, com contornos escuros e cores quentes. Não inclua sombras artificiais no chão. Gere paredes e pisos vazios em 4:3, com parede até aproximadamente 28% da altura. Móveis, balcões, fachadas, árvores e pessoas ficam em arquivos separados com alfa verdadeiro. Inspecione os espaços internos de rodas, cadeiras, copas e braços sobre fundos claros e escuros.
 
-Preserve o menino pardo de camiseta amarela e alça verde. Mantenha livre o centro da praça e garanta uma faixa de pedestres entre as calçadas. A casa da Vó Lia fica à direita da locadora, com muro de chapisco branco nos três quartos esquerdos e portão de ferro escuro à direita. O poste fica à direita do portão. Não mova o Corsa para a rota da vassoura. O mercado tem comércio baixo, cobertura metálica, cobogó, boxes brancos e corredor central. Use as referências do README.
+Preserve o menino pardo de camiseta amarela e alça verde. Mantenha livre o centro da praça e garanta uma faixa de pedestres entre as calçadas. A casa da Vó Lia fica à direita da locadora, rosa, com janelas verdes, cadeira de balanço, vasos e a casinha do cachorro na frente. Dentro, o piso é de ladrilho hidráulico. Não mova o Corsa para a rota da vassoura. O mercado tem comércio baixo, cobertura metálica, cobogó, boxes brancos e corredor central. Use as referências do README.
 
 ## Como editar sem alterar o motor
 
 - Acrescente identificadores ao final de world/index.json, world/cast.json, sabado.json e suas tabelas de progresso. Rode `python3 curator-world/agent.py ids` para registrar novos IDs após a validação. Nunca reordene IDs salvos. Edite os objetos em world/rooms, seguindo schemas/room.schema.json. Copie q30.json para uma rua ou padaria.json para uma loja.
-- Um bloco mede 32 px. O herói mede 56 px, crianças 53, adultos 55–60 e carros até 184×84. A grade começa em zero no canto superior esquerdo. A posição de um objeto é o bloco na base esquerda. O pivô em pixels se alinha a (32x,32(y+1)). O recorte rect usa x,y,largura,altura. solid_rects e door_trigger usam deslocamentos relativos em blocos. y_sort_offset desloca o plano dos pés em pixels. lamp_light contém dx,dy,raio. sway anima a copa. ground_decal reserva tapetes para a camada inferior. Veja schemas/assets.schema.json.
+- Um bloco mede 32 px. O herói mede 56 px, crianças 53, adultos 55–60 e carros até 192×124. A grade começa em zero no canto superior esquerdo. A posição de um objeto é o bloco na base esquerda. O pivô em pixels se alinha a (32x,32(y+1)). O recorte rect usa x,y,largura,altura. solid_rects e door_trigger usam deslocamentos relativos em blocos. y_sort_offset desloca o plano dos pés em pixels. lamp_light contém dx,dy,raio. sway anima a copa. ground_decal reserva tapetes para a camada inferior. Veja schemas/assets.schema.json.
 - Registre o acabamento em world/tiles.json. Em ground, pinte camadas por nome e retângulo em blocos. road permite passagem livre ao jogador. Moradores atravessam por cross. garden inclui borda e colisão. Uma rua precisa de uma calçada acessível em cada saída. Os limites bounds delimitam a área útil. Um objeto com link usa o gatilho definido no catálogo. O destino contém ID, coluna, linha e direção de chegada. Use 0 para baixo, 1 para cima, 2 para direita e 3 para esquerda. A porta do outro lado deve apontar de volta para um bloco livre.
 - Interações de objetos usam interaction.label e interaction.nodes. Os pontos de personagem usam actor, x, y, label, nodes, hours, route, pace e motion. Horas são intervalos com início incluído e fim excluído e admitem virada da meia-noite. Rotas aceitam 2 a 6 pontos. Use walk para brincadeiras e commute para ida e volta. Velocidade 1 é infantil, 2 é passeio e 0 é normal.
 - Para outro morador, use world/cast.json e world/portraits.json. A referência para uma folha de caminhada é assets/walk.png. Reserve uma linha por identidade, seis colunas, dois passos de frente, dois de costas e dois de perfil para a direita. O motor espelha o perfil. Garanta margens transparentes e pés alinhados. grid é a divisão quadrada da folha, cells segue a ordem de leitura e rects opcionais usam esquerda,topo,direita,base. portrait começa em 1 e zero omite o retrato. Faça uma foto de conversa, um teste em movimento e outro junto a um obstáculo.
 - Para uma missão, use sabado.json. Registre o ID exato em games. Cada nó oferece até duas escolhas. Um destino simples abre outro nó, ?alias abre a ficha, !alias mostra a confirmação de cartucho e +1:nome muda a etapa da história principal. Use milestones para missões paralelas. grant grava a conquista ao entrar no nó. requires testa o progresso e otherwise indica a alternativa. A pista do caderno dura até until. Veja encomenda, pedido, socorro_recibo, box_recibo e entrega. Teste a ordem errada, retorno à sala, save, recompensa e cancelamento.
-- O ciclo e o diário ficam em direction.json, a partitura em music.json. O núcleo aceita 24 salas, 80 quadros de atores compartilhados, 12 retratos, 191 falas, 15 marcos e 24 jogos. Por sala há 12 portas, 24 interações, 40 camadas móveis, 12 luzes e 4 faixas de trânsito. O mapa e as peças precisam caber juntos nos 960.000 bytes compartilhados com a abertura do cartucho.
+- O ciclo e o diário ficam em direction.json, a partitura em music.json. O núcleo aceita 24 salas, 80 quadros de atores compartilhados, 12 retratos, 191 falas, 15 marcos e 40 jogos. Só os 24 primeiros jogos podem ser alugados ou reservados, porque estão no save. Os outros são jogados no lugar. Cada console tem a própria cena de cartucho em insert.reels, na ordem de cw_reel_of, preparada por art/inserts.py. Por sala há 16 portas, 40 interações, 64 camadas móveis, 12 luzes e 4 faixas de trânsito. O mapa e as peças precisam caber juntos, compactados, no 1.100.000 de bytes compartilhado com a abertura do cartucho.
+
+## Planta da cidade
+
+Cada rua é uma sala. Só estas regras fazem das ruas uma cidade. `python3 curator-world/town.py` confere todas e o pacote não compila com erro.
+
+1. Uma saída leva a uma rua, e essa rua devolve ao mesmo lugar.
+2. O piso continua ao atravessar: asfalto com asfalto, calçada com calçada. Quem sai mantém a posição.
+3. Asfalto que toca a borda segue na sala vizinha.
+4. Nada fica parado no asfalto e nenhuma casa cobre uma rua, nem ao fundo.
+5. Nenhuma rua acaba do nada. Ela passa da borda, encontra outra rua ou chega ao portão de um parque.
+6. Toda casa da fileira da frente abre. Nada fica em cima da soleira.
+7. Dois lados de uma rua nunca levam à mesma vizinha. Quem segue reto não volta ao ponto de partida.
+8. As ruas de uma região cabem em uma só planta. Por qualquer caminho, a vizinha fica no mesmo lugar, e duas ruas não ocupam o mesmo chão.
+
+As regras 7 e 8 só param o pacote nas regiões listadas em JOINED, no começo de town.py. Para as outras, `town.py` mostra o que falta.
+
+A rua principal ocupa cinco linhas de blocos. Uma faixa de carros usa y = linha*32+42 para oeste e linha*32+118 para leste. Tire as faixas de uma rua que termina em praça. Os carros estacionados ganham a própria vaga na calçada. Deixe a vaga longe de bancos, barracas e portas. O desenho das ruas fica em [street.py](street.py) e as regras de arte em [STYLE.md](art/STYLE.md).
+
+### Casas abertas
+
+Uma casa sem link próprio abre para um lar emprestado. São poucos interiores para quase duzentas portas. O motor guarda a soleira por onde o jogador entrou, devolve o jogador a ela na saída e no save, e dá a cada endereço uma família que não muda de um dia para o outro. Os vizinhos nunca abrem para a mesma sala.
+
+- Um lar é uma sala com `"shared": "home"`, uma lojinha usa `"shared": "shop"`. A única porta do arquivo só indica por onde se entra e sai. Nada de missão, pista, carta ou morador com nome dentro dela, porque a sala não é um lugar do mapa.
+- As listas HOMES e SHOPS em [street.py](street.py) dizem quais interiores cada país usa e quais fachadas são lojas. Uma casa só abre depois que o interior entra em world/index.json, sempre no fim.
+- Quem está em casa vem dos tipos lar e balcao de crowds.json. As boas-vindas ficam em cw_welcome, em world_ai.h. As casas fecham das 23h às 6h.
+- `qa.py` bate em todas as portas com a função homes.
+
+### Países
+
+`region` na sala vale br, jp ou us e decide música, nomes, roupas, cumprimentos e calor. `land` escolhe em LANDS, de street.py, as casas, as árvores, o piso, os carros e a mão da rua. Tóquio, Osaka, Kyoto, Chicago, Los Angeles, a praia e Seattle usam a mesma câmera de Teresina. Uma casa nova entra em LANDS pela largura em blocos, com a altura do beiral em EAVES e a faixa de cor da parede em MIXED. As vidraças dela, que acendem à noite, entram em world/janelas.json, com as regras de [windows.py](windows.py). Sem isso a casa fica escura.
 
 ## Revisão obrigatória para conteúdo novo
 
@@ -126,6 +164,6 @@ Para encerrar 180, abra cada ID de sabado.json com world-preview --test-game ID 
 
 A ordem das 20 cartas em `curator-os/world_letters.h` é persistente. Cada entrada contém o índice da sala, a insígnia associada, o ponto de encontro e os dois textos. A posição, a decisão e a coleta usam o antigo byte de preenchimento de CwHistory. Preserve os índices dos contatos citados em cw_collect_letter. Ao alterar o roteiro, atualize o teste letters em qa.py.
 
-Os índices 122 a 169 correspondem aos 48 casos de bairro. A primeira interação é o morador. Seus dois nós são a pergunta e o encerramento. A segunda interação vem do móvel com a pista. O encerramento aceita `@badge0` até `@badge19`. A recompensa só ocorre na transição de 2 para 3. A troca de arte é feita em world/cast.json mantendo a chave decoy e a posição. Os metadados da nova sala ocupam 16 bytes. O motor reserva 192 entradas. O campo de visitas extra cobre 160 a 191.
+Os índices 122 a 169 correspondem aos 48 casos de bairro. A primeira interação é o morador. Seus dois nós são a pergunta e o encerramento. A segunda interação vem do móvel com a pista. O encerramento aceita `@badge0` até `@badge19`. A recompensa só ocorre na transição de 2 para 3. A troca de arte é feita em world/cast.json mantendo a chave decoy e a posição. Os metadados da nova sala ocupam 16 bytes. O motor reserva 216 entradas. Os campos de visitas extras cobrem 160 a 191 e, nos três bytes que sobravam em CwErrands, 192 a 215. Um save antigo traz zeros ali. Portas e memórias guardam o índice mais um em um byte, então 254 é o último possível.
 
 O save V5 acrescenta 52 bytes antes do checksum. Preserve o comprimento de cada formato anterior. Aumentar CW_CASES muda esse comprimento. Para expandir, use uma nova versão com migração explícita. Verifique os dados antigos e o arquivo de recuperação antes de publicar.

@@ -2,116 +2,305 @@
   "key": "venice",
   "pt": "Venice · Calçadão",
   "en": "Venice Boardwalk",
-  "w": 960,
-  "h": 768,
+  "w": 1280,
+  "h": 960,
   "indoor": 0,
   "wind": 1,
+  "land": "california",
   "bounds": [
     0,
     9,
-    30,
-    14
+    40,
+    21
   ],
   "ground": [
     [
-      "floor_us_california",
+      "cement",
       0,
       0,
-      30,
-      24
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      5
+    ],
+    [
+      "road",
+      18,
+      9,
+      4,
+      4
+    ],
+    [
+      "cross",
+      5,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      15,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      23,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      34,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      11,
+      4,
+      1
+    ],
+    [
+      "deck",
+      0,
+      17,
+      40,
+      2
+    ],
+    [
+      "areia",
+      0,
+      19,
+      40,
+      4
+    ],
+    [
+      "river_mar",
+      0,
+      23,
+      40,
+      7
     ]
   ],
   "doors": [
     {
       "area": [
-        14,
-        22,
-        2,
-        1
+        0,
+        9,
+        1,
+        21
       ],
       "to": "california_pier",
       "arrival": [
-        22,
-        10,
-        0
+        38,
+        9,
+        3
       ]
     },
     {
       "area": [
-        3,
+        39,
         9,
-        2,
-        1
+        1,
+        21
       ],
-      "to": "santa_monica",
+      "to": "venice_shopping",
       "arrival": [
+        1,
         9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        10,
-        9,
-        2,
-        1
-      ],
-      "to": "mall_games",
-      "arrival": [
-        9,
-        12,
-        1
+        2
       ]
     },
     {
       "area": [
         17,
         9,
-        2,
+        6,
         1
       ],
-      "to": "times_square",
+      "to": "la_oeste",
       "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        24,
-        9,
-        2,
-        1
-      ],
-      "to": "ny_flagship",
-      "arrival": [
-        9,
-        12,
+        17,
+        28,
         1
       ]
     }
   ],
-  "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
+      "prop_id": "us_venice",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_d",
+      "x": 9,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_h",
+      "x": 23,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 24,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 37,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "us_poste",
       "x": 20,
-      "y": 16,
+      "y": 17
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 30,
+      "y": 17
+    },
+    {
+      "prop_id": "palm",
+      "x": 4,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 13,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 31,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 8,
+      "y": 21
+    },
+    {
+      "prop_id": "palm",
+      "x": 27,
+      "y": 21
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 8,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 12,
+      "y": 11
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 28,
+      "y": 18
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 9,
+      "y": 18
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 34,
+      "y": 18
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 28,
+      "y": 11
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 17,
+      "y": 11
+    },
+    {
+      "prop_id": "bike",
+      "x": 16,
+      "y": 18,
       "interaction": {
         "label": "Pista / Clue",
         "nodes": [
           "venice_pista"
         ]
       }
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 18,
+      "y": 21
     }
   ],
+  "lanes": [
+    {
+      "y": 426,
+      "direction": "left",
+      "speed": 4,
+      "cars": 64
+    },
+    {
+      "y": 502,
+      "direction": "right",
+      "speed": 4,
+      "cars": 64
+    }
+  ],
+  "zones": [],
   "spots": [
     {
       "actor": "decoy_venice",
-      "x": 8,
-      "y": 14,
+      "x": 16,
+      "y": 10,
       "label": "Kit",
       "nodes": [
         "venice_caso",
@@ -122,5 +311,6 @@
         23
       ]
     }
-  ]
+  ],
+  "region": "us"
 }

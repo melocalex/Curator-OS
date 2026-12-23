@@ -24,14 +24,14 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        8,
+        14,
+        4,
         1
       ],
       "to": "frei_serafim",
       "arrival": [
-        19,
+        15,
         7,
         0
       ]
@@ -40,31 +40,9 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "cajuina",
-      "x": 2,
-      "y": 7,
-      "interaction": {
-        "label": "Picolé de Buriti / Buriti Popsicle",
-        "nodes": [
-          "sorvete_buriti"
-        ]
-      }
-    },
-    {
-      "prop_id": "pastel",
-      "x": 7,
-      "y": 7,
-      "interaction": {
-        "label": "Taça de Bacuri / Bacuri Sundae",
-        "nodes": [
-          "sorvete_taca"
-        ]
-      }
-    },
-    {
       "prop_id": "bebidas",
-      "x": 14,
-      "y": 7
+      "x": 3,
+      "y": 6
     },
     {
       "prop_id": "mesa",
@@ -75,22 +53,28 @@
       "prop_id": "mesa",
       "x": 13,
       "y": 11
-    },
-    {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 7
-    },
-    {
-      "prop_id": "lamp",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
-  "spots": []
+  "spots": [
+    {
+      "x": 7,
+      "y": 7,
+      "w": 4,
+      "h": 1,
+      "label": "Picolé de Buriti / Buriti Popsicle",
+      "nodes": [
+        "sorvete_buriti"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "w": 5,
+      "h": 1,
+      "label": "Taça de Bacuri / Bacuri Sundae",
+      "nodes": [
+        "sorvete_taca"
+      ]
+    }
+  ]
 }

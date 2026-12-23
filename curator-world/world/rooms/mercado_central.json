@@ -28,9 +28,9 @@
     ],
     [
       "terra",
-      11,
       8,
-      14,
+      8,
+      11,
       2
     ],
     [
@@ -38,21 +38,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -77,7 +77,7 @@
     },
     {
       "prop_id": "mercado_central",
-      "x": 11,
+      "x": 8,
       "y": 8,
       "link": [
         "mercado_central_in",
@@ -112,19 +112,24 @@
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 1,
-      "y": 23
-    },
-    {
       "prop_id": "comercial",
       "x": 11,
       "y": 23
     },
     {
-      "prop_id": "sobrado",
-      "x": 25,
-      "y": 23
+      "prop_id": "uno",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 18
     }
   ],
   "doors": [
@@ -137,8 +142,8 @@
       ],
       "to": "centro",
       "arrival": [
-        20,
-        21,
+        18,
+        19,
         1
       ]
     },
@@ -147,13 +152,27 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "estacao_ferroviaria",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        10
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        38,
+        20,
+        3
       ]
     }
   ],
@@ -165,7 +184,7 @@
       "h": 1,
       "label": "Parada 706 · Mercado Central / Bus 706 · Central Market",
       "nodes": [
-        "horario_onibus"
+        "parada_mercado_central"
       ]
     },
     {
@@ -202,16 +221,16 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 15
     }
   ],
   "weather": "street",

@@ -1,38 +1,38 @@
 {
   "key": "porch_lan",
-  "pt": "Porão da turma",
-  "en": "Basement LAN",
-  "w": 640,
-  "h": 480,
+  "pt": "Casa da turma",
+  "en": "The Gang's House",
+  "w": 1152,
+  "h": 864,
   "indoor": 1,
   "wind": 0,
   "bounds": [
-    1,
-    6,
-    18,
-    8
+    0,
+    0,
+    36,
+    27
   ],
   "ground": [
     [
-      "floor_casa",
+      "floor_casa_americana",
       0,
       0,
-      20,
-      15
+      36,
+      27
     ]
   ],
   "doors": [
     {
       "area": [
-        9,
-        13,
+        14,
+        26,
         2,
         1
       ],
       "to": "chicago_blvd",
       "arrival": [
-        24,
-        10,
+        18,
+        9,
         0
       ]
     }
@@ -40,27 +40,21 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 2,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "porch_lan_pista"
-        ]
-      }
+      "prop_id": "frente_casa_us_bordo",
+      "x": 31,
+      "y": 21
     },
     {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
+      "prop_id": "frente_casa_us_cerca",
+      "x": 20,
+      "y": 24
     }
   ],
   "spots": [
     {
       "actor": "decoy_porch_lan",
-      "x": 15,
-      "y": 8,
+      "x": 17,
+      "y": 14,
       "label": "Val",
       "nodes": [
         "porch_lan_caso",
@@ -70,6 +64,17 @@
         11,
         2
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 27,
+      "y": 4,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "porch_lan_pista"
+      ]
     }
-  ]
+  ],
+  "region": "us"
 }

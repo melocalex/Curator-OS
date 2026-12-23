@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -79,12 +79,12 @@
     },
     {
       "prop_id": "corsa_96",
-      "x": 24,
-      "y": 11,
+      "x": 22,
+      "y": 12,
       "interaction": {
         "label": "Corsa 96 · Miguel Rosa / Drive 96 Corsa",
         "nodes": [
-          "corsa"
+          "corsa_picarra"
         ]
       }
     },
@@ -99,19 +99,24 @@
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
     },
     {
-      "prop_id": "azulejos",
-      "x": 15,
-      "y": 23
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
     },
     {
-      "prop_id": "turquesa",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
     }
   ],
   "doors": [
@@ -120,12 +125,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "estacao_ferroviaria",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
@@ -134,12 +139,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "hospital_ter",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
@@ -158,15 +163,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

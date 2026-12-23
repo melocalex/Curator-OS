@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -28,25 +28,39 @@
       7
     ],
     [
-      "road",
-      0,
+      "plaza",
+      2,
       13,
-      40,
-      4
+      15,
+      5
     ],
     [
-      "cross",
-      6,
+      "garden",
+      3,
+      14,
+      5,
+      2
+    ],
+    [
+      "garden",
+      11,
+      14,
+      5,
+      2
+    ],
+    [
+      "road",
+      19,
       13,
-      2,
-      4
+      21,
+      5
     ],
     [
       "cross",
       31,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -80,28 +94,28 @@
   "doors": [
     {
       "area": [
-        18,
+        19,
         9,
-        6,
+        4,
         1
       ],
       "to": "vila",
       "arrival": [
-        20,
-        27,
+        19,
+        28,
         1
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "praca_sul",
       "arrival": [
-        20,
+        18,
         10,
         0
       ]
@@ -111,30 +125,17 @@
         39,
         9,
         1,
-        8
+        12
       ],
-      "to": "q27",
+      "to": "caixa_dagua",
       "arrival": [
-        2,
-        18,
+        1,
+        7,
         2
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 478,
-      "direction": "left",
-      "speed": 4,
-      "cars": 15
-    },
-    {
-      "y": 536,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
-    }
-  ],
+  "lanes": [],
   "objects": [
     {
       "prop_id": "azul",
@@ -160,41 +161,6 @@
       "prop_id": "azulejos",
       "x": 32,
       "y": 8
-    },
-    {
-      "prop_id": "ocre",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 30,
-      "y": 23
-    },
-    {
-      "prop_id": "player_house",
-      "x": 35,
-      "y": 23
-    },
-    {
-      "prop_id": "corsa_96",
-      "x": 25,
-      "y": 12
     },
     {
       "prop_id": "bike",
@@ -234,11 +200,36 @@
     {
       "prop_id": "streetlamp",
       "x": 4,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 35,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 18
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 4,
+      "y": 15
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 12,
+      "y": 15
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 8,
       "y": 17
     }
   ],

@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_eletronica",
+      "floor_electric_norte",
       0,
       0,
       20,
@@ -31,8 +31,8 @@
       ],
       "to": "electric_sul",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
@@ -40,20 +40,19 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "tv_lia",
-      "x": 12,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "electric_norte_pista"
-        ]
-      }
+      "prop_id": "locadora_balcao_96",
+      "x": 1,
+      "y": 11
     },
     {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
+      "prop_id": "video",
+      "x": 13,
+      "y": 10
+    },
+    {
+      "prop_id": "video",
+      "x": 16,
+      "y": 10
     }
   ],
   "spots": [
@@ -70,6 +69,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "electric_norte_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

@@ -29,37 +29,37 @@
     ],
     [
       "road",
-      0,
+      19,
       11,
-      40,
-      3
-    ],
-    [
-      "cross",
-      12,
-      11,
-      2,
-      3
+      21,
+      5
     ],
     [
       "cross",
       26,
       11,
       2,
-      3
+      5
     ],
     [
       "grass",
-      4,
+      2,
+      12,
       15,
-      32,
-      6
+      9
+    ],
+    [
+      "grass",
+      17,
+      16,
+      19,
+      5
     ],
     [
       "dirt",
-      7,
-      16,
-      26,
+      5,
+      17,
+      28,
       4
     ],
     [
@@ -101,22 +101,22 @@
       ],
       "to": "rua_sul",
       "arrival": [
-        20,
-        21,
+        18,
+        19,
         1
       ]
     },
     {
       "area": [
-        31,
+        30,
         9,
-        4,
+        6,
         1
       ],
       "to": "antonieta",
       "arrival": [
-        20,
-        21,
+        18,
+        19,
         1
       ]
     },
@@ -129,20 +129,13 @@
       ],
       "to": "caixa_dagua",
       "arrival": [
-        2,
-        23,
+        1,
+        19,
         2
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 414,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
-    }
-  ],
+  "lanes": [],
   "objects": [
     {
       "prop_id": "cobogo",
@@ -165,41 +158,6 @@
       "y": 8
     },
     {
-      "prop_id": "rosa",
-      "x": 35,
-      "y": 8
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "muro_flor",
-      "x": 11,
-      "y": 23
-    },
-    {
-      "prop_id": "azul",
-      "x": 19,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 25,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 31,
-      "y": 23
-    },
-    {
       "prop_id": "mango_tree",
       "x": 1,
       "y": 20
@@ -211,13 +169,13 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 8,
-      "y": 14
+      "x": 6,
+      "y": 12
     },
     {
       "prop_id": "bench_blue",
       "x": 28,
-      "y": 14
+      "y": 16
     },
     {
       "prop_id": "soccer_ball",
@@ -232,8 +190,8 @@
     },
     {
       "prop_id": "bike",
-      "x": 14,
-      "y": 14
+      "x": 13,
+      "y": 12
     },
     {
       "prop_id": "streetlamp",
@@ -247,13 +205,13 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 5,
-      "y": 15
+      "x": 16,
+      "y": 11
     },
     {
       "prop_id": "streetlamp",
       "x": 34,
-      "y": 15
+      "y": 16
     }
   ],
   "spots": [

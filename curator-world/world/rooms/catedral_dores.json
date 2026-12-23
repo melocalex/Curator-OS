@@ -27,7 +27,7 @@
       7
     ],
     [
-      "plaza",
+      "pedra",
       8,
       9,
       24,
@@ -38,21 +38,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -88,7 +88,7 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 12,
+      "x": 7,
       "y": 12
     },
     {
@@ -107,47 +107,47 @@
       "y": 12
     },
     {
-      "prop_id": "rosa",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 20,
+      "y": 18
     },
     {
-      "prop_id": "sobrado",
-      "x": 13,
-      "y": 23
+      "prop_id": "uno",
+      "x": 16,
+      "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 26,
-      "y": 23
+      "prop_id": "uno",
+      "x": 14,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "teatro_4_setembro",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     },
     {
       "area": [
         0,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "troca_troca",
       "arrival": [
-        37,
-        11,
+        38,
+        7,
         3
       ]
     }
@@ -181,13 +181,13 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15

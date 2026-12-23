@@ -1,7 +1,7 @@
 {
   "key": "mercado_central_in",
-  "pt": "Mercado Central · Temperos & Redes",
-  "en": "Central Market · Spices & Hammocks",
+  "pt": "Mercado Central · Temperos & Doces",
+  "en": "Central Market · Spices & Sweets",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_venda",
+      "floor_mercado_in",
       0,
       0,
       20,
@@ -25,13 +25,13 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "mercado_central",
       "arrival": [
-        16,
+        13,
         10,
         0
       ]
@@ -41,28 +41,34 @@
   "objects": [
     {
       "prop_id": "balanca",
-      "x": 8,
-      "y": 7
+      "x": 5,
+      "y": 12
     },
     {
       "prop_id": "horta",
-      "x": 2,
-      "y": 10
+      "x": 13,
+      "y": 12
     },
     {
       "prop_id": "graos",
-      "x": 14,
-      "y": 10
+      "x": 2,
+      "y": 12
     },
     {
-      "prop_id": "crate",
-      "x": 1,
-      "y": 6
+      "prop_id": "mercado_cajuina_stall",
+      "x": 4,
+      "y": 8,
+      "interaction": {
+        "label": "Temperos & Cajuína / Spices & Cajuína",
+        "nodes": [
+          "mercado_central_temperos"
+        ]
+      }
     },
     {
-      "prop_id": "oferta",
-      "x": 13,
-      "y": 7,
+      "prop_id": "pastel",
+      "x": 12,
+      "y": 8,
       "interaction": {
         "label": "Banca de Doces / Sweets Stall",
         "nodes": [
@@ -71,20 +77,15 @@
       }
     },
     {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 14
     }
   ],
   "spots": [
     {
-      "x": 9,
-      "y": 6,
+      "x": 10,
+      "y": 8,
       "actor": "iracema",
       "motion": "idle",
       "facing": 0,

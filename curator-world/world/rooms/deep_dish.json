@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_pizzaria",
+      "floor_deep_dish",
       0,
       0,
       20,
@@ -24,38 +24,21 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "chicago_blvd",
       "arrival": [
-        10,
-        10,
+        2,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "tv_lia",
-      "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "deep_dish_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_deep_dish",
@@ -70,6 +53,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 12,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "deep_dish_pista"
+      ]
     }
-  ]
+  ],
+  "region": "us"
 }

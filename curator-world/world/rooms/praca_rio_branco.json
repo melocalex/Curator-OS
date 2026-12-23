@@ -10,7 +10,7 @@
     0,
     7,
     40,
-    20
+    23
   ],
   "ground": [
     [
@@ -32,35 +32,49 @@
       0,
       10,
       40,
-      4
+      5
+    ],
+    [
+      "road",
+      2,
+      14,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
     ],
     [
       "cross",
       7,
       10,
       2,
-      4
+      5
     ],
     [
       "cross",
       20,
       10,
       2,
-      4
+      5
     ],
     [
       "cross",
-      32,
+      31,
       10,
       2,
-      4
+      5
     ],
     [
-      "plaza",
-      4,
-      14,
-      32,
-      10
+      "pedra",
+      6,
+      15,
+      28,
+      9
     ],
     [
       "garden",
@@ -92,93 +106,121 @@
     ],
     [
       "road",
-      0,
+      2,
       24,
-      40,
-      3
+      38,
+      5
     ],
     [
       "cross",
       7,
       24,
       2,
-      3
+      5
     ],
     [
       "cross",
-      32,
+      31,
       24,
       2,
-      3
+      5
     ],
     [
       "road",
-      35,
+      34,
       7,
       4,
       4
     ],
     [
       "cross",
-      35,
+      34,
       9,
       4,
       1
+    ],
+    [
+      "cross",
+      2,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      18,
+      4,
+      2
     ]
   ],
   "doors": [
     {
       "area": [
         39,
-        10,
+        8,
         1,
-        8
+        10
       ],
       "to": "centro",
       "arrival": [
-        2,
+        1,
         11,
         2
       ]
     },
     {
       "area": [
-        35,
+        33,
         7,
-        5,
+        6,
         1
       ],
       "to": "teatro_4_setembro",
       "arrival": [
-        20,
-        27,
+        18,
+        28,
         1
       ]
     },
     {
       "area": [
         0,
-        10,
+        8,
         1,
-        8
+        9
       ],
       "to": "ponte_metalica",
       "arrival": [
-        37,
-        11,
+        38,
+        10,
         3
+      ]
+    },
+    {
+      "area": [
+        39,
+        20,
+        1,
+        10
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        1,
+        9,
+        2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 396,
+      "y": 362,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 846,
+      "y": 438,
       "direction": "right",
       "speed": 4,
       "cars": 15
@@ -196,52 +238,11 @@
       "y": 6
     },
     {
-      "prop_id": "comercial",
-      "x": 14,
-      "y": 6,
-      "link": [
-        "livraria_centro",
-        9,
-        12,
-        1
-      ]
-    },
-    {
       "prop_id": "padaria",
       "x": 25,
       "y": 6
     },
     {
-      "prop_id": "varanda",
-      "x": 0,
-      "y": 29
-    },
-    {
-      "prop_id": "rosa",
-      "x": 7,
-      "y": 29
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 12,
-      "y": 29
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 18,
-      "y": 29
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 24,
-      "y": 29
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 30,
-      "y": 29
-    },
-    {
       "prop_id": "faveira_tree",
       "x": 8,
       "y": 16
@@ -263,24 +264,13 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 14,
-      "y": 18
+      "x": 11,
+      "y": 19
     },
     {
       "prop_id": "bench_blue",
       "x": 22,
       "y": 18
-    },
-    {
-      "prop_id": "tecidos",
-      "x": 17,
-      "y": 22,
-      "interaction": {
-        "label": "Banca de Livros & Revistas / Book Stall",
-        "nodes": [
-          "rio_branco_sebo"
-        ]
-      }
     },
     {
       "prop_id": "streetlamp",
@@ -301,12 +291,33 @@
       "prop_id": "streetlamp",
       "x": 25,
       "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 16,
+      "y": 6,
+      "link": [
+        "livraria_centro",
+        9,
+        12,
+        1
+      ]
     }
   ],
   "spots": [
     {
-      "x": 14,
-      "y": 18,
+      "x": 11,
+      "y": 20,
       "w": 3,
       "h": 1,
       "actor": "",
@@ -321,6 +332,16 @@
       "hours": [
         0,
         24
+      ]
+    },
+    {
+      "x": 19,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "label": "Banca de Livros & Revistas / Book Stall",
+      "nodes": [
+        "rio_branco_sebo"
       ]
     }
   ]

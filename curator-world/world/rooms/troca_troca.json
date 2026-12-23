@@ -32,21 +32,21 @@
       0,
       10,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       10,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       10,
       2,
-      4
+      5
     ],
     [
       "plaza",
@@ -119,34 +119,44 @@
       "prop_id": "streetlamp",
       "x": 32,
       "y": 15
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 14,
+      "y": 9
     }
   ],
   "doors": [
     {
       "area": [
         39,
-        10,
+        7,
         1,
-        8
+        11
       ],
       "to": "catedral_dores",
       "arrival": [
-        2,
-        11,
+        1,
+        10,
         2
       ]
     },
     {
       "area": [
         0,
-        10,
+        7,
         1,
-        8
+        17
       ],
       "to": "feira_troca",
       "arrival": [
-        37,
-        12,
+        38,
+        7,
         3
       ]
     }
@@ -164,7 +174,7 @@
     },
     {
       "x": 15,
-      "y": 15,
+      "y": 23,
       "actor": "pescador_raimundo",
       "motion": "idle",
       "facing": 0,
@@ -193,13 +203,6 @@
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 396,
-      "direction": "left",
-      "speed": 5,
-      "cars": 31
-    }
-  ],
+  "lanes": [],
   "weather": "street"
 }

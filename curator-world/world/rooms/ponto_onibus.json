@@ -1,7 +1,7 @@
 {
   "key": "ponto_onibus",
-  "pt": "Parada da Juarez · Terminal",
-  "en": "Juarez Bus Stop · West",
+  "pt": "Parada da Juarez",
+  "en": "Juarez Bus Stop",
   "w": 1280,
   "h": 768,
   "indoor": 0,
@@ -32,85 +32,71 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       22,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       33,
       13,
       2,
-      4
+      5
     ]
   ],
   "doors": [
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "av_celso",
       "arrival": [
-        2,
-        11,
-        2
-      ]
-    },
-    {
-      "area": [
-        39,
-        17,
         1,
-        4
-      ],
-      "to": "mercado",
-      "arrival": [
-        2,
-        22,
+        10,
         2
       ]
     },
     {
       "area": [
         0,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "av_wall_ferraz",
       "arrival": [
-        37,
-        11,
+        38,
+        7,
         3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],
@@ -141,48 +127,13 @@
       "y": 8
     },
     {
-      "prop_id": "azulejos",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "ocre",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 18,
-      "y": 23
-    },
-    {
-      "prop_id": "azul",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 30,
-      "y": 23
-    },
-    {
       "prop_id": "cargueira",
       "x": 3,
       "y": 10
     },
     {
-      "prop_id": "pickup",
-      "x": 26,
-      "y": 11
-    },
-    {
-      "prop_id": "palm",
-      "x": 38,
+      "prop_id": "shrubs",
+      "x": 33,
       "y": 9
     },
     {
@@ -223,7 +174,12 @@
     {
       "prop_id": "streetlamp",
       "x": 4,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
     }
   ],
   "spots": [

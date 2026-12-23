@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "centro",
@@ -40,9 +40,9 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "caixa_video",
+      "prop_id": "locadora_balcao_96",
       "x": 6,
-      "y": 7,
+      "y": 8,
       "interaction": {
         "label": "Troca de Cartuchos / Trade Desk",
         "nodes": [
@@ -51,9 +51,9 @@
       }
     },
     {
-      "prop_id": "ilha",
-      "x": 2,
-      "y": 10,
+      "prop_id": "locadora_gondola_96",
+      "x": 3,
+      "y": 12,
       "interaction": {
         "label": "Prateleira RPG / RPG Shelf",
         "nodes": [
@@ -62,8 +62,8 @@
       }
     },
     {
-      "prop_id": "ilha",
-      "x": 14,
+      "prop_id": "fitas",
+      "x": 13,
       "y": 10,
       "interaction": {
         "label": "Raridades 16-bit / 16-bit Rares",
@@ -73,29 +73,14 @@
       }
     },
     {
-      "prop_id": "tapes",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "tapes",
-      "x": 15,
-      "y": 6
-    },
-    {
       "prop_id": "fan",
-      "x": 18,
+      "x": 13,
       "y": 6
     },
     {
       "prop_id": "fern",
       "x": 1,
       "y": 12
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [

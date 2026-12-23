@@ -44,19 +44,49 @@
   ],
   "objects": [
     {
-      "prop_id": "muro_flor",
-      "x": 0,
-      "y": 7
+      "prop_id": "flower_wall",
+      "x": 2,
+      "y": 8
     },
     {
-      "prop_id": "muro_flor",
+      "prop_id": "flower_wall",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
       "x": 14,
-      "y": 7
+      "y": 8
     },
     {
-      "prop_id": "muro_flor",
-      "x": 27,
-      "y": 7
+      "prop_id": "flower_wall",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 22,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 30,
+      "y": 8
+    },
+    {
+      "prop_id": "flower_wall",
+      "x": 34,
+      "y": 8
     },
     {
       "prop_id": "clube_100_piscina",
@@ -103,15 +133,15 @@
   "doors": [
     {
       "area": [
-        18,
+        19,
         22,
-        4,
+        2,
         1
       ],
       "to": "clube_dos_100",
       "arrival": [
         19,
-        11,
+        10,
         0
       ]
     }

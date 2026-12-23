@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -56,34 +56,19 @@
       "y": 7
     },
     {
-      "prop_id": "bebidas",
-      "x": 14,
-      "y": 7
-    },
-    {
-      "prop_id": "mesa",
+      "prop_id": "pizzaria_mesa_96",
       "x": 2,
       "y": 11
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "pizzaria_mesa_96",
       "x": 13,
-      "y": 11
+      "y": 12
     },
     {
       "prop_id": "fan",
       "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "lamp",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "y": 9
     }
   ],
   "spots": []

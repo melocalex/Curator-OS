@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -98,47 +98,52 @@
       "y": 12
     },
     {
-      "prop_id": "rosa",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
     },
     {
-      "prop_id": "turquesa",
-      "x": 13,
-      "y": 23
+      "prop_id": "uno",
+      "x": 20,
+      "y": 12
     },
     {
-      "prop_id": "sobrado",
-      "x": 25,
-      "y": 23
+      "prop_id": "uno",
+      "x": 31,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 20,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
         0,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "saci",
       "arrival": [
-        37,
-        11,
+        38,
+        7,
         3
       ]
     },
     {
       "area": [
         39,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "quadra_escola",
       "arrival": [
-        2,
-        14,
+        1,
+        9,
         2
       ]
     }
@@ -155,19 +160,6 @@
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 478,
-      "direction": "left",
-      "speed": 4,
-      "cars": 31
-    },
-    {
-      "y": 536,
-      "direction": "right",
-      "speed": 4,
-      "cars": 31
-    }
-  ],
+  "lanes": [],
   "weather": "street"
 }

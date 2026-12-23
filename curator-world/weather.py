@@ -2,6 +2,12 @@
 from composer import check, load
 
 
+def raining(room, hour):
+    """Whether the first day of a journey has rain in this room at this hour."""
+    bits,start,end = encode(room)
+    return bool(bits>>2 & 3) and (start <= hour < end if start < end else hour >= start or hour < end)
+
+
 def encode(room):
     presets = load("weather.json")
     inside = room["indoor"]

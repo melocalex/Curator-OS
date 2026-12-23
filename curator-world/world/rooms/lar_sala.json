@@ -1,0 +1,45 @@
+{
+  "key": "lar_sala",
+  "pt": "Casa",
+  "en": "House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "br",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_lar_sala",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        5,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

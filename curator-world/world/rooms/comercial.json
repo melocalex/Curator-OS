@@ -52,23 +52,17 @@
     {
       "prop_id": "crate",
       "x": 1,
-      "y": 6
+      "y": 7
     },
     {
       "prop_id": "bebidas",
       "x": 16,
-      "y": 6
+      "y": 7
     },
     {
       "prop_id": "horta",
       "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Dica de jogo / Game tip",
-        "nodes": [
-          "explosao"
-        ]
-      }
+      "y": 10
     },
     {
       "prop_id": "graos",
@@ -85,11 +79,6 @@
       "prop_id": "oferta",
       "x": 6,
       "y": 7
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [

@@ -1,7 +1,7 @@
 {
   "key": "chicago_midway",
-  "pt": "Midway Arcade Lab · Chicago 1992 (US)",
-  "en": "Midway Arcade Lab · Chicago (US)",
+  "pt": "Laboratório Midway · Chicago 1992",
+  "en": "Midway Arcade Lab · Chicago 1992",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -31,23 +31,9 @@
       ],
       "to": "chicago_ave",
       "arrival": [
-        14,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
+        8,
         9,
-        2,
-        1
-      ],
-      "to": "chicago_blvd",
-      "arrival": [
-        14,
-        21,
-        1
+        0
       ]
     }
   ],
@@ -55,8 +41,8 @@
   "objects": [],
   "spots": [
     {
-      "x": 9,
-      "y": 7,
+      "x": 10,
+      "y": 3,
       "w": 2,
       "h": 1,
       "label": "Bancada MK 92 & DOOM 93 / MK 92 & DOOM 93 Lab",
@@ -64,5 +50,12 @@
         "us_midway_doom"
       ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_mortal_kombat",
+    "snes_nba_jam",
+    "snes_smash_t_v",
+    "snes_mortal_kombat_ii"
   ]
 }

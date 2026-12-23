@@ -2,75 +2,233 @@
   "key": "kyoto_santuario",
   "pt": "Kyoto · Hanafuda & Santuário (JP)",
   "en": "Kyoto · Hanafuda & Shrine (JP)",
-  "w": 960,
+  "w": 1280,
   "h": 768,
   "indoor": 0,
   "wind": 1,
+  "land": "kyoto",
   "bounds": [
     0,
     9,
-    30,
-    14
+    40,
+    12
   ],
   "ground": [
     [
-      "floor_jp_kyoto",
+      "cement",
       0,
       0,
-      30,
+      40,
       24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
     ]
   ],
   "doors": [
     {
       "area": [
-        6,
+        39,
         9,
-        2,
-        1
-      ],
-      "to": "kyoto_estudio",
-      "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        29,
-        10,
         1,
         12
       ],
-      "to": "akihabara",
+      "to": "kyoto_cartas",
       "arrival": [
         1,
-        15,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        10,
+        9,
         1,
         12
       ],
-      "to": "shibuya_97",
+      "to": "kyoto_cartas",
       "arrival": [
-        28,
-        15,
+        38,
+        9,
         3
       ]
     }
   ],
-  "lanes": [],
-  "objects": [],
+  "objects": [
+    {
+      "prop_id": "rosa",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_estudio",
+      "x": 5,
+      "y": 8,
+      "link": [
+        "kyoto_estudio",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_santuario",
+      "x": 16,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 24,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_raposa",
+      "x": 16,
+      "y": 11
+    },
+    {
+      "prop_id": "jp_raposa",
+      "x": 23,
+      "y": 11
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 20,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 35,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 20
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 16,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_torii",
+      "x": 17,
+      "y": 12
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
   "spots": [
     {
-      "x": 23,
-      "y": 10,
+      "x": 20,
+      "y": 11,
       "actor": "jp_plumber",
       "label": "Eco 1990 · Encanador (Kyoto) / 1990 Plumber (Kyoto)",
       "nodes": [
@@ -82,10 +240,11 @@
       "y": 19,
       "w": 2,
       "h": 1,
-      "label": "Estação Shinkansen Kyoto / Kyoto Shinkansen",
+      "label": "Ponto de ônibus / Bus Stop",
       "nodes": [
-        "clara_parada"
+        "parada_kyoto"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

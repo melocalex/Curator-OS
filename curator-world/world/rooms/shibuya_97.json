@@ -2,87 +2,250 @@
   "key": "shibuya_97",
   "pt": "Shibuya Crossing · Tóquio 1997 (JP)",
   "en": "Shibuya Crossing · Tokyo 1997 (JP)",
-  "w": 960,
+  "w": 1280,
   "h": 768,
   "indoor": 0,
   "wind": 1,
+  "land": "tokyo",
   "bounds": [
     0,
     9,
-    30,
-    14
+    40,
+    12
   ],
   "ground": [
     [
-      "floor_jp_shibuya",
+      "cement",
       0,
       0,
-      30,
+      40,
       24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      14,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      16,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      20,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      22,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
     ]
   ],
   "doors": [
     {
       "area": [
-        14,
+        39,
         9,
-        2,
-        1
+        1,
+        12
       ],
-      "to": "shibuya_tower",
+      "to": "center_gai",
       "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "center_gai",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "rosa",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_konbini",
+      "x": 5,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_tower",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "shibuya_tower",
         9,
         12,
         1
       ]
     },
     {
-      "area": [
-        0,
-        10,
-        1,
-        12
-      ],
-      "to": "akihabara",
-      "arrival": [
-        28,
-        15,
-        3
-      ]
+      "prop_id": "rosa",
+      "x": 19,
+      "y": 8
     },
     {
-      "area": [
-        29,
-        10,
-        1,
-        12
-      ],
-      "to": "kyoto_santuario",
-      "arrival": [
-        1,
-        15,
-        2
-      ]
+      "prop_id": "rosa",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_ramen",
+      "x": 29,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 13,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 19,
+      "y": 10
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 23,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 30,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 8,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 37,
+      "y": 9
     }
   ],
   "lanes": [
     {
-      "y": 448,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
-    },
-    {
-      "y": 530,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
     }
   ],
-  "objects": [],
+  "zones": [],
   "spots": [
     {
-      "x": 11,
+      "x": 16,
       "y": 10,
       "actor": "jp_mercenary",
       "label": "Eco 1997 · Guerreiro (Shibuya) / 1997 Mercenary (Shibuya)",
@@ -90,5 +253,6 @@
         "jp_shibuya_ff7"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

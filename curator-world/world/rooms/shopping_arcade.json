@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "zona_leste",
@@ -40,9 +40,20 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "video",
+      "prop_id": "pastel",
       "x": 1,
-      "y": 6,
+      "y": 12,
+      "interaction": {
+        "label": "Balcão de Lanches / Snack Counter",
+        "nodes": [
+          "shopping_lanche"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 5,
+      "y": 9,
       "interaction": {
         "label": "Playland · Corrida / Racing Cab",
         "nodes": [
@@ -51,9 +62,9 @@
       }
     },
     {
-      "prop_id": "repair",
-      "x": 14,
-      "y": 6,
+      "prop_id": "fliperama_gabinete_96",
+      "x": 13,
+      "y": 9,
       "interaction": {
         "label": "Playland · Ação / Action Cab",
         "nodes": [
@@ -62,36 +73,22 @@
       }
     },
     {
-      "prop_id": "pastel",
-      "x": 7,
-      "y": 7,
-      "interaction": {
-        "label": "Praça de Alimentação / Food Court",
-        "nodes": [
-          "shopping_lanche"
-        ]
-      }
-    },
-    {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 11
-    },
-    {
-      "prop_id": "mesa",
-      "x": 13,
-      "y": 11
-    },
-    {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "pizzaria_mesa_96",
+      "x": 14,
+      "y": 13
     }
   ],
-  "spots": []
+  "spots": [],
+  "arcade": [
+    "snes_killer_instinct",
+    "snes_ultimate_mortal_kombat_3",
+    "sega_virtua_racing",
+    "sega_virtua_fighter_2",
+    "snes_nba_jam",
+    "sega_super_hang_on",
+    "snes_alien_vs_predator",
+    "sega_outrunners",
+    "sega_the_punisher",
+    "snes_teenage_mutant_ninja_turtles_iv_turtles_in"
+  ]
 }

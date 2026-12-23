@@ -38,21 +38,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -113,33 +113,28 @@
       "y": 12
     },
     {
-      "prop_id": "cobogo",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 18,
+      "y": 18
     },
     {
-      "prop_id": "varanda",
-      "x": 14,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 26,
-      "y": 23
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
         0,
-        9,
+        11,
         1,
-        8
+        9
       ],
       "to": "ponte_estaiada",
       "arrival": [
-        37,
-        11,
+        38,
+        10,
         3
       ]
     },
@@ -148,12 +143,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "parque_zoobotanico",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
@@ -166,7 +161,7 @@
       "h": 1,
       "label": "Parada 405 · UFPI Ininga / Bus 405 · UFPI Campus",
       "nodes": [
-        "horario_onibus"
+        "horario_405"
       ]
     },
     {
@@ -203,15 +198,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

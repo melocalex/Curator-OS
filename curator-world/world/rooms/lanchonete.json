@@ -51,7 +51,7 @@
     },
     {
       "prop_id": "bebidas",
-      "x": 14,
+      "x": 16,
       "y": 7,
       "interaction": {
         "label": "Geladeira / Cold Drinks",
@@ -66,30 +66,26 @@
       "y": 11
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "tv_nes",
       "x": 13,
-      "y": 11
+      "y": 11,
+      "interaction": {
+        "label": "Nintendinho / NES",
+        "nodes": [
+          "lanchonete_tv"
+        ]
+      }
     },
     {
       "prop_id": "fan",
       "x": 18,
-      "y": 7
-    },
-    {
-      "prop_id": "lamp",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "y": 12
     }
   ],
   "spots": [
     {
-      "x": 9,
-      "y": 6,
+      "x": 12,
+      "y": 8,
       "w": 1,
       "h": 1,
       "actor": "fatima",

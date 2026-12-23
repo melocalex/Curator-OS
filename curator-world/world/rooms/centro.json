@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -39,28 +39,35 @@
       0,
       13,
       40,
-      4
+      5
+    ],
+    [
+      "plaza",
+      1,
+      18,
+      17,
+      3
     ],
     [
       "cross",
       6,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
-      18,
+      16,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       30,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -81,41 +88,41 @@
     {
       "area": [
         39,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "frei_serafim",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     },
     {
       "area": [
         0,
-        9,
+        11,
         1,
-        8
+        10
       ],
       "to": "praca_rio_branco",
       "arrival": [
-        37,
-        11,
+        38,
+        8,
         3
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "mercado_central",
       "arrival": [
-        20,
+        18,
         10,
         0
       ]
@@ -123,15 +130,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],
@@ -142,8 +149,8 @@
       "y": 8,
       "link": [
         "fliperama",
-        9,
-        12,
+        13,
+        25,
         1
       ]
     },
@@ -180,29 +187,9 @@
       "y": 8
     },
     {
-      "prop_id": "sobrado",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "cobogo",
-      "x": 30,
-      "y": 23
-    },
-    {
       "prop_id": "uno",
-      "x": 8,
-      "y": 11
+      "x": 22,
+      "y": 12
     },
     {
       "prop_id": "moto",
@@ -212,7 +199,7 @@
     {
       "prop_id": "faveira_tree",
       "x": 4,
-      "y": 20
+      "y": 19
     },
     {
       "prop_id": "bench_blue",
@@ -221,8 +208,23 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 17,
+      "x": 2,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 15,
       "y": 19
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "cajuina",
+      "x": 31,
+      "y": 20
     },
     {
       "prop_id": "bus_stop",
@@ -242,12 +244,22 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 35,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
     }
   ],
   "spots": [

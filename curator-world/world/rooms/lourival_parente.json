@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    13
+    12
   ],
   "ground": [
     [
@@ -39,28 +39,28 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
-      20,
+      16,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       31,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -83,12 +83,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "av_walfrido",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
@@ -97,48 +97,48 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "rodoviaria",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         18,
-        21,
+        20,
         6,
         1
       ],
       "to": "fabrica_brahma",
       "arrival": [
-        6,
-        11,
+        3,
+        10,
         0
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],
   "objects": [
     {
-      "prop_id": "drogaria",
-      "x": 0,
+      "prop_id": "oficina",
+      "x": 2,
       "y": 8
     },
     {
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "prop_id": "padaria",
-      "x": 24,
+      "prop_id": "venda",
+      "x": 25,
       "y": 8
     },
     {
@@ -163,48 +163,18 @@
       "y": 8
     },
     {
-      "prop_id": "azulejos",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 19,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "cobogo",
-      "x": 30,
-      "y": 23
-    },
-    {
       "prop_id": "uno",
-      "x": 6,
+      "x": 11,
       "y": 12
     },
     {
       "prop_id": "faveira_tree",
-      "x": 5,
+      "x": 9,
       "y": 20
     },
     {
       "prop_id": "mango_tree",
-      "x": 28,
+      "x": 24,
       "y": 20
     },
     {
@@ -230,12 +200,17 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 36,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 12
     }
   ],
   "spots": [

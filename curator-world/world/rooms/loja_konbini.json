@@ -1,0 +1,61 @@
+{
+  "key": "loja_konbini",
+  "pt": "Conveniência",
+  "en": "Convenience Store",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "shop",
+  "region": "jp",
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_loja_konbini",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        15,
+        26,
+        3,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "frente_konbini_caqui",
+      "x": 29,
+      "y": 6
+    },
+    {
+      "prop_id": "frente_konbini_balcao",
+      "x": 26,
+      "y": 15
+    },
+    {
+      "prop_id": "frente_konbini_entrada",
+      "x": 14,
+      "y": 25
+    }
+  ],
+  "spots": [],
+  "lanes": []
+}

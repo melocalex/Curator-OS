@@ -3,7 +3,7 @@
   "pt": "Parque da Cidade · Mirante",
   "en": "City Park · Overlook",
   "w": 1280,
-  "h": 768,
+  "h": 960,
   "indoor": 0,
   "wind": 3,
   "bounds": [
@@ -18,7 +18,14 @@
       0,
       0,
       40,
-      24
+      30
+    ],
+    [
+      "cement",
+      0,
+      9,
+      4,
+      12
     ],
     [
       "sky",
@@ -38,15 +45,57 @@
       "plaza",
       4,
       11,
-      32,
+      36,
       9
     ],
     [
       "dirt",
-      8,
+      25,
       13,
-      24,
+      7,
       5
+    ],
+    [
+      "road",
+      0,
+      13,
+      23,
+      5
+    ],
+    [
+      "road",
+      19,
+      17,
+      4,
+      7
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      19,
+      18,
+      4,
+      2
+    ],
+    [
+      "river_parnaiba",
+      25,
+      24,
+      15,
+      6
+    ],
+    [
+      "bridge_rail",
+      25,
+      24,
+      15,
+      1
     ]
   ],
   "doors": [
@@ -59,7 +108,7 @@
       ],
       "to": "beira_rio",
       "arrival": [
-        20,
+        18,
         10,
         0
       ]
@@ -67,28 +116,28 @@
     {
       "area": [
         39,
-        11,
+        9,
         1,
-        8
+        15
       ],
       "to": "encontro_rios",
       "arrival": [
-        2,
-        14,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        11,
+        9,
         1,
-        8
+        12
       ],
       "to": "aeroporto",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     }
@@ -99,17 +148,6 @@
       "prop_id": "muro_flor",
       "x": 0,
       "y": 8
-    },
-    {
-      "prop_id": "lanches",
-      "x": 12,
-      "y": 8,
-      "link": [
-        "quiosque",
-        9,
-        12,
-        1
-      ]
     },
     {
       "prop_id": "muro_flor",
@@ -132,16 +170,11 @@
       "y": 21
     },
     {
-      "prop_id": "mango_tree",
-      "x": 32,
-      "y": 21
-    },
-    {
       "prop_id": "frutas",
       "x": 5,
-      "y": 12,
+      "y": 11,
       "interaction": {
-        "label": "Água de Coco / Coconut Stall",
+        "label": "Banca de Frutas / Fruit Stall",
         "nodes": [
           "coco_mirante"
         ]
@@ -154,23 +187,23 @@
     },
     {
       "prop_id": "bench_blue",
-      "x": 26,
-      "y": 19
+      "x": 33,
+      "y": 21
     },
     {
       "prop_id": "soccer_ball",
-      "x": 19,
+      "x": 28,
       "y": 15,
       "interaction": {
         "label": "Bola do Parque / Park Ball",
         "nodes": [
-          "campinho_bola"
+          "parque_bola"
         ]
       }
     },
     {
       "prop_id": "streetlamp",
-      "x": 9,
+      "x": 11,
       "y": 11
     },
     {
@@ -185,21 +218,37 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 25,
-      "y": 20
+      "x": 26,
+      "y": 22
+    },
+    {
+      "prop_id": "lanches",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "quiosque",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 21
     }
   ],
   "spots": [
     {
-      "x": 26,
-      "y": 19,
-      "w": 3,
+      "x": 30,
+      "y": 23,
+      "w": 6,
       "h": 1,
       "actor": "",
       "motion": "idle",
       "facing": 0,
       "route": [],
-      "label": "Mirante do Poty / Poty Overlook",
+      "label": "Mirante do Parnaíba / Parnaíba Overlook",
       "nodes": [
         "mirante_info"
       ],
@@ -209,5 +258,6 @@
         24
       ]
     }
-  ]
+  ],
+  "land": "br"
 }

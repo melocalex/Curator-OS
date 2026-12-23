@@ -32,28 +32,28 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       5,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       21,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ]
   ],
   "doors": [
@@ -62,12 +62,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "q30",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
@@ -76,67 +76,25 @@
         0,
         9,
         1,
-        8
-      ],
-      "to": "mercado",
-      "arrival": [
-        37,
-        16,
-        3
-      ]
-    },
-    {
-      "area": [
-        39,
-        17,
-        1,
-        4
-      ],
-      "to": "av_juarez",
-      "arrival": [
-        2,
-        20,
-        2
-      ]
-    },
-    {
-      "area": [
-        0,
-        17,
-        1,
-        4
+        12
       ],
       "to": "av_alcides",
       "arrival": [
-        37,
-        11,
-        3
-      ]
-    },
-    {
-      "area": [
-        16,
+        38,
         9,
-        2,
-        1
-      ],
-      "to": "mercado_boxes",
-      "arrival": [
-        19,
-        18,
-        1
+        3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15
@@ -154,16 +112,6 @@
       "y": 8
     },
     {
-      "prop_id": "azulejos",
-      "x": 14,
-      "y": 8
-    },
-    {
-      "prop_id": "ocre",
-      "x": 20,
-      "y": 8
-    },
-    {
       "prop_id": "turquesa",
       "x": 26,
       "y": 8
@@ -174,43 +122,13 @@
       "y": 8
     },
     {
-      "prop_id": "cobogo",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "varanda",
-      "x": 11,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 18,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 30,
-      "y": 23
-    },
-    {
-      "prop_id": "palm",
+      "prop_id": "shrubs",
       "x": 4,
       "y": 9
     },
     {
       "prop_id": "bike",
-      "x": 20,
+      "x": 24,
       "y": 9
     },
     {
@@ -224,19 +142,14 @@
       "y": 19
     },
     {
-      "prop_id": "flower_wall",
-      "x": 20,
-      "y": 20
-    },
-    {
       "prop_id": "faveira_tree",
       "x": 10,
       "y": 20
     },
     {
       "prop_id": "frutas",
-      "x": 31,
-      "y": 20,
+      "x": 33,
+      "y": 19,
       "interaction": {
         "label": "Banca de frutas / Fruit stall",
         "nodes": [
@@ -253,6 +166,22 @@
       "prop_id": "streetlamp",
       "x": 31,
       "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "hall",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "mercado_boxes",
+        19,
+        21,
+        1
+      ]
     }
   ],
   "spots": [
