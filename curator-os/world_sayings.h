@@ -25,7 +25,7 @@ static const char *const cw_tastes[8][3] = {
     {"Platform", "jogo de plataforma", "platform games"}, {"Racing", "jogo de corrida", "racing games"}, {"Sport", "jogo de esporte", "sports games"},
     {"Role", "RPG", "RPGs"}, {"Fight", "jogo de luta", "fighting games"}, {"Puzzle", "quebra-cabeça", "puzzle games"},
     {"Shoot", "jogo de nave", "shooters"}, {"Adventure", "aventura", "adventure games"}};
-static struct { uint16_t game[7][96]; uint8_t count[7], ready; } cw_loved;
+static struct { uint16_t game[7][96]; uint8_t count[7], lacking, ready; } cw_loved; /* lacking: a bit for each console without one on the card, which holds those the card lacks */
 
 /* The console somebody grew up with or has at home. */
 static int cw_console_of(const CwCitizen *c) {
@@ -35,20 +35,21 @@ static int cw_console_of(const CwCitizen *c) {
     if (c->role >= CW_GRANDMA) return c->seed >> 13 & 1 ? family : 4;
     return c->seed >> 13 & 1 ? family : first[c->seed >> 15 & 3];
 }
-/* The game somebody loves: a classic of their console, more or less of the kind they like. -1 when the card has none. */
-static int cw_favourite(const CwCitizen *c) {
-    if (!cw_loved.ready) {
-        cw_loved.ready = 1;
-        for (int gi = 0; gi < gm_count(); gi++) {
+/* The game somebody loves, on the card or not: a classic of their console, more or less of the kind they like. */
+static int cw_love(const CwCitizen *c) {
+    for (int away = 0; away < 2 && !cw_loved.ready; away++) {
+        for (int p = 0; p < 6 && away; p++) cw_loved.lacking |= !cw_loved.count[p] << p; /* Nobody has a 32X. */
+        for (int gi = 0; gi < gm_count() && (!away || cw_loved.lacking); gi++) {
             /* American leagues mean little to most of these people. */
             static const char *const leagues[] = {"Madden", "NFL", "NHL", "MLB", "NCAA", "Rugby", "Baseball", "Hockey", "Golf", "Cricket", "Bass"};
             int foreign = 0;
+            if (gm_avail(gi) == away || !(gm_is_classic(gi) || gm_is_masterpiece(gi)) || gm_year(gi) < 1980 || gm_year(gi) > 1996 || strlen(gm_title(gi)) > 34) continue;
             for (unsigned k = 0; k < sizeof(leagues) / sizeof(leagues[0]); k++) foreign |= strstr(gm_title(gi), leagues[k]) != NULL;
-            if (foreign || !(gm_is_classic(gi) || gm_is_masterpiece(gi)) || !gm_avail(gi) || gm_year(gi) < 1980 || gm_year(gi) > 1996 || strlen(gm_title(gi)) > 34) continue;
-            for (int p = 0; p < 7; p++)
-                if (!strcmp(gm_plat_id(gi), cw_consoles[p][0]) && cw_loved.count[p] < 96) cw_loved.game[p][cw_loved.count[p]++] = gi;
+            for (int p = 0; p < 7 && !foreign; p++)
+                if ((!away || cw_loved.lacking >> p & 1) && !strcmp(gm_plat_id(gi), cw_consoles[p][0]) && cw_loved.count[p] < 96) cw_loved.game[p][cw_loved.count[p]++] = gi;
         }
     }
+    cw_loved.ready = 1;
     int p = cw_console_of(c), n = cw_loved.count[p], gi = -1, high = -1;
     for (int k = 0; k < 8 && n; k++) {
         int one = cw_loved.game[p][cw_mix(c->seed + k * 7919u) % (unsigned)n];
@@ -56,6 +57,11 @@ static int cw_favourite(const CwCitizen *c) {
         if (score > high) { gi = one; high = score; }
     }
     return gi;
+}
+/* The same, or -1 when the card has none for them. */
+static int cw_favourite(const CwCitizen *c) {
+    int gi = cw_love(c);
+    return cw_loved.lacking >> cw_console_of(c) & 1 ? -1 : gi;
 }
 /* The year someone first held a controller. */
 static int cw_began(const CwCitizen *c) {
@@ -128,7 +134,7 @@ static void cw_tell(const char *t, const CwCitizen *c, unsigned kin, char *out, 
         else if (CW_IS("origin")) snprintf(word, sizeof(word), "%s", cw_label((CwLabel *)&cw_town()->from[h->region].origin[c->house / 131u % 12]));
         else if (CW_IS("job")) snprintf(word, sizeof(word), "%s", h->job[c->role == CW_MOTHER] < CW_JOBS ? cw_label((CwLabel *)&cw_town()->job[h->job[c->role == CW_MOTHER]][c->who & 1]) : "");
         else if (CW_IS("work")) snprintf(word, sizeof(word), "%s", h->near[CW_POST + (c->role == CW_MOTHER)] != CW_NOWHERE ? cw_label((CwLabel *)&cw_town()->say[h->near[CW_POST + (c->role == CW_MOTHER)]]) : "");
-        else if (CW_IS("game")) snprintf(word, sizeof(word), "%s", gm_title(cw_favourite(c)));
+        else if (CW_IS("game")) snprintf(word, sizeof(word), "%s", gm_title(cw_love(c)));
         else if (CW_IS("console")) snprintf(word, sizeof(word), "%s", cw_consoles[cw_console_of(c)][1 + h->region]);
         else if (CW_IS("taste")) snprintf(word, sizeof(word), "%s", cw_tastes[c->seed >> 17 & 7][g_prefs.language == LANG_PT ? 1 : 2]);
         else if (cw_citizen(kin, &k)) {
@@ -136,7 +142,7 @@ static void cw_tell(const char *t, const CwCitizen *c, unsigned kin, char *out, 
             else if (CW_IS("kinname")) snprintf(word, sizeof(word), "%s", cw_label(cw_first_name(&k)));
             else if (CW_IS("kindoing")) cw_kin_doing(kin, word, sizeof(word));
             else if (CW_IS("kinsur")) snprintf(word, sizeof(word), "%s", cw_label((CwLabel *)&cw_town()->from[cw_town()->home[k.home].region].surname[(k.house >> 8) % 24][0]));
-            else if (CW_IS("kingame")) snprintf(word, sizeof(word), "%s", gm_title(cw_favourite(&k)));
+            else if (CW_IS("kingame")) snprintf(word, sizeof(word), "%s", gm_title(cw_love(&k)));
         }
 #undef CW_IS
         int first = !used || (used > 1 && out[used - 1] == ' ' && strchr(".!?", out[used - 2]));

@@ -1352,7 +1352,7 @@ def heroes(session,rooms):
 def stories(session,rooms):
     """Everybody has a story. It comes after the first word, asks for advice, is remembered through a power cut, and ends once on another day."""
     lib=session.lib
-    for name in ("said","box","story","gossip","open_game"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
+    for name in ("said","box","story","gossip","open_game","tell"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
     PAST,DOUBT,YES,NO,REPLY,_,END,_,GOSSIP=range(9)
     def tell(who,part): return lib.curator_qa_story(who,part).decode()
     def box(part): return lib.curator_qa_box(part).decode()
@@ -1382,13 +1382,29 @@ def stories(session,rooms):
     from social import identities
     ids=identities()
     cast={a:0xFF00+ids[a] for a in told if lib.curator_qa_story_of(0xFF00+ids[a])>=0}
-    for lang in (0,1):
-        lib.curator_qa_set_prefs(1,lang,0,0,0)
-        for c in [c for c in crowd if c<=2048]+list(cast.values()):
-            for part in range(9):
-                text=tell(c,part)
-                if part==GOSSIP and c>0xFF00: continue
-                require(text.strip()==text!="" and not set(text)&set("{}[]|") and "  " not in text and len(text.encode())<256,(c,part,text))
+    whole=lambda text: text.strip()==text!="" and not set(text)&set("{}[]|") and not re.search(r"  |\s[.,!?;:](?!\.)",text) and len(text.encode())<256
+    # What anybody can say about a game, theirs or a relative's.
+    lines=[t for l in json.loads((ROOT/"world/falas.json").read_text()) if "who" not in l
+           for t in [l["text"]]+[v for k in "ab" for f,v in l.get(k,{}).items() if f!="act"]
+           if re.search("{(kin)?game}",t) and not re.search("{(work|job|last|played|other)}",t)]
+    require(sum("{kingame}" in t for t in lines)>=2,(len(lines),"lines about the game of a relative"))
+    related=[c for c in crowd if c<=512 and lib.curator_qa_tell(b"{kin}",c)]
+    # With the whole card, with no Game Gear classic on it, and with no classic at all.
+    for lacking in ((),(5,),range(7)):
+        for p in lacking: require(lib.curator_qa_loved(p,0) and not lib.curator_qa_loved(p,1),(p,"the classics are still on the card"))
+        for lang in (0,1):
+            lib.curator_qa_set_prefs(1,lang,0,0,0)
+            for c in [c for c in crowd if c<=2048]+list(cast.values()):
+                for part in range(9):
+                    text=tell(c,part)
+                    if part==GOSSIP and c>0xFF00: continue
+                    require(whole(text),(c,part,text,list(lacking)))
+            for c in related: require(all(lib.curator_qa_tell(word,c) for word in (b"{game}",b"{kingame}")),(c,"no game to name",list(lacking)))
+            for t in lines:
+                for c in related:
+                    text=lib.curator_qa_tell(t.split(" || ")[1-lang].encode(),c).decode()
+                    require(whole(text),(c,text,list(lacking)))
+        lib.curator_qa_loved(-1,0)
     lib.curator_qa_set_prefs(1,1,0,0,0)
     near=lambda c:[c+4*h for h in range(1,3) if c+4*h in of]
     twins=sum(of[c]==of[n] for c in crowd if c<=2048 for n in near(c))
