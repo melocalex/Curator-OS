@@ -1,12 +1,20 @@
 # Curator World · Sábado no Parque Piauí
 
+## Em que pé está
+
+O jogo roda na prévia do Mac. Ele não faz parte da versão 7.5.0 do Curator OS e ainda não foi testado no portátil.
+
+O próximo passo fica só em Teresina: a praça, a rua que vai dela até o mercado e o mercado, redesenhados casa por casa a partir do lugar real. O resto do Parque Piauí vem depois, a partir dessa rua. As áreas novas do Japão e dos Estados Unidos esperam.
+
+## Como jogar
+
 Abra Mundo no Início ou execute `build/world-preview`. No Mac, mova com as setas, converse com Z ou Enter e volte com X ou Esc. L no controle ou Q no preview SDL alterna a bicicleta na rua. Ao entrar em qualquer interior, o herói desce. Y abre o caderno. Dentro dele, esquerda e direita mudam a hora, X alterna a música e confirmar salva e sai. A faixa dourada na soleira indica uma entrada. As setas nas calçadas levam às ruas vizinhas.
 
 ## As duas finais
 
 Procure Téo na Praça do CSU. Após a conversa, volte ao mapa e abra o caderno com Y. No Diário, suba uma aba até Cartas. O cabeçalho mostra o próximo destino. Interaja com a pessoa ou o objeto no destino e abra a carta. X mostra o jogo associado em primeira pessoa. A avança a história. Na quarta carta, L protege o endereço da remetente. A escolha muda a última cena no Museu do Piauí.
 
-Os dez capítulos têm duas cartas cada. A história passa pela Rebobina e pela casa de Vó Lia, pelo mercado, pelo Japão e pelos Estados Unidos. Volte ao Albertão entre 16h e 22h para encontrar Tiago. O enredo é ficcional. As viagens entre cidades condensam as distâncias.
+Os dez capítulos têm duas cartas cada. A história passa pela Rebobina e pela casa de Vó Lia, pelo mercado, pelo Japão e pelos Estados Unidos. Volte ao Albertão entre 16h e 22h para encontrar Tiago. O enredo é ficcional. Os três países são ilhas separadas: só o avião liga um ao outro, e é você quem pilota, com vista da cabine. Embarque pelos portões do aeroporto de cada país. As distâncias são menores que as reais.
 
 ### Onde encontrar os 48 casos
 
@@ -18,7 +26,7 @@ Os dez capítulos têm duas cartas cada. A história passa pela Rebobina e pela 
 
 Em cada caso fale com a pessoa, examine o móvel indicado e volte para contar o que encontrou. A primeira solução paga R$ 1 até o limite da carteira. A conversa final permite abrir o jogo relacionado. Os casos são opcionais e independentes das cartas. Os cenários e atores reutilizam a biblioteca de arte. Veja o [manifesto de personagens provisórios](DECOY_NPCS.md).
 
-O jogo registra o pedido aceito pelo emulador local ou a entrega do arquivo ao lançador do console. O registro não comprova que uma partida acabou. A sincronização de RetroAchievements depende de conquistas reais na conta. O pacote de dados e o motor precisam ser atualizados juntos. O save V5 lê as versões anteriores. Guarde uma cópia antes de voltar a um motor antigo.
+O jogo registra o pedido aceito pelo emulador local ou a entrega do arquivo ao lançador do console. O registro não comprova que uma partida acabou. A sincronização de RetroAchievements depende de conquistas reais na conta. O pacote de dados e o motor precisam ser atualizados juntos. O save V8 lê as versões anteriores. Guarde uma cópia antes de voltar a um motor antigo.
 
 **A fita perdida** começa na Rebobina. Fale com Dito, escolha Locações e pedidos e depois A fita perdida. Passe na lanchonete do Mercado Público, apresente o recibo no box à direita e volte à locadora. O jogo em dupla fica disponível após a devolução. O caderno acompanha o pedido em paralelo à história de Top Gear com Vó Lia. A estante da esquerda permite escolher um jogo sem iniciar a missão. A ficha funciona sem ROM. O lançamento usa os arquivos locais do jogador.
 
