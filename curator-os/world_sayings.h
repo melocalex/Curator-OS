@@ -360,7 +360,7 @@ static int cw_story_ending(unsigned id, char *out, size_t size);
 static int cw_story_gossip(unsigned id, const CwCitizen *c, char *out, size_t size);
 static int cw_story_press(int slot, unsigned id, char *out, size_t size);
 /* One more press on a passer-by. Returns their words for the edge of the screen, or NULL when a box opened or there is nothing new. */
-/* A hero of the cast. The first meeting keeps the page written for it; from then on they talk like anybody else. Returns 0 to open that page. */
+/* A hero of the cast. They speak for themselves from the first word; the page about their game comes when the player stays to talk. Returns 0 to open that page. */
 static int cw_hero_press(int slot) {
     unsigned who = cw_map()->spots[slot].identity, id = CW_HEROES + who;
     int v = -1, any = 0;
@@ -368,12 +368,12 @@ static int cw_hero_press(int slot) {
     if (!any) return 0;
     CwMet *m = cw_met(id, 0);
     if (!m) {
-        if ((m = cw_met(id, 1))) m->day = cw.day;
-        return 0;
+        if (!(m = cw_met(id, 1))) return 0;
+        m->day = cw.day;
     }
     cw_talk_begins(id);
     cw.npc[slot].wait = 200;
-    if (cw.turns % 6 == 5) { cw.turns++; return 0; } /* Now and then the first page again, with its console and its chronicle. */
+    if (cw.turns % 6 == 5) { cw.turns++; return 0; } /* Now and then the page about their game, with its console and its chronicle. */
     const char *text = cw.turns ? NULL : cw_saying_memory(id);
     if (text) m->day = cw.day;
     else {
