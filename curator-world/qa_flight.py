@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT.parent))
 from studio import emulator
 
 KEY = dict(b=0, u=4, d=5, l=6, r=7, a=8)
-BOARD = dict(saguao_aeroporto=(7, 9), narita_terminal=(9, 8), usa_terminal=(9, 5))
+BOARD = dict(saguao_aeroporto=(9, 5), narita_terminal=(9, 8), usa_terminal=(9, 5))
 GATE = [("l", 1, 9), ("r", 18, 9)]   # the same two in every airport
 PLANE = [("twin-prop", 1), ("jet", 1.3), ("biplane", .8)]   # and how fast each one is (cw_planes)
 
