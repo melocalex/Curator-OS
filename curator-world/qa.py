@@ -1770,6 +1770,7 @@ def native(rooms):
         native_social(session)
         people(session,rooms)
         streets(session,rooms)
+        windows(session,rooms)
         talks(session,rooms)
         heroes(session,rooms)
         stories(session,rooms)

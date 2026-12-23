@@ -299,7 +299,8 @@ class Land:
                         line.pop(end)
         raw = self.trimmed(self.trimmed(self.shared(self.pruned([q for way in raw for q in self.ashore(*way)]))))
         damp = self.spread(self.fresh | ~self.land, 2)
-        wet = lambda q: damp[min(max(int(q[1]), 0), self.h-1), min(max(int(q[0]), 0), self.w-1)]
+        wet = lambda q, by=damp: by[min(max(int(q[1]), 0), self.h-1), min(max(int(q[0]), 0), self.w-1)]
+        rail = self.spread(damp, 3)   # so far from the water the paved road has its railing
         parts = np.array([(m, k == 0, k == len(line)-2, *a, *b) for m, (_, line) in enumerate(raw) for k, (a, b) in enumerate(zip(line, line[1:]))])
         for n, (kind, line) in enumerate(raw):
             ends, q = [], parts[parts[:, 0] != n]
@@ -313,9 +314,9 @@ class Land:
                 if not len(far) or far[k] >= 3:
                     ends.append("free")
                     continue
-                if wet(spots[k]) and kind != "rail":   # two ways never meet on a bridge
-                    other = raw[int(q[k, 0])][1]
-                    dry = np.array([z for c, d in zip(other, other[1:]) for z in np.linspace(c, d, max(2, int(np.hypot(d[0]-c[0], d[1]-c[1])*2)), endpoint=False) if not wet(z)] or [spots[k]])
+                broad, other = raw[int(q[k, 0])]
+                if wet(spots[k], rail if broad == "road" else damp) and kind != "rail":   # two ways never meet on a bridge
+                    dry = np.array([z for c, d in zip(other, other[1:]) for z in np.linspace(c, d, max(2, int(np.hypot(d[0]-c[0], d[1]-c[1])*2)), endpoint=False) if not wet(z, rail if broad == "road" else damp)] or [spots[k]])
                     own = list(line)
                     while len(own) > 4 and (wet(own[end]) or np.hypot(*(np.array(own[end])-spots[k])) < 2):
                         own.pop(end)
