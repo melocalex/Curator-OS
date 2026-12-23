@@ -1,0 +1,17 @@
+{
+  "actor": "tonha_padeira",
+  "label": "Tonha · Padaria / Tonha · Bakery",
+  "room": "padaria_saci",
+  "x": 14,
+  "y": 7,
+  "hours": [
+    5,
+    16
+  ],
+  "pt": "Cinco da manhã já tem pão. Quem chega às oito só come a história do pão.",
+  "en": "There's bread at five in the morning. Come at eight and all you get is the story of the bread.",
+  "profile": {
+    "style": "neighbor",
+    "contact": "fatima"
+  }
+}

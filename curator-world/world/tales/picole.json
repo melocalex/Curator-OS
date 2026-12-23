@@ -1,0 +1,49 @@
+{
+  "slot": 2,
+  "pt": "Bacuri para o leito 4",
+  "en": "Bacuri for bed 4",
+  "reais": 6,
+  "friend": ["enfermeiro_beto", 10],
+  "steps": [
+    {
+      "room": "hospital_ter", "at": "enfermeiro_beto",
+      "hint": {"pt": "Fale com o enfermeiro Beto no hospital.", "en": "Talk to Nurse Beto at the hospital."},
+      "say": [
+        [null, "Tem uma menina no leito 4 que operou a garganta. Não fala, não come, só escreve num bloquinho. Uma palavra, ó. BACURI.",
+               "There's a girl in bed 4 who had her tonsils out. She can't talk, she won't eat, she just writes on a pad. One word, look. BACURI."],
+        [null, "Picolé de bacuri só o Seu Natan faz, lá na Frei Serafim. Neste calor ele vira suco em uma hora. Eu contei. Tu corre?",
+               "Only Seu Natan on Frei Serafim makes bacuri popsicles. In this heat one turns to juice in an hour. I timed it. Can you run?"]
+      ]
+    },
+    {
+      "room": "sorveteria", "at": "natan_sorvete",
+      "hint": {"pt": "Busque o picolé na sorveteria da Frei Serafim.", "en": "Get the popsicle at the ice cream shop on Frei Serafim."},
+      "say": [
+        [null, "Bacuri pra menina operada? Esse eu não cobro. Agora, como é que tu vai levar? Gelo com sal segura mais. Jornal é leve e deixa correr.",
+               "Bacuri for a girl fresh out of surgery? On the house. How will you carry it? Ice and salt holds longer. Newspaper is light, so you can run."]
+      ],
+      "answers": [
+        {"pt": "Gelo com sal", "en": "Ice and salt",
+         "reply": [[null, "Amarra bem o isopor. E não encosta a língua, que gruda. Pergunta pro meu sobrinho.", "Tie the cooler tight. And don't put your tongue on it, it sticks. Ask my nephew."]]},
+        {"pt": "Enrola no jornal", "en": "Wrap it in newspaper",
+         "reply": [[null, "Caderno de esporte, que é o mais grosso. Agora arrocha!", "The sports section, it's the thickest. Now go, go!"]]}
+      ]
+    },
+    {
+      "room": "hospital_ter", "at": "enfermeiro_beto", "minutes": 60, "fork": 2,
+      "hint": {"pt": "Volte ao hospital em uma hora. Correr ajuda!", "en": "Back to the hospital within an hour. Running helps!"},
+      "say": [[null, "Rapaz, isto aqui tá uma pedra! Ela bateu com ele na grade da cama e o corredor inteiro riu. Já comeu a metade. Escreveu outra coisa, ó. MAIS UM.",
+                     "Man, this is a rock! She banged it on the bed rail and the whole hallway laughed. She's eaten half already. And she wrote this, look. ONE MORE."]],
+      "otherwise": [[null, "Chegou mole, do jeito que a garganta dela queria. Comeu de colher e ficou lendo o jornal grudado no palito. Escreveu aqui que o River ganhou.",
+                           "It got here soft, just what her throat wanted. She ate it with a spoon and read the newspaper stuck to the stick. She wrote that River won."]]
+    },
+    {
+      "room": "sorveteria", "at": "natan_sorvete", "fork": 2,
+      "hint": {"pt": "Conte ao Seu Natan como foi.", "en": "Tell Seu Natan how it went."},
+      "say": [[null, "Pediu mais um? Então deixa comigo, que amanhã eu passo lá com o carrinho. O pai dela já veio aqui e pagou os dois. O teu também.",
+                     "She wants one more? Leave it to me, I'll wheel the cart over tomorrow. Her father came by and paid for both. And for yours."]],
+      "otherwise": [[null, "Ih, aquele jornal era de ontem. O River perdeu hoje cedo. Não conta pra ela não, deixa a garganta sarar primeiro.",
+                           "Uh-oh, that was yesterday's paper. River lost this morning. Don't tell her yet. Let the throat heal first."]]
+    }
+  ]
+}

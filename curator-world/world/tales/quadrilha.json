@@ -1,0 +1,46 @@
+{
+  "slot": 10,
+  "pt": "A quadrilha sem marcador",
+  "en": "The square dance with no caller",
+  "reais": 8,
+  "after": "sanfona",
+  "friend": ["fatima", 12],
+  "steps": [
+    {
+      "room": "lanchonete", "at": "fatima",
+      "hint": {"pt": "Fale com Dona Fátima na lanchonete.", "en": "Talk to Dona Fátima at the snack bar."},
+      "say": [[null, "Quermesse no fim de semana e o homem que marca a quadrilha amanheceu sem voz! Quadrilha sem marcador é só gente perdida de chapéu. Vê se o Mestre me salva.",
+                     "The church fair is this weekend and the man who calls the square dance woke up with no voice! Without a caller it's just lost people in hats. See if the Mestre can save me."]]
+    },
+    {
+      "who": "sanfoneiro",
+      "hint": {"pt": "Procure o Mestre Sanfoneiro. Ele roda a cidade.", "en": "Find the accordion player. He gets around town."},
+      "say": [[null, "Tocar eu toco até de muleta. Gritar é outro ofício. Nesta cidade só dois gritam mais alto que a minha sanfona. O Chicão, no trem, e o Seu Manel, na feira.",
+                     "I'd play on crutches. Calling is another trade. Only two people in this town are louder than my accordion. Chicão at the trains and Seu Manel at the market."]]
+    },
+    {
+      "room": "plataforma_trem", "at": "cobrador_chicao", "or": {"room": "mercado_corredor", "at": "feirante_mercado"},
+      "hint": {"pt": "Chame o Chicão no trem ou o Seu Manel na feira.", "en": "Ask Chicão at the trains or Seu Manel at the market."},
+      "say": [[null, "Todo dia eu grito pra três passageiros e um cachorro. Uma quadrilha inteira? Finalmente um público! Levo o apito.",
+                     "Every day I shout for three passengers and a dog. A whole square dance? An audience at last! I'll bring the whistle."]],
+      "otherwise": [[null, "Vendo manga no grito há vinte anos. Casal é a mesma coisa que manga, só não pode apertar antes de levar. Tô dentro!",
+                           "I've been selling mangoes by shouting for twenty years. Couples are like mangoes, except you can't squeeze before you buy. I'm in!"]]
+    },
+    {
+      "room": "salao_paroquial", "hours": [19, 23], "needs": ["weekend"], "fork": 3,
+      "hint": {"pt": "Fim de semana, 19h, no salão paroquial.", "en": "The parish hall, 7 PM on the weekend."},
+      "say": [["Chicão no apito / Chicão on the whistle", "“Atenção na plataforma, senhores pares! Olha a chuva!” O salão para e todo mundo olha pra ti. O que a gente responde?",
+               "“Attention on the platform, couples! Here comes the rain!” The hall stops and everyone looks at you. What do we shout back?"]],
+      "otherwise": [["Seu Manel no grito / Seu Manel calling", "“Olha o par fresquinho, freguesia! Olha a chuva!” O salão para e todo mundo olha pra ti. O que a gente responde?",
+                     "“Fresh couples, folks, get them while they last! Here comes the rain!” The hall stops and everyone looks at you. What do we shout back?"]],
+      "answers": [
+        {"pt": "É mentira!", "en": "It's a lie!",
+         "reply": [["Dona Fátima / Dona Fátima", "É MENTIRA! O salão inteiro gira pro outro lado e a poeira sobe. Ninguém mais acha o próprio par e ninguém tá procurando. Come este bolo, tu mereceu.",
+                          "IT'S A LIE! The whole hall spins the other way and the dust flies. Nobody can find their partner and nobody's looking. Eat this cake, you earned it."]]},
+        {"pt": "Recolhe a roupa do varal!", "en": "Get the laundry in!",
+         "reply": [["Dona Fátima / Dona Fátima", "Três pares correram pro quintal de verdade! Eu ri tanto que derrubei a canjica. Pronto, ano que vem a resposta vai ser essa. Come este bolo.",
+                          "Three couples really did run to the yard! I laughed so hard I dropped the corn pudding. That settles it, that's the answer from next year on. Eat this cake."]]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slot": 13,
+  "pt": "Bolo no banco da frente",
+  "en": "Cake in the front seat",
+  "reais": 10,
+  "friend": ["tonha_padeira", 12],
+  "steps": [
+    {
+      "room": "padaria_saci", "at": "tonha_padeira", "hours": [7, 16],
+      "hint": {"pt": "Fale com a Tonha na padaria do Saci.", "en": "Talk to Tonha at the Saci bakery."},
+      "say": [
+        [null, "Bolo de três andares, casamento hoje na igreja do Parque Piauí e a Kombi morreu na porta da Brahma! Me salva, que o glacê já tá suando.",
+               "A three-tier cake, a wedding today at the Parque Piauí church and the van died outside the Brahma factory! Save me, the icing's already sweating."],
+        [null, "Meu marido deixou o Corsa parado lá e ficou xingando a Kombi. Vai na frente que ele te entrega o bolo. Tu dirige direito, né?",
+               "My husband left the Corsa there and stayed behind to yell at the van. Go on ahead, he'll hand you the cake. You do drive properly, right?"]
+      ]
+    },
+    {
+      "room": "fabrica_brahma", "hours": [7, 17], "needs": ["car"],
+      "hint": {"pt": "Pegue o Corsa parado na Fábrica da Brahma.", "en": "Take the Corsa parked at the Brahma factory."},
+      "say": [["Corsa · Bolo a bordo / Corsa · Cake on board", "Três andares e um noivinho de açúcar. No porta-malas não cabe. O marido da Tonha segura a bandeja, olha pros bancos e olha pra ti. Onde vai o bolo?",
+               "Three tiers and a little sugar groom. It won't fit in the trunk. Tonha's husband holds the tray, looks at the seats and looks at you. Where does the cake ride?"]],
+      "answers": [
+        {"pt": "Na frente, com cinto", "en": "Up front, with a seat belt",
+         "reply": [["Marido da Tonha / Tonha's husband", "De cinto! Esse bolo vai mais seguro que a minha sogra. Só não freia nas curvas.", "With a seat belt! That cake is safer than my mother-in-law. Just go easy on the corners."]]},
+        {"pt": "Atrás, de janela aberta", "en": "In the back, windows open",
+         "reply": [["Marido da Tonha / Tonha's husband", "O vento segura o glacê. Só não passa atrás de caminhão de areia, pelo amor de Deus.", "The breeze will hold the icing. Just don't follow a sand truck, for heaven's sake."]]}
+      ]
+    },
+    {
+      "room": "igreja_parque", "at": "padre_paroquia_pp", "needs": ["car"], "minutes": 40, "fork": 2,
+      "hint": {"pt": "Leve o bolo à igreja em 40 minutos, sem sair do Corsa.", "en": "Drive the cake to the church in 40 minutes. Stay in the car."},
+      "say": [[null, "Chegou inteiro! De cinto e tudo. Vou usar no sermão. Agora ajuda aqui, que falta a noiva. Ela vinha na outra Kombi.",
+                     "It's in one piece! Seat belt and all. That's going in my sermon. Now help me here, we're missing the bride. She was coming in the other van."]],
+      "otherwise": [[null, "Ih, o noivinho escorregou pro andar de baixo. A noiva de verdade viu e disse que já era hora de ele descer do pedestal. Ninguém conserta, tá perfeito.",
+                           "Oh dear, the little groom slid down a tier. The real bride saw it and said it was time he came down a notch. Nobody touch it. It's perfect."]]
+    },
+    {
+      "room": "salao_paroquial", "at": "fatima", "fork": 2,
+      "hint": {"pt": "A festa é no salão, depois das 19h.", "en": "The party is in the parish hall after 7 PM."},
+      "say": [[null, "A noiva chegou na garupa de uma bicicleta, com o véu preso no guidão. Todo mundo aplaudiu. Este pedaço é teu, veio com a marca do cinto.",
+                     "The bride showed up on the back of a bicycle with her veil caught on the handlebars. Everybody clapped. This slice is yours. It still has the seat belt mark."]],
+      "otherwise": [[null, "O casal cortou o bolo e o noivinho caiu dentro da cajuína. Tão guardando ele na geladeira pra dar sorte. Este pedaço é teu, veio com um pouquinho de areia.",
+                           "They cut the cake and the little groom fell into the cajuína. They're keeping him in the fridge for luck. This slice is yours. It came with a little sand."]]
+    }
+  ]
+}
