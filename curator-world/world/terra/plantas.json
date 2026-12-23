@@ -1,0 +1,26 @@
+{
+"br": {
+ "forest": [["babacu_tall", 1], ["babacu_lean", 0.9], ["babacu_young", 0.7], ["mangueira_dome", 0.5], ["mangueira_forked", 0.6], ["mangueira_ancient", 0.4], ["carnauba_tall", 0.3], ["cajueiro_sprawl", 0.4], ["br_sapling_babacu", 0.4], ["angico_tall", 0.5], ["ipe_amarelo_vase", 0.12], ["ipe_amarelo_fork", 0.08]],
+ "field": [["carnauba_tall", 1], ["carnauba_curved", 0.8], ["carnauba_short", 0.7], ["cajueiro_twin", 0.6], ["cajueiro_scrub", 0.7], ["cajueiro_sprawl", 0.5], ["mangueira_dome", 0.4], ["mangueira_ancient", 0.3], ["ipe_amarelo_vase", 0.15]],
+ "scrub": [["juazeiro_dome", 1], ["umbuzeiro_umbrella", 0.8], ["jurema_bare", 0.4], ["cajueiro_scrub", 0.8], ["carnauba_short", 0.5], ["mandacaru_giant", 0.5], ["br_mandacaru_young", 0.5], ["ipe_amarelo_sparse", 0.2]],
+ "desert": [["mandacaru_giant", 1], ["br_mandacaru_young", 1], ["br_xiquexique", 1], ["xiquexique", 0.6], ["jurema_bare", 0.8], ["cajueiro_scrub", 0.2]],
+ "swamp": [["buriti_tall", 1], ["buriti_young", 0.7], ["mangue_arches", 0.5], ["mangue_low", 0.4], ["carnauba_curved", 0.4], ["babacu_young", 0.3]],
+ "bush": [["br_samambaia", 1], ["br_bromelia", 0.8], ["arbusto", 0.6], ["broto", 0.5], ["br_stump_mossy", 0.25], ["br_rock_red_cluster", 0.4]]
+},
+"jp": {
+ "forest": [["sugi_tall", 1], ["sugi_forked", 0.6], ["sugi_young", 0.8], ["matsu_tall", 0.6], ["matsu_swept", 0.4], ["keyaki_broom", 0.8], ["take_tall_grove", 0.5], ["take_leaning", 0.3], ["jp_sapling_cedar", 0.5], ["momiji_crimson", 0.22], ["momiji_leaning", 0.18], ["momiji_gold_orange", 0.22]],
+ "field": [["keyaki_broom", 1], ["matsu_swept", 0.5], ["sugi_young", 0.3], ["sakura_broad", 0.1], ["sakura_leaning", 0.08], ["sakura_old", 0.06]],
+ "scrub": [["matsu_gnarled", 1], ["matsu_swept", 0.9], ["matsu_tall", 0.5], ["jp_sapling_cedar", 0.4]],
+ "desert": [["matsu_gnarled", 1], ["matsu_swept", 0.4]],
+ "swamp": [["take_young_cluster", 1], ["take_leaning", 0.6], ["bambu", 0.3]],
+ "bush": [["jp_fern_warabi", 1], ["sasa", 0.7], ["jp_bamboo_shoots", 0.35], ["jp_azalea_bush", 0.3], ["arbusto", 0.4], ["jp_stump_mossy", 0.2], ["jp_fallen_log", 0.15], ["jp_rock_grey_cluster", 0.4]]
+},
+"us": {
+ "forest": [["us_pine_tall", 1], ["us_pine_young", 0.9], ["us_pine_snag", 0.25], ["us_oak_broad", 0.5], ["us_oak_gnarled", 0.4], ["us_cottonwood_double", 0.4], ["us_birch_group", 0.4], ["us_birch_lean", 0.25], ["us_sapling_oak", 0.4], ["us_maple_full", 0.2], ["us_maple_split", 0.2], ["us_maple_windswept", 0.15], ["sequoia", 0.2]],
+ "field": [["us_oak_broad", 1], ["us_oak_young", 0.8], ["us_cottonwood_tall", 0.7], ["us_cottonwood_lean", 0.6], ["us_oak_gnarled", 0.4], ["us_maple_full", 0.1]],
+ "scrub": [["us_juniper_twisted", 1], ["us_oak_gnarled", 0.5], ["us_joshua_tree", 0.4], ["us_cottonwood_lean", 0.3], ["carvalho_seco", 0.5]],
+ "desert": [["us_saguaro_classic", 1], ["us_saguaro_multi", 0.7], ["us_saguaro_spear", 0.9], ["us_joshua_tree", 0.8], ["us_ocotillo", 0.6]],
+ "swamp": [["us_cypress_big", 1], ["us_cypress_young", 0.8], ["us_palmetto", 0.8], ["us_sabal_palm", 0.5], ["us_cottonwood_lean", 0.2]],
+ "bush": [["us_fern_woodland", 0.7], ["us_sagebrush", 0.8], ["arbusto", 0.6], ["salvia", 0.4], ["us_fallen_log", 0.15], ["us_stump_cut", 0.15], ["us_rock_grey_stones", 0.4]]
+}
+}
