@@ -1,6 +1,6 @@
 """Declarative 3-layer tilemaps (ground / mid / over) for Curator World CW03:
 - vila  : Praça da Faveira (Parque Piauí, Teresina - PI), 40x32 scrolling block
-          with Grandma's white house (@-5.1425654,-42.7869255), turquoise Locadora
+          with Grandma's white house, turquoise Locadora
           next door, R. Raimundo Lima, Q. Trinta, Q. Vinte e Sete, and living cast!
 - lia   : Casa da Vó Lia (20x15, full clearance around chairs to CRT TV & sewing)
 - loja  : Locadora Rebobina (20x15, locked scale, walkable up to counter & shelves)
@@ -115,8 +115,8 @@ def build_praca_da_faveira(tb: TilesetBuilder) -> dict:
     g.set_m(4, 6, tb["door_ochre"])
     g.set_o(3, 1, tb["clothesline"])  # Fluttering clothesline!
 
-    # 2) GRANDMA'S WHITE HOUSE (x=6..15, @-5.1425654,-42.7869255) — THE CENTERPIECE!
-    # Left wing: tall white chapisco parapet wall (exact match to Photos 2 & 3!)
+    # 2) GRANDMA'S WHITE HOUSE (x=6..15) — THE CENTERPIECE!
+    # Left wing: tall white chapisco parapet wall
     g.fill_m(6, 0, 10, 1, tb["roof_mid"])
     g.set_m(8, 1, tb["roof_tank"])
     g.fill_m(6, 2, 10, 2, tb["wall_w_top"])
@@ -135,7 +135,7 @@ def build_praca_da_faveira(tb: TilesetBuilder) -> dict:
     g.set_m(11, 6, tb["gate_bl"])
     g.set_m(12, 6, tb["gate_br"])
     g.set_m(14, 5, tb["win_white"])
-    # Slotted Brazilian concrete utility pole right beside Grandma's gate (exact Photo 2!)
+    # Slotted Brazilian concrete utility pole right beside Grandma's gate
     g.set_m(14, 7, tb["pole_base"])
     g.set_o(14, 6, tb["pole_top"])
     g.set_m(6, 7, tb["plant_flower"])
@@ -184,7 +184,7 @@ def build_praca_da_faveira(tb: TilesetBuilder) -> dict:
     for x in range(33, 37):
         g.set_o(x, 5, tb["awning_grn"])
 
-    # Parked 90s silver sedan on R. Raimundo Lima (exact nod to Photo 3!)
+    # Parked 90s silver sedan on R. Raimundo Lima
     for c in range(4):
         g.set_o(30 + c, 8, tb[f"car_0_{c}"])
         g.set_m(30 + c, 9, tb[f"car_1_{c}"])
@@ -219,7 +219,7 @@ def build_praca_da_faveira(tb: TilesetBuilder) -> dict:
     g.fill_g(7, 12, 7, 24, tb["sidewalk_l"])
     g.fill_g(32, 12, 32, 24, tb["sidewalk_r"])
 
-    # Dappled tree shadow falling onto R. Raimundo Lima right in front of the square (Photo 2!)
+    # Dappled tree shadow falling onto R. Raimundo Lima right in front of the square
     for x in range(9, 29):
         if x % 5 != 0:
             g.set_g(x, 10, tb["asphalt_sh"])
@@ -233,10 +233,10 @@ def build_praca_da_faveira(tb: TilesetBuilder) -> dict:
     ]
     for x0, y0, x1, y1 in quadrants:
         g.fill_g(x0, y0, x1, y1, tb["grass"])
-        # Sandy earth ring around trees (exact match to Photo 4!)
+        # Sandy earth ring around trees
         g.fill_g(x0 + 1, y0 + 1, x1 - 1, y1 - 1, tb["dirt_bed"])
 
-    # Iconic zigzag low blue-trimmed concrete planter benches (exact Photo 4!)
+    # Iconic zigzag low blue-trimmed concrete planter benches
     # NW planter edge
     for x in range(10, 16):
         g.set_m(x, 16, tb["bench_h"])

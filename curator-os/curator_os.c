@@ -5371,6 +5371,27 @@ const char *curator_qa_gossip(int id) {
     CwCitizen c;
     return cw.pack && cw_citizen(id, &c) && cw_story_gossip(id, &c, out, sizeof(out)) ? out : "";
 }
+/* How many classics of a console on the card people can love. "hide" first takes every game of that console off the card; console -1 puts them all back. */
+int curator_qa_loved(int console, int hide) {
+    static uint8_t had[8192];
+    CwCitizen c;
+    for (int gi = 0; gi < gm_count() && gi < 8192; gi++) {
+        uint8_t *flags = &g_cdb3.games[gi].flags;
+        if (console < 0) { *flags |= had[gi]; had[gi] = 0; }
+        else if (hide && *flags & C3F_AVAIL && !strcmp(gm_plat_id(gi), cw_consoles[console % 7][0])) { had[gi] = C3F_AVAIL; *flags &= ~C3F_AVAIL; }
+    }
+    memset(&cw_loved, 0, sizeof(cw_loved));
+    if (cw_citizen(1, &c)) cw_love(&c);
+    return console < 0 || cw_loved.lacking >> console % 7 & 1 ? 0 : cw_loved.count[console % 7];
+}
+/* Any words as a citizen would say them, about somebody of their family. */
+const char *curator_qa_tell(const char *text, int id) {
+    static char out[640];
+    CwCitizen c;
+    if (!cw.pack || !cw_citizen(id, &c)) return "";
+    cw_tell(text, &c, cw_pick_kin(id, CW_KIN_ANY), out, sizeof(out));
+    return out;
+}
 /* Which story somebody has: its number, -1 without one, -2 when there is no such person. */
 int curator_qa_story_of(int id) {
     CwCitizen c;
