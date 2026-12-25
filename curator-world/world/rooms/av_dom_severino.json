@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -67,7 +67,7 @@
       "x": 9,
       "y": 8,
       "interaction": {
-        "label": "Barbearia do Zé / Barber Shop",
+        "label": "Barbearia do Nonato / Nonato's Barber Shop",
         "nodes": [
           "dom_severino_info"
         ]
@@ -100,19 +100,24 @@
       "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 15,
+      "y": 12
     },
     {
-      "prop_id": "rosa",
-      "x": 14,
-      "y": 23
+      "prop_id": "uno",
+      "x": 13,
+      "y": 18
     },
     {
-      "prop_id": "sobrado",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 21,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 18
     }
   ],
   "doors": [
@@ -121,12 +126,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "dirceu",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
@@ -135,12 +140,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "estacao_metro_dirceu",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
@@ -157,8 +162,8 @@
       ]
     },
     {
-      "x": 18,
-      "y": 11,
+      "x": 12,
+      "y": 10,
       "actor": "barbeiro_nonato",
       "motion": "idle",
       "facing": 0,
@@ -174,15 +179,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

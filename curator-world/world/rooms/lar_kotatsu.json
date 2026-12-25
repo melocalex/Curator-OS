@@ -1,0 +1,45 @@
+{
+  "key": "lar_kotatsu",
+  "pt": "Casa",
+  "en": "House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "jp",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_lar_kotatsu",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

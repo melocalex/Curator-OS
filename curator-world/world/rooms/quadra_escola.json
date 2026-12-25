@@ -3,14 +3,14 @@
   "pt": "Quadra da Escola · Recreio & Futsal",
   "en": "School Futsal Court · Recess",
   "w": 1280,
-  "h": 768,
+  "h": 960,
   "indoor": 0,
   "wind": 2,
   "bounds": [
     0,
     9,
     40,
-    12
+    19
   ],
   "ground": [
     [
@@ -18,7 +18,7 @@
       0,
       0,
       40,
-      24
+      30
     ],
     [
       "sky",
@@ -32,21 +32,42 @@
       4,
       9,
       32,
-      11
+      4
     ],
     [
-      "grass",
-      4,
-      11,
-      14,
-      7
+      "road",
+      0,
+      13,
+      40,
+      5
     ],
     [
-      "grass",
+      "cross",
+      17,
+      13,
+      2,
+      5
+    ],
+    [
+      "quadra",
+      10,
       20,
-      11,
-      14,
+      20,
       7
+    ],
+    [
+      "garden",
+      2,
+      20,
+      6,
+      6
+    ],
+    [
+      "garden",
+      32,
+      20,
+      6,
+      6
     ]
   ],
   "objects": [
@@ -73,8 +94,8 @@
     },
     {
       "prop_id": "soccer_ball",
-      "x": 18,
-      "y": 14,
+      "x": 20,
+      "y": 23,
       "interaction": {
         "label": "Bola de Futsal · Recreio / Recess Ball",
         "nodes": [
@@ -84,33 +105,33 @@
     },
     {
       "prop_id": "faveira_tree",
-      "x": 6,
-      "y": 10
+      "x": 4,
+      "y": 23
     },
     {
       "prop_id": "mango_tree",
-      "x": 32,
-      "y": 10
+      "x": 34,
+      "y": 23
     },
     {
       "prop_id": "bench_blue",
-      "x": 10,
+      "x": 13,
       "y": 19
     },
     {
       "prop_id": "bench_blue",
-      "x": 26,
+      "x": 25,
       "y": 19
     },
     {
       "prop_id": "streetlamp",
-      "x": 12,
-      "y": 10
+      "x": 9,
+      "y": 19
     },
     {
       "prop_id": "streetlamp",
-      "x": 28,
-      "y": 10
+      "x": 31,
+      "y": 19
     }
   ],
   "doors": [
@@ -119,26 +140,26 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "patio_escola",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "morada_nova",
       "arrival": [
-        37,
-        14,
+        38,
+        9,
         3
       ]
     }
@@ -146,8 +167,8 @@
   "lanes": [],
   "spots": [
     {
-      "x": 16,
-      "y": 14,
+      "x": 17,
+      "y": 23,
       "actor": "ze_bola",
       "motion": "idle",
       "facing": 2,

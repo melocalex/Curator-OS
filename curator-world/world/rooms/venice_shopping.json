@@ -1,0 +1,320 @@
+{
+  "key": "venice_shopping",
+  "pt": "Venice · Shopping da praia",
+  "en": "Venice · Beach mall",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "california",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "lajeado",
+      16,
+      9,
+      4,
+      3
+    ],
+    [
+      "road",
+      0,
+      12,
+      17,
+      5
+    ],
+    [
+      "cross",
+      10,
+      12,
+      2,
+      5
+    ],
+    [
+      "estacionamento",
+      17,
+      12,
+      22,
+      10
+    ],
+    [
+      "deck",
+      0,
+      17,
+      17,
+      2
+    ],
+    [
+      "areia",
+      0,
+      19,
+      15,
+      11
+    ],
+    [
+      "deck",
+      15,
+      17,
+      2,
+      13
+    ],
+    [
+      "river_mar",
+      0,
+      23,
+      11,
+      7
+    ],
+    [
+      "terra",
+      18,
+      23,
+      21,
+      6
+    ],
+    [
+      "garden",
+      18,
+      24,
+      4,
+      2
+    ],
+    [
+      "garden",
+      35,
+      24,
+      4,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        21
+      ],
+      "to": "venice",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        16,
+        9,
+        4,
+        1
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        16,
+        28,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_mall",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "mall_games",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_times",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "times_square",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_flagship",
+      "x": 21,
+      "y": 8,
+      "link": [
+        "ny_flagship",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_casa_d",
+      "x": 30,
+      "y": 8
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 28,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 38,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 15,
+      "y": 22
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 33,
+      "y": 23
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 15,
+      "y": 28
+    },
+    {
+      "prop_id": "palm",
+      "x": 4,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 9,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 12,
+      "y": 26
+    },
+    {
+      "prop_id": "palm",
+      "x": 18,
+      "y": 25
+    },
+    {
+      "prop_id": "palm",
+      "x": 36,
+      "y": 25
+    },
+    {
+      "prop_id": "uno",
+      "x": 18,
+      "y": 13
+    },
+    {
+      "prop_id": "pickup",
+      "x": 28,
+      "y": 13
+    },
+    {
+      "prop_id": "uno",
+      "x": 23,
+      "y": 21
+    },
+    {
+      "prop_id": "uno",
+      "x": 33,
+      "y": 21
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 11,
+      "y": 18
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 26,
+      "y": 27
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 31,
+      "y": 27
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 29,
+      "y": 27
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 27,
+      "y": 25,
+      "interaction": {
+        "label": "Cachorro-quente / Hot dogs",
+        "nodes": [
+          "us_shopping_maquina"
+        ]
+      }
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 29,
+      "y": 9
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 13,
+      "y": 22,
+      "interaction": {
+        "label": "Curva da praia / Bend of the beach",
+        "nodes": [
+          "us_venice_curva"
+        ]
+      }
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

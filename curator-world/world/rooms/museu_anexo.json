@@ -38,10 +38,10 @@
     },
     {
       "area": [
-        3,
-        9,
-        2,
-        1
+        0,
+        14,
+        1,
+        3
       ],
       "to": "arquivo_piaui",
       "arrival": [
@@ -52,7 +52,7 @@
     },
     {
       "area": [
-        10,
+        9,
         9,
         2,
         1
@@ -66,7 +66,7 @@
     },
     {
       "area": [
-        17,
+        19,
         9,
         2,
         1
@@ -83,12 +83,156 @@
   "objects": [
     {
       "prop_id": "banca_desk_radio",
-      "x": 20,
-      "y": 16,
+      "x": 21,
+      "y": 12,
       "interaction": {
         "label": "Pista / Clue",
         "nodes": [
           "museu_anexo_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 3,
+      "y": 17,
+      "interaction": {
+        "label": "Cartuchos do Bairro / Neighborhood Cartridges",
+        "nodes": [
+          "anexo_vitrine"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 18,
+      "y": 17,
+      "interaction": {
+        "label": "Cartuchos do Bairro / Neighborhood Cartridges",
+        "nodes": [
+          "anexo_vitrine"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_nes",
+      "x": 2,
+      "y": 21,
+      "interaction": {
+        "label": "Videogames Doados / Donated Consoles",
+        "nodes": [
+          "anexo_consoles"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_sms",
+      "x": 8,
+      "y": 21,
+      "interaction": {
+        "label": "Videogames Doados / Donated Consoles",
+        "nodes": [
+          "anexo_consoles"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_sega",
+      "x": 18,
+      "y": 21,
+      "interaction": {
+        "label": "Videogames Doados / Donated Consoles",
+        "nodes": [
+          "anexo_consoles"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 1,
+      "y": 12,
+      "interaction": {
+        "label": "Fliperama Antigo / Old Arcade Cabinet",
+        "nodes": [
+          "anexo_fliperama"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 27,
+      "y": 12,
+      "interaction": {
+        "label": "Fliperama Antigo / Old Arcade Cabinet",
+        "nodes": [
+          "anexo_fliperama"
+        ]
+      }
+    },
+    {
+      "prop_id": "bookshelf_boombox",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "seat",
+      "x": 24,
+      "y": 21
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 17,
+      "y": 12
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 28,
+      "y": 21
+    },
+    {
+      "prop_id": "capacho",
+      "x": 14,
+      "y": 22
+    },
+    {
+      "prop_id": "capacho",
+      "x": 0,
+      "y": 15
+    },
+    {
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "prop_id": "capacho",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "fitas",
+      "x": 8,
+      "y": 17,
+      "interaction": {
+        "label": "Cartuchos do Bairro / Neighborhood Cartridges",
+        "nodes": [
+          "anexo_vitrine"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 23,
+      "y": 17,
+      "interaction": {
+        "label": "Cartuchos do Bairro / Neighborhood Cartridges",
+        "nodes": [
+          "anexo_vitrine"
         ]
       }
     }
@@ -106,6 +250,26 @@
       "hours": [
         6,
         23
+      ]
+    },
+    {
+      "x": 13,
+      "y": 11,
+      "w": 4,
+      "h": 1,
+      "label": "Azulejos / Painted Tiles",
+      "nodes": [
+        "anexo_azulejos"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 11,
+      "w": 4,
+      "h": 1,
+      "label": "Bandeirinhas / Party Flags",
+      "nodes": [
+        "anexo_bandeirinhas"
       ]
     }
   ]

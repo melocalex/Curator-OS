@@ -40,50 +40,24 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
+      "prop_id": "loja_counter",
       "x": 7,
       "y": 7
     },
     {
-      "prop_id": "repair",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "video",
-      "x": 15,
-      "y": 6
-    },
-    {
       "prop_id": "fan",
       "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Dica de jogo / Game tip",
-        "nodes": [
-          "veloz"
-        ]
-      }
+      "y": 10
     },
     {
       "prop_id": "tapes",
-      "x": 14,
+      "x": 16,
       "y": 10
     },
     {
       "prop_id": "blue_stool",
       "x": 6,
       "y": 8
-    },
-    {
-      "prop_id": "lamp",
-      "x": 13,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [
@@ -103,6 +77,16 @@
       "label": "Eco 1998 · Espião / 1998 Echo · Stealth Spy",
       "nodes": [
         "echo_spy_98"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "label": "TV de teste / Test TV",
+      "nodes": [
+        "veloz"
       ]
     }
   ]

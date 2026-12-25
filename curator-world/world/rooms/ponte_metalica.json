@@ -9,28 +9,21 @@
     0,
     10,
     40,
-    8
+    9
   ],
   "ground": [
     [
-      "sky",
-      0,
-      0,
-      40,
-      4
-    ],
-    [
       "river_parnaiba",
+      12,
       0,
-      4,
-      40,
-      5
+      28,
+      9
     ],
     [
       "bridge_rail",
-      0,
+      12,
       9,
-      40,
+      28,
       1
     ],
     [
@@ -42,47 +35,54 @@
     ],
     [
       "road",
-      0,
+      8,
       12,
-      40,
-      4
+      32,
+      5
+    ],
+    [
+      "estacionamento",
+      3,
+      11,
+      6,
+      7
     ],
     [
       "cross",
       18,
       12,
       2,
-      4
-    ],
-    [
-      "bridge_rail",
-      0,
-      18,
-      40,
-      1
+      5
     ],
     [
       "river_parnaiba",
-      0,
+      12,
       19,
-      40,
+      28,
       5
+    ],
+    [
+      "bridge_rail",
+      12,
+      19,
+      28,
+      1
     ]
   ],
   "objects": [
     {
       "prop_id": "streetlamp",
-      "x": 6,
+      "x": 13,
       "y": 10
     },
     {
       "prop_id": "streetlamp",
-      "x": 16,
+      "x": 23,
       "y": 10
     },
     {
       "prop_id": "streetlamp",
-      "x": 26,
+      "x": 33,
       "y": 10
     }
   ],
@@ -92,27 +92,13 @@
         39,
         10,
         1,
-        8
+        9
       ],
       "to": "praca_rio_branco",
       "arrival": [
-        2,
-        11,
-        2
-      ]
-    },
-    {
-      "area": [
-        0,
-        11,
         1,
-        6
-      ],
-      "to": "parque_zoobotanico",
-      "arrival": [
-        37,
-        14,
-        3
+        8,
+        2
       ]
     }
   ],
@@ -142,22 +128,20 @@
         6,
         10
       ]
-    }
-  ],
-  "lanes": [
-    {
-      "y": 446,
-      "direction": "left",
-      "speed": 5,
-      "cars": 15
     },
     {
-      "y": 504,
-      "direction": "right",
-      "speed": 5,
-      "cars": 15
+      "x": 9,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Timon · Maranhão",
+      "nodes": [
+        "timon_chegada"
+      ]
     }
   ],
+  "lanes": [],
   "weather": "street",
-  "wind": 3
+  "wind": 3,
+  "land": "br"
 }

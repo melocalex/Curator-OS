@@ -1,7 +1,7 @@
 {
   "key": "potato_2f",
-  "pt": "Super Potato · 2F",
-  "en": "Super Potato · 2F",
+  "pt": "Super Potato · Loja 2",
+  "en": "Super Potato · Store 2",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -24,38 +24,21 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "electric_sul",
       "arrival": [
-        24,
-        10,
+        23,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "tv_lia",
-      "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "potato_2f_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_potato_2f",
@@ -70,6 +53,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 6,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "potato_2f_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

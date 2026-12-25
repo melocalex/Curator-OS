@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -28,25 +28,39 @@
       7
     ],
     [
-      "road",
-      0,
+      "plaza",
+      2,
       13,
-      40,
-      4
+      15,
+      5
     ],
     [
-      "cross",
-      7,
+      "garden",
+      3,
+      14,
+      5,
+      2
+    ],
+    [
+      "garden",
+      11,
+      14,
+      5,
+      2
+    ],
+    [
+      "road",
+      19,
       13,
-      2,
-      4
+      21,
+      5
     ],
     [
       "cross",
       30,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -87,8 +101,8 @@
       ],
       "to": "av_wall_ferraz",
       "arrival": [
-        20,
-        27,
+        18,
+        28,
         1
       ]
     },
@@ -97,44 +111,31 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "q33",
       "arrival": [
-        2,
-        18,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "saci",
       "arrival": [
-        20,
+        18,
         8,
         0
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 478,
-      "direction": "left",
-      "speed": 4,
-      "cars": 15
-    },
-    {
-      "y": 536,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
-    }
-  ],
+  "lanes": [],
   "objects": [
     {
       "prop_id": "ocre",
@@ -162,39 +163,9 @@
       "y": 8
     },
     {
-      "prop_id": "turquesa",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 30,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 35,
-      "y": 23
-    },
-    {
       "prop_id": "corsa_96",
-      "x": 8,
-      "y": 12
+      "x": 32,
+      "y": 18
     },
     {
       "prop_id": "bike",
@@ -229,12 +200,32 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 36,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 12,
+      "y": 15
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 15
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 8,
+      "y": 14
     }
   ],
   "spots": [

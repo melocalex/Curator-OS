@@ -1,0 +1,45 @@
+{
+  "slot": 8,
+  "pt": "Quanto choveu no Parque Piauí",
+  "en": "How much it rained on Parque Piauí",
+  "reais": 5,
+  "friend": ["professora_helena", 12],
+  "steps": [
+    {
+      "room": "patio_escola", "at": "professora_helena",
+      "hint": {"pt": "Fale com a professora Helena no pátio, de manhã.", "en": "Talk to Ms. Helena in the schoolyard, mornings."},
+      "say": [
+        [null, "O rádio disse que ontem choveu doze milímetros em Teresina. Onde? Aqui no Parque Piauí não foi. Eu quero um número nosso.",
+               "The radio says Teresina got twelve millimeters of rain yesterday. Where? Not here in Parque Piauí. I want a number of our own."],
+        [null, "Bota esta garrafa cortada no meio da Vila quando a chuva das três cair. No meio, viu? Longe de telhado.",
+               "Put this cut bottle in the middle of the Village when the three o'clock rain starts. In the middle, all right? Away from the roofs."]
+      ]
+    },
+    {
+      "room": "vila", "needs": ["rain"],
+      "hint": {"pt": "Leve a garrafa à Vila na chuva, das 15h às 17h.", "en": "Take the bottle to the Village in the rain, 3 to 5 PM."},
+      "say": [["Vila · Chuva / Village · Rain", "A garrafa fica em pé no meio da rua. A meninada já achou a bica do telhado da Rebobina e toma banho gritando. Se a garrafa ficasse ali, enchia num minuto.",
+               "The bottle stands in the middle of the street. The kids have found the spout on Rebobina's roof and are showering under it, yelling. Over there the bottle would fill in a minute."]],
+      "answers": [
+        {"pt": "Deixa no meio da rua", "en": "Leave it in the street"},
+        {"pt": "Só um pouquinho na bica", "en": "Just a little from the spout"}
+      ]
+    },
+    {
+      "room": "vila", "hours": [17, 24], "needs": ["dry"], "fork": 2,
+      "hint": {"pt": "Busque a garrafa na Vila quando a chuva passar.", "en": "Get the bottle from the Village once the rain stops."},
+      "say": [["Vila · Depois da chuva / Village · After the rain", "Quatro dedos de água e um besouro nadando de costas. A rua cheira a barro. O besouro sai voando assim que tu pega a garrafa.",
+               "Four fingers of water and a beetle doing the backstroke. The street smells of wet earth. The beetle flies off the moment you pick up the bottle."]],
+      "otherwise": [["Vila · Depois da chuva / Village · After the rain", "Cheia até a boca, com uma folha de telha e meia chinela. Se isso for chuva, o Parque Piauí agora é praia.",
+                     "Full to the brim, with a bit of roof tile and half a flip-flop. If that's rain, Parque Piauí is now a beach."]]
+    },
+    {
+      "room": "patio_escola", "at": "professora_helena", "fork": 2,
+      "hint": {"pt": "Leve a garrafa à professora, de manhã.", "en": "Take the bottle to Ms. Helena in the morning."},
+      "say": [[null, "Quarenta e um milímetros! Vou ligar pro rádio agora. Hoje quem dá a notícia é a quinta série.",
+                     "Forty-one millimeters! I'm calling the radio right now. Today fifth grade brings you the news."]],
+      "otherwise": [[null, "Trezentos milímetros. Interessante. Com isso a tua avó tava sentada no telhado. Achou a bica, foi? Tudo bem. Amanhã a gente mede a bica também.",
+                           "Three hundred millimeters. Interesting. Your grandmother would be sitting on her roof. Found the spout, did you? Fine. Tomorrow we'll measure the spout as well."]]
+    }
+  ]
+}

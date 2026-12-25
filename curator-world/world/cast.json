@@ -102,42 +102,17 @@
     "portrait": 7
   },
   "lia_fora": {
-    "sheet": "seated.png",
+    "sheet": "lia_varre.png",
     "grid": 2,
     "cells": [
+      0,
+      1,
       2,
-      2,
-      3,
       3
     ],
     "height": 65,
     "portrait": 7,
-    "rects": [
-      [
-        0,
-        0,
-        627,
-        585
-      ],
-      [
-        627,
-        0,
-        1254,
-        585
-      ],
-      [
-        0,
-        585,
-        627,
-        1254
-      ],
-      [
-        627,
-        585,
-        1254,
-        1254
-      ]
-    ]
+    "steady": true
   },
   "lia_chair": {
     "sheet": "seated.png",
@@ -999,21 +974,21 @@
     "portrait": 0
   },
   "decoy_radio_kaikan": {
-    "sheet": "library/npcs/artesa_poti_velho.png",
+    "sheet": "library/npcs/clerk_video_clube.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 60,
+    "height": 58,
     "portrait": 0
   },
   "decoy_pecas_akiba": {
-    "sheet": "library/npcs/garcom_pizzaria.png",
+    "sheet": "library/npcs/clerk_mega_video.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 58,
     "portrait": 0
   },
   "decoy_potato_2f": {
@@ -1026,25 +1001,34 @@
     "portrait": 0
   },
   "decoy_osaka_den": {
-    "sheet": "library/npcs/professora_escola.png",
+    "sheet": "library/npcs/estudante_ufpi.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 60,
     "portrait": 0
   },
   "decoy_taito_2f": {
-    "sheet": "library/npcs/carteiro_correios.png",
+    "sheet": "library/npcs/skatista_96.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 58,
     "portrait": 0
   },
   "decoy_hi_tech": {
-    "sheet": "library/npcs/menino_bola.png",
+    "sheet": "library/npcs/clerk_video_clube.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 58,
+    "portrait": 0
+  },
+  "decoy_osaka_duelo": {
+    "sheet": "library/npcs/estudante_uniforme.png",
     "grid": 1,
     "cells": [
       0
@@ -1052,40 +1036,31 @@
     "height": 56,
     "portrait": 0
   },
-  "decoy_osaka_duelo": {
-    "sheet": "library/npcs/dona_casa_feira.png",
-    "grid": 1,
-    "cells": [
-      0
-    ],
-    "height": 60,
-    "portrait": 0
-  },
   "decoy_cafe_retro": {
-    "sheet": "library/npcs/corredor_orla.png",
+    "sheet": "library/npcs/clerk_mega_video.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 60,
+    "height": 58,
     "portrait": 0
   },
   "decoy_kyoto_cartas": {
-    "sheet": "library/npcs/artesa_poti_velho.png",
+    "sheet": "library/npcs/estudante_uniforme.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 56,
+    "portrait": 0
+  },
+  "decoy_hanafuda": {
+    "sheet": "library/npcs/estudante_ufpi.png",
     "grid": 1,
     "cells": [
       0
     ],
     "height": 60,
-    "portrait": 0
-  },
-  "decoy_hanafuda": {
-    "sheet": "library/npcs/garcom_pizzaria.png",
-    "grid": 1,
-    "cells": [
-      0
-    ],
-    "height": 62,
     "portrait": 0
   },
   "decoy_bambu": {
@@ -1098,12 +1073,12 @@
     "portrait": 0
   },
   "decoy_cha_kyoto": {
-    "sheet": "library/npcs/feirante_frutas.png",
+    "sheet": "library/npcs/costureira.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 60,
     "portrait": 0
   },
   "decoy_kyoto_trem": {
@@ -1116,7 +1091,7 @@
     "portrait": 0
   },
   "decoy_center_gai": {
-    "sheet": "library/npcs/menino_bola.png",
+    "sheet": "library/npcs/estudante_uniforme.png",
     "grid": 1,
     "cells": [
       0
@@ -1125,7 +1100,7 @@
     "portrait": 0
   },
   "decoy_harajuku": {
-    "sheet": "library/npcs/dona_casa_feira.png",
+    "sheet": "library/npcs/costureira.png",
     "grid": 1,
     "cells": [
       0
@@ -1134,12 +1109,12 @@
     "portrait": 0
   },
   "decoy_tokyo_mix": {
-    "sheet": "library/npcs/corredor_orla.png",
+    "sheet": "library/npcs/clerk_mega_video.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 60,
+    "height": 58,
     "portrait": 0
   },
   "decoy_tokyo_press": {
@@ -1170,7 +1145,7 @@
     "portrait": 0
   },
   "decoy_chicago_l": {
-    "sheet": "library/npcs/feirante_frutas.png",
+    "sheet": "library/npcs/motorista_onibus_706.png",
     "grid": 1,
     "cells": [
       0
@@ -1179,7 +1154,7 @@
     "portrait": 0
   },
   "decoy_deep_dish": {
-    "sheet": "library/npcs/mecanico_oficina.png",
+    "sheet": "library/npcs/pizzaiolo_marcos.png",
     "grid": 1,
     "cells": [
       0
@@ -1197,12 +1172,12 @@
     "portrait": 0
   },
   "decoy_porch_lan": {
-    "sheet": "library/npcs/carteiro_correios.png",
+    "sheet": "library/npcs/clerk_video_clube.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 60,
     "portrait": 0
   },
   "decoy_la_oeste": {
@@ -1233,7 +1208,7 @@
     "portrait": 0
   },
   "decoy_la_press": {
-    "sheet": "library/npcs/artesa_poti_velho.png",
+    "sheet": "library/npcs/jornaleiro.png",
     "grid": 1,
     "cells": [
       0
@@ -1242,7 +1217,7 @@
     "portrait": 0
   },
   "decoy_garage_valley": {
-    "sheet": "library/npcs/garcom_pizzaria.png",
+    "sheet": "library/npcs/mecanico_oficina.png",
     "grid": 1,
     "cells": [
       0
@@ -1251,7 +1226,7 @@
     "portrait": 0
   },
   "decoy_seattle_rain": {
-    "sheet": "library/npcs/mecanico_oficina.png",
+    "sheet": "library/npcs/cobrador_onibus.png",
     "grid": 1,
     "cells": [
       0
@@ -1269,7 +1244,7 @@
     "portrait": 0
   },
   "decoy_dev_seattle": {
-    "sheet": "library/npcs/carteiro_correios.png",
+    "sheet": "library/npcs/taxista.png",
     "grid": 1,
     "cells": [
       0
@@ -1278,16 +1253,16 @@
     "portrait": 0
   },
   "decoy_retro_seattle": {
-    "sheet": "library/npcs/menino_bola.png",
+    "sheet": "library/npcs/professor_historia.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 56,
+    "height": 62,
     "portrait": 0
   },
   "decoy_night_build": {
-    "sheet": "library/npcs/dona_casa_feira.png",
+    "sheet": "library/npcs/estudante_ufpi.png",
     "grid": 1,
     "cells": [
       0
@@ -1305,7 +1280,7 @@
     "portrait": 0
   },
   "decoy_santa_monica": {
-    "sheet": "library/npcs/artesa_poti_velho.png",
+    "sheet": "library/npcs/turista_camera_96.png",
     "grid": 1,
     "cells": [
       0
@@ -1314,12 +1289,12 @@
     "portrait": 0
   },
   "decoy_mall_games": {
-    "sheet": "library/npcs/garcom_pizzaria.png",
+    "sheet": "library/npcs/clerk_mega_video.png",
     "grid": 1,
     "cells": [
       0
     ],
-    "height": 62,
+    "height": 60,
     "portrait": 0
   },
   "decoy_times_square": {
@@ -1332,7 +1307,7 @@
     "portrait": 0
   },
   "decoy_ny_flagship": {
-    "sheet": "library/npcs/feirante_frutas.png",
+    "sheet": "library/npcs/jornaleiro.png",
     "grid": 1,
     "cells": [
       0
@@ -1494,6 +1469,194 @@
       17
     ],
     "height": 59,
+    "portrait": 0
+  },
+  "lia_cafe": {
+    "sheet": "lia_dia.png",
+    "grid": 4,
+    "cells": [
+      0,
+      1
+    ],
+    "height": 64,
+    "portrait": 7,
+    "steady": true
+  },
+  "lia_croche": {
+    "sheet": "lia_dia.png",
+    "grid": 4,
+    "cells": [
+      2,
+      3
+    ],
+    "height": 64,
+    "portrait": 7,
+    "steady": true
+  },
+  "lia_planta": {
+    "sheet": "lia_dia.png",
+    "grid": 4,
+    "cells": [
+      4,
+      5
+    ],
+    "height": 64,
+    "portrait": 7,
+    "steady": true
+  },
+  "lia_novela": {
+    "sheet": "lia.png",
+    "grid": 2,
+    "cells": [
+      3
+    ],
+    "height": 60,
+    "portrait": 7
+  },
+  "lia_missa": {
+    "sheet": "actors.png",
+    "grid": 4,
+    "cells": [
+      14
+    ],
+    "height": 64,
+    "portrait": 7
+  },
+  "fuba": {
+    "sheet": "fuba.png",
+    "grid": 2,
+    "cells": [
+      0,
+      1
+    ],
+    "height": 40,
+    "portrait": 0,
+    "steady": true
+  },
+  "fuba_deita": {
+    "sheet": "fuba.png",
+    "grid": 2,
+    "cells": [
+      2
+    ],
+    "height": 22,
+    "portrait": 0
+  },
+  "natan_sorvete": {
+    "sheet": "library/npcs/pipoqueiro.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "nilza_bar": {
+    "sheet": "library/npcs/dona_casa_feira.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "expedito_vigia": {
+    "sheet": "library/npcs/policial_comunitario.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "gilson_armazem": {
+    "sheet": "gente.png",
+    "grid": 2,
+    "cells": [
+      3
+    ],
+    "height": 67,
+    "portrait": 0
+  },
+  "mori_akiba": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      7
+    ],
+    "height": 67,
+    "portrait": 0
+  },
+  "tonha_padeira": {
+    "sheet": "street_cast.png",
+    "grid": 4,
+    "cells": [
+      5
+    ],
+    "height": 65,
+    "portrait": 0
+  },
+  "chagas_bike": {
+    "sheet": "library/npcs/mecanico_oficina.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "walt_midway": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      7
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "clarice_cafe": {
+    "sheet": "library/npcs/professora_escola.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "abdias_venda": {
+    "sheet": "library/npcs/feirante_frutas.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "iara_tapioca": {
+    "sheet": "teresina_cast_extra.png",
+    "grid": 4,
+    "cells": [
+      1
+    ],
+    "height": 60,
+    "portrait": 0
+  },
+  "toinho_sucos": {
+    "sheet": "library/npcs/vendedor_cajuina.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 62,
+    "portrait": 0
+  },
+  "rui_estudio": {
+    "sheet": "library/npcs/turista_camera_96.png",
+    "grid": 1,
+    "cells": [
+      0
+    ],
+    "height": 60,
     "portrait": 0
   }
 }

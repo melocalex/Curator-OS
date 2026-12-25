@@ -31,21 +31,21 @@
       0,
       10,
       40,
-      4
+      5
     ],
     [
       "cross",
       8,
       10,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       10,
       2,
-      4
+      5
     ],
     [
       "plaza",
@@ -85,13 +85,7 @@
     {
       "prop_id": "parque_potycabana",
       "x": 9,
-      "y": 6,
-      "link": [
-        "quiosque_potycabana",
-        9,
-        12,
-        1
-      ]
+      "y": 16
     },
     {
       "prop_id": "muro_flor",
@@ -115,8 +109,8 @@
     },
     {
       "prop_id": "mango_tree",
-      "x": 16,
-      "y": 17
+      "x": 22,
+      "y": 18
     },
     {
       "prop_id": "faveira_tree",
@@ -140,27 +134,48 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 7,
+      "x": 20,
       "y": 15
     },
     {
       "prop_id": "streetlamp",
       "x": 32,
       "y": 15
+    },
+    {
+      "prop_id": "uno",
+      "x": 33,
+      "y": 15
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 15
+    },
+    {
+      "prop_id": "sorveteria_bairro",
+      "x": 10,
+      "y": 6,
+      "link": [
+        "quiosque_potycabana",
+        9,
+        12,
+        1
+      ]
     }
   ],
   "doors": [
     {
       "area": [
         0,
-        10,
+        8,
         1,
-        8
+        9
       ],
       "to": "ponte_wall_ferraz",
       "arrival": [
-        37,
-        11,
+        38,
+        10,
         3
       ]
     },
@@ -173,22 +188,22 @@
       ],
       "to": "zona_leste",
       "arrival": [
-        20,
-        21,
+        18,
+        19,
         1
       ]
     },
     {
       "area": [
         39,
-        10,
+        7,
         1,
-        8
+        17
       ],
       "to": "arena_shows",
       "arrival": [
-        2,
-        11,
+        1,
+        7,
         2
       ]
     }
@@ -201,7 +216,7 @@
       "h": 1,
       "label": "Parada 405 · Potycabana / Bus 405 · Potycabana",
       "nodes": [
-        "horario_onibus"
+        "horario_405"
       ]
     },
     {
@@ -231,8 +246,8 @@
       ]
     },
     {
-      "x": 16,
-      "y": 12,
+      "x": 20,
+      "y": 17,
       "actor": "skatista_kadu",
       "motion": "idle",
       "facing": 0,
@@ -246,14 +261,7 @@
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 396,
-      "direction": "left",
-      "speed": 5,
-      "cars": 31
-    }
-  ],
+  "lanes": [],
   "weather": "street",
   "wind": 3
 }

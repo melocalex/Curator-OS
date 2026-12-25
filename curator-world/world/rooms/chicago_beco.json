@@ -1,0 +1,302 @@
+{
+  "key": "chicago_beco",
+  "pt": "Chicago · Esquina dos tijolos",
+  "en": "Chicago · Brick corner",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "us",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      12,
+      27,
+      5
+    ],
+    [
+      "road",
+      23,
+      16,
+      4,
+      14
+    ],
+    [
+      "cross",
+      7,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      19,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      23,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      23,
+      28,
+      4,
+      1
+    ],
+    [
+      "terra",
+      0,
+      24,
+      22,
+      4
+    ],
+    [
+      "quadra",
+      28,
+      13,
+      9,
+      8
+    ],
+    [
+      "terra",
+      28,
+      23,
+      12,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        22,
+        29,
+        6,
+        1
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        22,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_f",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_f",
+      "x": 19,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_f",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_f",
+      "x": 1,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_f",
+      "x": 14,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 17,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 19,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 26
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 7,
+      "y": 23
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 7,
+      "y": 24
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 26
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 4,
+      "y": 26,
+      "interaction": {
+        "label": "Cartaz do torneio / Tournament flyer",
+        "nodes": [
+          "us_beco_maquina"
+        ]
+      }
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 12,
+      "y": 11
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 22,
+      "y": 17
+    },
+    {
+      "prop_id": "uno",
+      "x": 9,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 30,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 34,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 30,
+      "y": 26
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 27
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 33,
+      "y": 21
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 28,
+      "y": 28
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

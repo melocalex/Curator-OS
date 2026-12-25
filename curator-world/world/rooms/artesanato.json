@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -40,40 +40,35 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "balanca",
-      "x": 8,
-      "y": 7,
+      "prop_id": "wicker_chair",
+      "x": 3,
+      "y": 7
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "prop_id": "tv_sms",
+      "x": 13,
+      "y": 10,
       "interaction": {
-        "label": "Cerâmica & Folclore / Craft Desk",
+        "label": "Master System",
         "nodes": [
           "artesanato_balcao"
         ]
       }
     },
     {
-      "prop_id": "horta",
-      "x": 2,
-      "y": 10
-    },
-    {
-      "prop_id": "graos",
-      "x": 14,
-      "y": 10
-    },
-    {
-      "prop_id": "crate",
+      "prop_id": "palm",
       "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "oferta",
-      "x": 13,
       "y": 7
     },
     {
       "prop_id": "fan",
       "x": 18,
-      "y": 6
+      "y": 10
     },
     {
       "prop_id": "runner",
@@ -83,8 +78,8 @@
   ],
   "spots": [
     {
-      "x": 9,
-      "y": 6,
+      "x": 11,
+      "y": 7,
       "w": 1,
       "h": 1,
       "actor": "iracema",

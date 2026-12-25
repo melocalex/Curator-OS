@@ -12,7 +12,7 @@
       "file": "insert.png",
       "grid": 2,
       "type": "reel",
-      "brief": "First-person insertion, four frames."
+      "brief": "First-person insertion, four frames. One sheet per console in assets/insert, same table and light, prepared by art/inserts.py."
     },
     "hero": {
       "file": "protagonist.png",
@@ -52,9 +52,7 @@
       10,
       11
     ],
-    "offsets": {
-      "11": 1
-    },
+    "offsets": {"3": -1, "5": -1, "7": -1, "9": 1, "10": 1, "11": 1},
     "height": 62
   },
   "clock": {
@@ -64,15 +62,15 @@
       [
         "00:00",
         36,
-        44,
-        78,
+        47,
+        70,
         100
       ],
       [
         "05:00",
         36,
-        44,
-        78,
+        47,
+        70,
         100
       ],
       [
@@ -105,16 +103,16 @@
       ],
       [
         "19:30",
-        55,
-        51,
-        87,
+        54,
+        53,
+        80,
         90
       ],
       [
         "21:00",
         36,
-        44,
-        78,
+        47,
+        70,
         100
       ]
     ]
@@ -168,6 +166,18 @@
       18,
       17,
       25
-    ]
+    ],
+    "reels": {
+      "snes": "insert.png",
+      "sega": "insert/sega.png",
+      "gba": "insert/gba.png",
+      "gb": "insert/gb.png",
+      "sms": "insert/sms.png",
+      "gg": "insert/gg.png",
+      "nes": "insert/nes.png",
+      "32x": "insert/32x.png",
+      "ngpc": "insert/ngpc.png",
+      "ports": "insert/ports.png"
+    }
   }
 }

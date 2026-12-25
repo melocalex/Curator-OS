@@ -1,7 +1,7 @@
 {
   "key": "usa_terminal",
-  "pt": "Aeroporto Internacional · EUA (US)",
-  "en": "USA International Terminal (US)",
+  "pt": "Chicago · Aeroporto internacional",
+  "en": "Chicago · International Airport",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_us_intl_terminal",
+      "floor_usa_terminal",
       0,
       0,
       20,
@@ -31,19 +31,19 @@
       ],
       "to": "chicago_ave",
       "arrival": [
-        24,
-        10,
+        30,
+        9,
         0
       ]
     },
     {
       "area": [
-        1,
+        0,
         8,
         1,
         2
       ],
-      "to": "saguao_aeroporto",
+      "to": "ceu",
       "arrival": [
         16,
         9,
@@ -52,12 +52,12 @@
     },
     {
       "area": [
-        18,
+        19,
         8,
         1,
         2
       ],
-      "to": "narita_terminal",
+      "to": "ceu",
       "arrival": [
         16,
         9,
@@ -66,7 +66,28 @@
     }
   ],
   "lanes": [],
-  "objects": [],
+  "objects": [
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 11
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 18,
+      "y": 11
+    }
+  ],
   "spots": [
     {
       "x": 10,
@@ -78,8 +99,8 @@
       ]
     },
     {
-      "x": 6,
-      "y": 7,
+      "x": 9,
+      "y": 4,
       "w": 2,
       "h": 1,
       "label": "Painel Internacional EUA / USA Flight Board",
@@ -87,5 +108,6 @@
         "intl_usa_board"
       ]
     }
-  ]
+  ],
+  "region": "us"
 }

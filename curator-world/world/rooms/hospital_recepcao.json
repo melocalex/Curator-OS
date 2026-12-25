@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "hospital_ter",
@@ -48,11 +48,6 @@
       "prop_id": "hospital_banco_96",
       "x": 13,
       "y": 11
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 16,
-      "y": 8
     }
   ],
   "spots": [
@@ -65,6 +60,26 @@
       "label": "Dra. Helena / Dr. Helena",
       "nodes": [
         "hospital_helena"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Porta da equipe / Staff Door",
+      "nodes": [
+        "hospital_porta"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 8,
+      "w": 1,
+      "h": 2,
+      "label": "Enfermaria / Ward",
+      "nodes": [
+        "hospital_porta"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "key": "south_hall",
-  "pt": "E3 · South Hall",
+  "pt": "E3 · Pavilhão Sul",
   "en": "E3 · South Hall",
   "w": 640,
   "h": 480,
@@ -29,33 +29,16 @@
         2,
         1
       ],
-      "to": "la_oeste",
+      "to": "la_e3_plaza",
       "arrival": [
-        10,
-        10,
+        6,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "banca_desk_radio",
-      "x": 12,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "south_hall_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_south_hall",
@@ -70,6 +53,34 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "south_hall_pista"
+      ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_sonic_the_hedgehog_3",
+    "sega_streets_of_rage_2",
+    "sega_gunstar_heroes",
+    "sega_ecco_the_dolphin",
+    "sega_virtua_fighter_2",
+    "sega_earthworm_jim_2",
+    "sega_vectorman_2",
+    "32x_virtua_fighter",
+    "32x_cosmic_carnage",
+    "sega_comix_zone",
+    "sega_golden_axe_ii",
+    "32x_motocross_championship",
+    "sega_shinobi_iii_return_of_the_ninja_master",
+    "sega_castlevania_bloodlines",
+    "sega_nba_jam_tournament_edition"
   ]
 }

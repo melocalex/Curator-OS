@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_jp_narita_terminal",
+      "floor_narita_terminal",
       0,
       0,
       20,
@@ -25,25 +25,25 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "akihabara",
       "arrival": [
-        14,
-        10,
+        22,
+        9,
         0
       ]
     },
     {
       "area": [
-        1,
+        0,
         8,
         1,
         2
       ],
-      "to": "saguao_aeroporto",
+      "to": "ceu",
       "arrival": [
         3,
         9,
@@ -52,12 +52,12 @@
     },
     {
       "area": [
-        18,
+        19,
         8,
         1,
         2
       ],
-      "to": "usa_terminal",
+      "to": "ceu",
       "arrival": [
         16,
         9,
@@ -66,7 +66,38 @@
     }
   ],
   "lanes": [],
-  "objects": [],
+  "objects": [
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 18,
+      "y": 12
+    }
+  ],
   "spots": [
     {
       "x": 9,
@@ -78,5 +109,6 @@
         "intl_narita_board"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

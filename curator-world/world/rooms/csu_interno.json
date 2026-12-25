@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -38,57 +38,51 @@
     },
     {
       "area": [
-        1,
+        0,
         9,
-        2,
-        1
+        1,
+        2
       ],
       "to": "csu_fundos",
       "arrival": [
-        14,
         21,
-        1
+        9,
+        0
       ]
     }
   ],
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 7,
-      "y": 7,
-      "interaction": {
-        "label": "Mural do CSU / CSU Noticeboard",
-        "nodes": [
-          "csu_mural"
-        ]
-      }
+      "prop_id": "capacho",
+      "x": 0,
+      "y": 10
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "bench_blue",
       "x": 2,
-      "y": 11
+      "y": 12
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "bench_blue",
       "x": 14,
-      "y": 11
+      "y": 12
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 12,
+      "y": 9
     },
     {
       "prop_id": "fan",
       "x": 18,
       "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [
     {
       "x": 9,
-      "y": 6,
+      "y": 7,
       "actor": "prof_carlos",
       "motion": "idle",
       "facing": 0,
@@ -98,7 +92,17 @@
       ],
       "label": "Prof. Carlos / Coach Carlos",
       "nodes": [
-        "csu_carlos"
+        "csu_carlos_salao"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "label": "Mural do CSU / CSU Noticeboard",
+      "nodes": [
+        "csu_mural"
       ]
     }
   ]

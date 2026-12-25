@@ -1,7 +1,7 @@
 {
   "key": "la_e3_hall",
-  "pt": "E3 Show Floor · Los Angeles (US)",
-  "en": "E3 Show Floor · Los Angeles (US)",
+  "pt": "E3 · Salão principal · 2001–2002",
+  "en": "E3 · Show Floor · 2001–2002",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -31,23 +31,9 @@
       ],
       "to": "la_e3_plaza",
       "arrival": [
-        14,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
+        16,
         9,
-        2,
-        1
-      ],
-      "to": "la_oeste",
-      "arrival": [
-        14,
-        21,
-        1
+        0
       ]
     }
   ],
@@ -56,13 +42,31 @@
   "spots": [
     {
       "x": 9,
-      "y": 7,
+      "y": 4,
       "w": 2,
       "h": 1,
-      "label": "Palco E3 · 1989–2008 / E3 1989–2008 Stage",
+      "label": "Palco da E3 · 2001–2002 / E3 Stage · 2001–2002",
       "nodes": [
         "us_la_e3_booth"
       ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_sonic_the_hedgehog",
+    "snes_super_metroid",
+    "snes_donkey_kong_country",
+    "snes_star_fox",
+    "snes_killer_instinct",
+    "snes_earthworm_jim",
+    "sega_virtua_racing",
+    "32x_doom",
+    "gba_metroid_fusion",
+    "gba_golden_sun",
+    "sega_comix_zone",
+    "sega_vectorman",
+    "gba_castlevania_harmony_of_dissonance",
+    "snes_yoshis_island",
+    "gba_advance_wars"
   ]
 }

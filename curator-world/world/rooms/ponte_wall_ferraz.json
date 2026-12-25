@@ -9,22 +9,15 @@
     0,
     10,
     40,
-    8
+    9
   ],
   "ground": [
     [
-      "sky",
-      0,
-      0,
-      40,
-      4
-    ],
-    [
       "river_poti",
       0,
-      4,
+      0,
       40,
-      5
+      9
     ],
     [
       "bridge_rail",
@@ -45,21 +38,14 @@
       0,
       12,
       40,
-      4
+      5
     ],
     [
       "cross",
       18,
       12,
       2,
-      4
-    ],
-    [
-      "bridge_rail",
-      0,
-      18,
-      40,
-      1
+      5
     ],
     [
       "river_poti",
@@ -67,6 +53,13 @@
       19,
       40,
       5
+    ],
+    [
+      "bridge_rail",
+      0,
+      19,
+      40,
+      1
     ]
   ],
   "objects": [
@@ -92,12 +85,12 @@
         0,
         10,
         1,
-        8
+        9
       ],
       "to": "albertao",
       "arrival": [
-        37,
-        11,
+        38,
+        8,
         3
       ]
     },
@@ -106,12 +99,12 @@
         39,
         10,
         1,
-        8
+        9
       ],
       "to": "parque_potycabana",
       "arrival": [
-        2,
-        11,
+        1,
+        8,
         2
       ]
     }
@@ -130,18 +123,19 @@
   ],
   "lanes": [
     {
-      "y": 446,
+      "y": 426,
       "direction": "left",
-      "speed": 6,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 504,
+      "y": 502,
       "direction": "right",
-      "speed": 6,
+      "speed": 4,
       "cars": 31
     }
   ],
   "weather": "street",
-  "wind": 3
+  "wind": 3,
+  "land": "br"
 }

@@ -20,12 +20,12 @@
     "period": 128
   },
   "plaza": {
-    "sheet": "ground.png",
-    "cell": [
-      4,
-      4,
-      2
-    ],
+    "sheet": "piso_sextavado.png",
+    "mode": "repeat",
+    "period": 192
+  },
+  "pedra": {
+    "sheet": "piso_pedra_portuguesa.png",
     "mode": "repeat",
     "period": 128
   },
@@ -373,6 +373,106 @@
   },
   "floor_us_intl_terminal": {
     "sheet": "world_intl/us_intl_terminal.png",
+    "mode": "stretch"
+  },
+  "floor_mall_games": {
+    "sheet": "interiors_intl/mall_games.png",
+    "mode": "stretch"
+  },
+  "floor_santa_monica": {
+    "sheet": "interiors_intl/santa_monica.png",
+    "mode": "stretch"
+  },
+  "floor_deep_dish": {
+    "sheet": "interiors_intl/deep_dish.png",
+    "mode": "stretch"
+  },
+  "floor_chicago_l": {
+    "sheet": "interiors_intl/chicago_l.png",
+    "mode": "stretch"
+  },
+  "floor_kyoto_trem": {
+    "sheet": "interiors_intl/kyoto_trem.png",
+    "mode": "stretch"
+  },
+  "floor_tokyo_lock": {
+    "sheet": "interiors_intl/tokyo_lock.png",
+    "mode": "stretch"
+  },
+  "floor_narita_terminal": {
+    "sheet": "interiors_intl/narita_terminal.png",
+    "mode": "stretch"
+  },
+  "floor_usa_terminal": {
+    "sheet": "interiors_intl/usa_terminal.png",
+    "mode": "stretch"
+  },
+  "floor_retro_seattle": {
+    "sheet": "interiors_intl/retro_seattle.png",
+    "mode": "stretch"
+  },
+  "floor_museu_cinema": {
+    "sheet": "interiors_intl/museu_cinema.png",
+    "mode": "stretch"
+  },
+  "floor_electric_norte": {
+    "sheet": "interiors_intl/electric_norte.png",
+    "mode": "stretch"
+  },
+  "floor_cafe_retro": {
+    "sheet": "interiors_intl/cafe_retro.png",
+    "mode": "stretch"
+  },
+  "floor_cafe_seattle": {
+    "sheet": "interiors_intl/cafe_seattle.png",
+    "mode": "stretch"
+  },
+  "floor_times_square": {
+    "sheet": "interiors_intl/times_square.png",
+    "mode": "stretch"
+  },
+  "floor_casa_quintal": {
+    "sheet": "casas/casa_quintal.png",
+    "mode": "stretch"
+  },
+  "floor_casa_sobrado": {
+    "sheet": "casas/sobrado.png",
+    "mode": "stretch"
+  },
+  "floor_casa_taipa": {
+    "sheet": "casas/taipa.png",
+    "mode": "stretch"
+  },
+  "floor_fliperama_galeria": {
+    "sheet": "casas/fliperama.png",
+    "mode": "stretch"
+  },
+  "floor_casa_kyoto": {
+    "sheet": "casas/machiya.png",
+    "mode": "stretch"
+  },
+  "floor_lar_apto_jp": {
+    "sheet": "casas/apto_jp.png",
+    "mode": "stretch"
+  },
+  "floor_casa_americana": {
+    "sheet": "casas/casa_us.png",
+    "mode": "stretch"
+  },
+  "floor_loja_ramen": {
+    "sheet": "casas/ramen.png",
+    "mode": "stretch"
+  },
+  "floor_loja_konbini": {
+    "sheet": "casas/konbini.png",
+    "mode": "stretch"
+  },
+  "floor_loja_diner": {
+    "sheet": "casas/diner.png",
+    "mode": "stretch"
+  },
+  "floor_venda_fundos": {
+    "sheet": "casas/armazem.png",
     "mode": "stretch"
   }
 }

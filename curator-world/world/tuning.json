@@ -1,13 +1,12 @@
 {
   "input_buffer": 24,
-  "walk_frames": 6,
-  "run_frames": 4,
-  "bike_frames": 3,
-  "gait_frames": 20,
+  "walk_frames": 9,
+  "run_frames": 6,
+  "bike_frames": 5,
+  "gait_px": 64,
   "bike_enabled": true,
   "shadows": true,
   "bike_height": 68,
-  "npc_frames": [13, 10, 17],
-  "traffic_percent": 100,
-  "car_size": [180, 82]
+  "npc_frames": [34, 26, 44],
+  "traffic_percent": 100
 }

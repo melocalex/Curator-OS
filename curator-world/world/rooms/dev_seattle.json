@@ -32,30 +32,13 @@
       "to": "seattle_rain",
       "arrival": [
         10,
-        10,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "dev_seattle_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_dev_seattle",
@@ -70,6 +53,23 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 17,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "dev_seattle_pista"
+      ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_star_fox",
+    "snes_killer_instinct",
+    "snes_super_punch_out",
+    "nes_donkey_kong"
   ]
 }

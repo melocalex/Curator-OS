@@ -31,31 +31,14 @@
       ],
       "to": "osaka_den",
       "arrival": [
-        10,
-        10,
+        9,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "tv_lia",
-      "x": 12,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "hi_tech_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_hi_tech",
@@ -70,6 +53,38 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 18,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "hi_tech_pista"
+      ]
     }
+  ],
+  "region": "jp",
+  "arcade": [
+    "sega_outrun",
+    "sega_super_hang_on",
+    "sega_after_burner_ii",
+    "32x_space_harrier",
+    "sega_virtua_racing",
+    "32x_virtua_fighter",
+    "sega_outrunners",
+    "sega_golden_axe",
+    "sega_altered_beast",
+    "sega_super_thunder_blade",
+    "SMS_enduro_racer",
+    "SMS_quartet",
+    "sega_crack_down",
+    "sega_wonder_boy_iii_monster_lair",
+    "sega_columns",
+    "sega_virtua_fighter_2",
+    "sega_galaxy_force_ii",
+    "SMS_zaxxon_3_d",
+    "nes_rad_racer"
   ]
 }

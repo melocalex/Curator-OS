@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -76,25 +76,25 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "av_celso",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "rua_rondon",
       "arrival": [
-        20,
+        18,
         10,
         0
       ]
@@ -104,27 +104,27 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "lourival_parente",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],
@@ -156,38 +156,8 @@
       "y": 8
     },
     {
-      "prop_id": "azulejos",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 6,
-      "y": 23
-    },
-    {
-      "prop_id": "portao",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 30,
-      "y": 23
-    },
-    {
-      "prop_id": "player_house",
-      "x": 35,
-      "y": 23
-    },
-    {
       "prop_id": "pickup",
-      "x": 5,
+      "x": 19,
       "y": 12
     },
     {
@@ -228,12 +198,22 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 35,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 12
     }
   ],
   "spots": [

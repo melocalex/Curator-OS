@@ -28,7 +28,7 @@
       7
     ],
     [
-      "plaza",
+      "pedra",
       8,
       8,
       24,
@@ -39,37 +39,55 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
+    ],
+    [
+      "beco",
+      3,
+      3,
+      11,
+      6
+    ],
+    [
+      "beco",
+      26,
+      3,
+      7,
+      6
+    ],
+    [
+      "garden",
+      4,
+      5,
+      10,
+      6
+    ],
+    [
+      "garden",
+      26,
+      5,
+      7,
+      6
     ]
   ],
   "objects": [
     {
-      "prop_id": "muro_flor",
-      "x": 0,
-      "y": 8
-    },
-    {
       "prop_id": "palacio_karnak",
       "x": 15,
-      "y": 8
-    },
-    {
-      "prop_id": "muro_flor",
-      "x": 26,
       "y": 8
     },
     {
@@ -79,13 +97,13 @@
     },
     {
       "prop_id": "faveira_tree",
-      "x": 10,
-      "y": 11
+      "x": 9,
+      "y": 7
     },
     {
       "prop_id": "mango_tree",
-      "x": 28,
-      "y": 11
+      "x": 29,
+      "y": 7
     },
     {
       "prop_id": "bench_blue",
@@ -104,23 +122,43 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 33,
+      "x": 32,
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 22,
+      "y": 18
     },
     {
-      "prop_id": "sobrado",
-      "x": 14,
-      "y": 23
+      "prop_id": "uno",
+      "x": 33,
+      "y": 18
     },
     {
-      "prop_id": "azulejos",
+      "prop_id": "palm",
+      "x": 4,
+      "y": 9
+    },
+    {
+      "prop_id": "palm",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "prop_id": "palm",
+      "x": 11,
+      "y": 9
+    },
+    {
+      "prop_id": "palm",
       "x": 27,
-      "y": 23
+      "y": 9
+    },
+    {
+      "prop_id": "palm",
+      "x": 31,
+      "y": 9
     }
   ],
   "doors": [
@@ -129,26 +167,26 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "sao_benedito",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "clube_diarios",
       "arrival": [
-        37,
-        14,
+        38,
+        9,
         3
       ]
     }
@@ -165,9 +203,9 @@
       ]
     },
     {
-      "x": 13,
+      "x": 8,
       "y": 11,
-      "w": 2,
+      "w": 3,
       "h": 1,
       "label": "Jardins de Burle Marx / Palace Gardens",
       "nodes": [
@@ -177,13 +215,13 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15

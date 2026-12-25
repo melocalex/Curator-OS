@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -40,29 +40,18 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "farmacia_balcao_largo",
-      "x": 6,
-      "y": 8
+      "prop_id": "rx",
+      "x": 7,
+      "y": 7
     },
     {
-      "prop_id": "farmacia_gondola_media",
+      "prop_id": "farmacia_gondola_grande",
       "x": 4,
       "y": 11,
       "interaction": {
         "label": "Gôndola · Calor & Hidratação / Heat & Hydration",
         "nodes": [
           "farmacia_calor"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_expositor_giratorio",
-      "x": 14,
-      "y": 11,
-      "interaction": {
-        "label": "Expositor · Dica de Jogo / Game Tip Display",
-        "nodes": [
-          "piloto"
         ]
       }
     },

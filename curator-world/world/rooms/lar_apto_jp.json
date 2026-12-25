@@ -1,0 +1,45 @@
+{
+  "key": "lar_apto_jp",
+  "pt": "Casa",
+  "en": "House",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "jp",
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_lar_apto_jp",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        30,
+        26,
+        3,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

@@ -39,28 +39,28 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       4,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       18,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       32,
       13,
       2,
-      4
+      5
     ]
   ],
   "doors": [
@@ -69,12 +69,12 @@
         39,
         9,
         1,
-        8
+        10
       ],
       "to": "vila",
       "arrival": [
         1,
-        18,
+        20,
         2
       ]
     },
@@ -83,39 +83,25 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "q33",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
-      ]
-    },
-    {
-      "area": [
-        39,
-        17,
-        1,
-        4
-      ],
-      "to": "antonieta",
-      "arrival": [
-        2,
-        18,
-        2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15
@@ -159,43 +145,13 @@
       "y": 8
     },
     {
-      "prop_id": "varanda",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 7,
-      "y": 23
-    },
-    {
-      "prop_id": "ocre",
-      "x": 12,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 18,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 24,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 30,
-      "y": 23
-    },
-    {
       "prop_id": "utility_pole",
       "x": 14,
       "y": 12
     },
     {
-      "prop_id": "banana",
-      "x": 23,
+      "prop_id": "shrubs",
+      "x": 24,
       "y": 9
     },
     {
@@ -226,7 +182,12 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 12
     }
   ],
   "spots": [

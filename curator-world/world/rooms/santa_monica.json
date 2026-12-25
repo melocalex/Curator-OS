@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_us_california",
+      "floor_santa_monica",
       0,
       0,
       20,
@@ -24,43 +24,26 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
-      "to": "venice",
+      "to": "santa_monica_deque",
       "arrival": [
-        3,
-        10,
+        22,
+        19,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "banca_desk_radio",
-      "x": 2,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "santa_monica_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_santa_monica",
       "x": 15,
-      "y": 8,
+      "y": 10,
       "label": "Max",
       "nodes": [
         "santa_monica_caso",
@@ -70,6 +53,29 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 3,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "santa_monica_pista"
+      ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_outrun",
+    "sega_outrunners",
+    "sega_virtua_racing",
+    "sega_super_hang_on",
+    "snes_lethal_enforcers",
+    "snes_t2_the_arcade_game",
+    "nes_rad_racer",
+    "sega_marble_madness",
+    "snes_revolution_x",
+    "nes_operation_wolf"
   ]
 }

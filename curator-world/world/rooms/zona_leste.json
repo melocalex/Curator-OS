@@ -1,7 +1,7 @@
 {
   "key": "zona_leste",
-  "pt": "Zona Leste · Teresina Shopping",
-  "en": "East Side · Teresina Shopping",
+  "pt": "Zona Leste · Teresina Shopping 1997",
+  "en": "East Side · Teresina Shopping 1997",
   "w": 1280,
   "h": 768,
   "indoor": 0,
@@ -10,7 +10,7 @@
     0,
     9,
     40,
-    15
+    12
   ],
   "ground": [
     [
@@ -39,28 +39,28 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       7,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
-      20,
+      16,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       31,
       13,
       2,
-      4
+      5
     ],
     [
       "road",
@@ -83,39 +83,39 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "beira_rio",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        9,
+        11,
         1,
-        8
+        9
       ],
       "to": "ponte_estaiada",
       "arrival": [
-        2,
-        11,
+        1,
+        10,
         2
       ]
     },
     {
       "area": [
         18,
-        23,
+        20,
         6,
         1
       ],
       "to": "parque_potycabana",
       "arrival": [
-        20,
+        18,
         8,
         0
       ]
@@ -123,15 +123,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],
@@ -168,33 +168,8 @@
       "y": 8
     },
     {
-      "prop_id": "varanda",
-      "x": 0,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 7,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 13,
-      "y": 23
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 25,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
-      "x": 31,
-      "y": 23
-    },
-    {
       "prop_id": "corsa_96",
-      "x": 26,
+      "x": 24,
       "y": 12
     },
     {
@@ -230,12 +205,22 @@
     {
       "prop_id": "streetlamp",
       "x": 3,
-      "y": 17
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
       "x": 36,
-      "y": 17
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 12
     }
   ],
   "spots": [

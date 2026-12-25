@@ -4,6 +4,33 @@
 
 enum { CW_BUS_RIDE_FRAMES = 72 };
 
+/* Getting off, from a bus or from the plane. */
+static void cw_arrive(int room, int x, int y, int dir, const char *name) {
+    cw.tick = 0;
+    cw.riding = 0;
+    cw.active_node = cw.pos.node = cw.pos.choice = 0;
+    int was_vis = cw_is_visited(room);
+    if (cw_floor_static(room, x, y)) {
+        if (!cw_land(room, x, y)) return;
+        cw.pos.room = room;
+        cw.pos.x = x;
+        cw.pos.y = y;
+        cw.pos.dir = dir < 4 ? dir : 0;
+        cw_dispatch_offers();
+        cw_community_tick();
+        cw_rq_on_visit(cw.pos.room, 0);
+        cw_hist_on_enter_room(cw.pos.room, !was_vis);
+        cw_check_achievements();
+        cw_save();
+        char msg[96];
+        snprintf(msg, sizeof(msg), "%s: %s", cw_lang("Desembarque", "Arrived at"), name);
+        show_toast(msg);
+    }
+    cw.bus_ride = 0;
+    cw.bus_menu = 0;
+    curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
+}
+
 static void cw_bus_arrive(void) {
     if (!cw.pack || cw.bus_dest < 0 || cw.bus_dest >= cw.pack->bus_count) {
         cw.bus_ride = 0;
@@ -13,30 +40,19 @@ static void cw_bus_arrive(void) {
     int adv = st->mins ? st->mins : 10;
     cw.minute += adv;
     while (cw.minute >= 1440) { cw.minute -= 1440; cw.day++; }
-    cw.tick = 0;
-    cw.riding = 0;
-    cw.active_node = cw.pos.node = cw.pos.choice = 0;
-    int was_vis = cw_is_visited(st->room);
-    if (cw_floor_static(st->room, st->tx, st->ty) && cw_read_room(st->room)) {
-        cw.pos.room = st->room;
-        cw.pos.x = st->tx;
-        cw.pos.y = st->ty;
-        cw.pos.dir = st->dir < 4 ? st->dir : 0;
-        cw_dispatch_offers();
-        cw_community_tick();
-        cw_rq_on_visit(cw.pos.room, 0);
-        cw_hist_on_enter_room(cw.pos.room, !was_vis);
-        cw_check_achievements();
-        cw_save();
-        char msg[96];
-        snprintf(msg, sizeof(msg), "%s: %s",
-                 cw_lang("Desembarque", "Arrived at"),
-                 cw_label((CwLabel *)&st->name));
-        show_toast(msg);
-    }
-    cw.bus_ride = 0;
-    cw.bus_menu = 0;
-    curator_sfx(CSFX_MUSEUM, g_prefs.ui_sounds);
+    cw_arrive(st->room, st->tx, st->ty, st->dir, cw_label((CwLabel *)&st->name));
+}
+
+/* Every country has its own stops, and only the plane leads from one to another. */
+static int cw_bus_list(uint8_t *stops) {
+    int n = 0;
+    for (int i = 0; i < cw.pack->bus_count; i++)
+        if (cw_region_of(cw.pack->bus[i].room) == cw_region()) stops[n++] = (uint8_t)i;
+    return n;
+}
+static int cw_bus_row(const uint8_t *stops, int count) {
+    for (int i = 0; i < count; i++) if (stops[i] == cw.bus_idx) return i;
+    return 0;
 }
 
 static void cw_bus_input(void) {
@@ -45,16 +61,19 @@ static void cw_bus_input(void) {
         if (--cw.bus_ride == 0) cw_bus_arrive();
         return;
     }
-    int count = cw.pack ? cw.pack->bus_count : 0;
+    uint8_t stops[CW_BUS_STOPS];
+    int count = cw.pack ? cw_bus_list(stops) : 0;
     if (!count) { cw.bus_menu = 0; return; }
+    int row = cw_bus_row(stops, count);
     if (input_was_pressed(FROG_BTN_UP)) {
-        cw.bus_idx = (cw.bus_idx + count - 1) % count;
+        row = (row + count - 1) % count;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
     }
     if (input_was_pressed(FROG_BTN_DOWN)) {
-        cw.bus_idx = (cw.bus_idx + 1) % count;
+        row = (row + 1) % count;
         curator_sfx(CSFX_FOCUS_SOFT, g_prefs.ui_sounds);
     }
+    cw.bus_idx = stops[row];
     if (btn_back_pressed()) {
         cw.bus_menu = 0;
         curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
@@ -67,20 +86,6 @@ static void cw_bus_input(void) {
             curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
             return;
         }
-        /* Evolution Badge Gates on Direct International Flights! (JP: 2+ Badges, USA: 6+ Badges) */
-        if (st->line >= 250) {
-            int need = (st->room >= 114) ? 6 : 2;
-            if (cw_badge_count() < need) {
-                char msg[108];
-                snprintf(msg, sizeof(msg),
-                         cw_lang("Voo bloqueado! Conquiste %d Insígnias jogando clássicos na aba 89-08!",
-                                 "Flight locked! Earn %d Game Badges by playing classics in tab 89-08!"),
-                         need);
-                show_toast(msg);
-                curator_sfx(CSFX_BACK, g_prefs.ui_sounds);
-                return;
-            }
-        }
         cw.bus_dest = cw.bus_idx;
         cw.bus_ride = g_prefs.reduce_motion ? 8 : CW_BUS_RIDE_FRAMES;
         cw.bus_menu = 0;
@@ -89,16 +94,18 @@ static void cw_bus_input(void) {
     }
 }
 
-/* Draw the 1996 Teresina City Bus transit board (scrollable for up to 12 stops!) */
+/* Draw the transit board of the country (scrollable) */
 static void cw_bus_draw_menu(const CuratorPalette *P) {
-    int count = cw.pack ? cw.pack->bus_count : 0;
+    uint8_t stops[CW_BUS_STOPS];
+    int count = cw_bus_list(stops), at = cw_bus_row(stops, count), land = cw_region();
     cw_panel(P, 48, 56, 544, 368);
 
     /* Route header banner (classic blue/gold 1996 Teresina transit bar) */
     fill_rect(g_fb, 62, 70, 516, 36, RGB565(24, 58, 108));
     fill_rect(g_fb, 62, 104, 516, 3, RGB565(250, 204, 72));
     draw_role_text(g_fb, 76, 77, 360,
-                   cw_lang("Ônibus, Metrô & Voos (BR · JP · EUA)", "Bus, Metro & Flights (BR · JP · USA)"),
+                   land == 1 ? cw_lang("Trens do Japão", "Trains of Japan") : land == 2 ? cw_lang("Ônibus dos Estados Unidos", "Coaches of the USA") :
+                   cw_lang("Ônibus e Metrô de Teresina", "Teresina Bus & Metro"),
                    RGB565(255, 232, 118), TYPE_ACTION);
     char clk[32];
     snprintf(clk, sizeof(clk), "%s %02d:%02d", cw_weekday_short(), (cw.minute / 60) % 24, cw.minute % 60);
@@ -106,18 +113,17 @@ static void cw_bus_draw_menu(const CuratorPalette *P) {
 
     char sub[72];
     snprintf(sub, sizeof(sub), cw_lang("Escolha o destino (%d/%d paradas):", "Choose destination (%d/%d stops):"),
-             cw.bus_idx + 1, count);
+             at + 1, count);
     draw_role_text(g_fb, 68, 114, 504, sub, P->text2, TYPE_META);
 
     int vis_rows = 4;
-    int top = cw.bus_idx - vis_rows + 1;
+    int top = at - vis_rows + 1;
     if (top < 0) top = 0;
     if (count > vis_rows && top > count - vis_rows) top = count - vis_rows;
 
     for (int row = 0; row < vis_rows && top + row < count; row++) {
-        int i = top + row;
-        CwBusStop *st = &cw.pack->bus[i];
-        int sel = (i == cw.bus_idx);
+        CwBusStop *st = &cw.pack->bus[stops[top + row]];
+        int sel = (top + row == at);
         int here = (st->room == cw.pos.room);
         int vis = cw_is_visited(st->room);
         int ry = 140 + row * 54;
@@ -126,36 +132,33 @@ static void cw_bus_draw_menu(const CuratorPalette *P) {
         fill_rect(g_fb, 66, ry, 498, 48, border);
         fill_rect(g_fb, 68, ry + 2, 494, 44, bg);
 
-        /* Transit badge: AIR (International Flight BR/JP/US!), M1 (Metrô), 706/401/405 (City Bus) */
-        int is_flight = (st->line >= 250);
-        int is_metro = (!is_flight && st->line >= 200);
+        /* Transit badge: JR (Japan), BUS (USA), M1 (Metrô), 706/401/405 (City Bus) */
+        int is_metro = (land == 0 && st->line >= 200);
         unsigned lno = st->line < 100 ? (700u + st->line) : (300u + st->line);
         uint16_t badge_c = here ? RGB565(42, 118, 78) :
-                           is_flight ? RGB565(18, 122, 146) :
+                           land == 1 ? RGB565(18, 122, 84) :
+                           land == 2 ? RGB565(150, 52, 44) :
                            is_metro ? RGB565(178, 42, 48) :
                            (lno == 401 ? RGB565(132, 74, 38) :
                             lno == 405 ? RGB565(34, 108, 92) : RGB565(32, 78, 144));
         fill_rect(g_fb, 76, ry + 9, 46, 30, badge_c);
         char lnum[12];
-        if (is_flight) snprintf(lnum, sizeof(lnum), "VOO");
+        if (land) snprintf(lnum, sizeof(lnum), land == 1 ? "JR" : "BUS");
         else if (is_metro) snprintf(lnum, sizeof(lnum), "M1");
         else snprintf(lnum, sizeof(lnum), "%u", lno);
-        draw_role_text(g_fb, is_flight ? 81 : is_metro ? 87 : 83, ry + 15, 38, lnum, RGB565(255, 232, 118), TYPE_META);
+        draw_role_text(g_fb, land == 1 || is_metro ? 89 : 83, ry + 15, 38, lnum, RGB565(255, 232, 118), TYPE_META);
 
         /* Destination name & district description */
         draw_role_text(g_fb, 134, ry + 5, 300, cw_label(&st->name),
                        sel ? P->focus : P->text, TYPE_ACTION);
         draw_role_text(g_fb, 134, ry + 26, 316, cw_label(&st->desc), P->text2, TYPE_META);
 
-        /* Travel time, Badge gate, or "Aqui / Here" badge */
+        /* Travel time, or "Aqui / Here" badge */
         char tag[32];
-        int flight_need = is_flight ? ((st->room >= 114) ? 6 : 2) : 0;
         if (here) snprintf(tag, sizeof(tag), "%s", cw_lang("Aqui", "Here"));
-        else if (flight_need && cw_badge_count() < flight_need)
-            snprintf(tag, sizeof(tag), cw_lang("%d+ Insíg.", "%d+ Badges"), flight_need);
         else snprintf(tag, sizeof(tag), "+%u min%s", (unsigned)st->mins, vis ? " · OK" : "");
         draw_role_text(g_fb, 456, ry + 15, 102, tag,
-                       here ? P->positive : (flight_need && cw_badge_count() < flight_need) ? RGB565(242, 118, 96) :
+                       here ? P->positive :
                        (sel ? RGB565(255, 224, 92) : P->text2), TYPE_META);
     }
 
@@ -169,7 +172,7 @@ static void cw_bus_draw_menu(const CuratorPalette *P) {
     }
 
     int fx = draw_action_hint(g_fb, P, 66, 374, "^v", cw_lang("Parada", "Stop"));
-    fx = draw_action_hint(g_fb, P, fx, 374, glyph_confirm(), cw_lang("Embarcar", "Board bus"));
+    fx = draw_action_hint(g_fb, P, fx, 374, glyph_confirm(), cw_lang("Embarcar", "Board"));
     draw_action_hint(g_fb, P, fx, 374, glyph_back(), cw_lang("Voltar", "Cancel"));
 }
 
@@ -213,40 +216,8 @@ static void cw_bus_draw_ride(const CuratorPalette *P) {
         fill_rect(g_fb, tx - 4, 206, 26, 24, night ? RGB565(28, 56, 42) : RGB565(72, 152, 74));
     }
 
-    int is_flight = (cw.pack && cw.bus_dest >= 0 && cw.bus_dest < cw.pack->bus_count &&
-                     cw.pack->bus[cw.bus_dest].line >= 250);
-    int is_metro = (!is_flight && cw.pack && cw.bus_dest >= 0 && cw.bus_dest < cw.pack->bus_count &&
-                    cw.pack->bus[cw.bus_dest].line >= 200);
-    if (is_flight) {
-        /* International Flight above fluffy Pacific/Atlantic clouds! */
-        for (int y = 0; y < C_H; y++) {
-            int r = 24 + y / 4, g = 86 + y / 4, b = 186 + y / 7;
-            if (r > 255) r = 255; if (g > 255) g = 255; if (b > 255) b = 255;
-            fill_rect(g_fb, 0, y, C_W, 1, RGB565(r, g, b));
-        }
-        int cscroll = t * 14;
-        for (int i = -1; i < 9; i++) {
-            int cx = i * 110 - (cscroll % 110);
-            int cy = 280 + ((i * 29) & 47);
-            fill_rect(g_fb, cx, cy, 88, 22, RGB565(242, 248, 255));
-            fill_rect(g_fb, cx + 14, cy - 10, 56, 14, RGB565(250, 252, 255));
-        }
-        int px = 176 + (t < 14 ? (t - 14) * 14 : (t > total - 14 ? (t - (total - 14)) * 16 : 0));
-        int py = 186 + (((t / 6) & 1) ? 2 : 0);
-        /* 1996 Retro Jetliner (white fuselage, royal blue/gold stripe, swept wing & tail!) */
-        fill_rect(g_fb, px, py + 12, 248, 42, RGB565(242, 246, 252));
-        fill_rect(g_fb, px + 244, py + 20, 26, 28, RGB565(234, 240, 248));
-        fill_rect(g_fb, px + 266, py + 28, 12, 16, RGB565(224, 232, 242));
-        fill_rect(g_fb, px, py + 34, 262, 7, RGB565(26, 82, 164));
-        fill_rect(g_fb, px, py + 41, 256, 4, RGB565(248, 202, 64));
-        fill_rect(g_fb, px - 14, py - 24, 38, 44, RGB565(26, 82, 164));
-        fill_rect(g_fb, px - 6, py - 18, 24, 10, RGB565(248, 202, 64));
-        fill_rect(g_fb, px + 96, py + 48, 92, 18, RGB565(198, 208, 224));
-        fill_rect(g_fb, px + 114, py + 62, 40, 12, RGB565(132, 146, 168));
-        for (int w = 0; w < 10; w++)
-            fill_rect(g_fb, px + 36 + w * 18, py + 22, 10, 8, RGB565(64, 118, 168));
-        fill_rect(g_fb, px + 236, py + 18, 22, 12, RGB565(48, 86, 134));
-    } else if (is_metro) {
+    int land = cw_region(), is_metro = land == 1 || (land == 0 && cw.pack->bus[cw.bus_dest].line >= 200);
+    if (is_metro) {
         fill_rect(g_fb, 0, 268, C_W, 24, night ? RGB565(74, 72, 78) : RGB565(168, 162, 154));
         fill_rect(g_fb, 0, 292, C_W, 118, night ? RGB565(52, 48, 46) : RGB565(116, 102, 88));
         fill_rect(g_fb, 0, 410, C_W, 70, night ? RGB565(42, 46, 52) : RGB565(142, 136, 124));
@@ -269,8 +240,8 @@ static void cw_bus_draw_ride(const CuratorPalette *P) {
         }
     }
 
-    /* 16-bit 1996 Teresina Metrô Train OR City Bus (flights already drew jetliner above!) */
-    if (!is_flight) {
+    /* 16-bit 1996 Teresina Metrô Train OR City Bus */
+    {
     int bx = 155 + (t < 12 ? (t - 12) * 14 : (t > total - 12 ? (t - (total - 12)) * 16 : 0));
     int bump = ((t / (is_metro ? 4 : 3)) & 1) * (is_metro ? 1 : 2);
     int by = 248 + bump;
@@ -336,8 +307,8 @@ static void cw_bus_draw_ride(const CuratorPalette *P) {
     if (cw.pack && cw.bus_dest >= 0 && cw.bus_dest < cw.pack->bus_count) {
         CwBusStop *st = &cw.pack->bus[cw.bus_dest];
         char line[96];
-        if (is_flight) {
-            snprintf(line, sizeof(line), cw_lang("Voo Internacional · Rumo a %s...", "International Flight · Flying to %s..."),
+        if (land) {
+            snprintf(line, sizeof(line), land == 1 ? cw_lang("Trem · Rumo a %s...", "Train · Riding to %s...") : cw_lang("Ônibus · Indo para %s...", "Coach · Riding to %s..."),
                      cw_label(&st->name));
         } else if (is_metro) {
             snprintf(line, sizeof(line), cw_lang("Metrô de Teresina · Rumo a %s...", "Teresina Metro · Riding to %s..."),

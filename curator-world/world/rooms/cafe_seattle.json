@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_lanchonete",
+      "floor_cafe_seattle",
       0,
       0,
       20,
@@ -31,8 +31,8 @@
       ],
       "to": "seattle_rain",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
@@ -40,19 +40,18 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "tv_lia",
-      "x": 12,
-      "y": 8,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "cafe_seattle_pista"
-        ]
-      }
+      "prop_id": "cafe",
+      "x": 2,
+      "y": 12
     },
     {
-      "prop_id": "fan",
-      "x": 17,
+      "prop_id": "cafe",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "cafe",
+      "x": 13,
       "y": 12
     }
   ],
@@ -70,6 +69,17 @@
         11,
         2
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 13,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "cafe_seattle_pista"
+      ]
     }
-  ]
+  ],
+  "region": "us"
 }

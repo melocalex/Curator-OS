@@ -1,6 +1,6 @@
 {
   "key": "west_hall",
-  "pt": "E3 · West Hall",
+  "pt": "E3 · Pavilhão Oeste",
   "en": "E3 · West Hall",
   "w": 640,
   "h": 480,
@@ -31,31 +31,14 @@
       ],
       "to": "la_oeste",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "west_hall_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_west_hall",
@@ -70,6 +53,34 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "west_hall_pista"
+      ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_f_zero",
+    "snes_super_mario_kart",
+    "snes_donkey_kong_country_2",
+    "snes_super_punch_out",
+    "snes_yoshis_island",
+    "snes_zelda_alttp",
+    "snes_star_fox",
+    "snes_mega_man_x",
+    "snes_super_metroid",
+    "gb_zelda_links_awakening",
+    "snes_killer_instinct",
+    "snes_chrono_trigger",
+    "snes_pilotwings",
+    "snes_kirby_super_star",
+    "gb_tetris"
   ]
 }

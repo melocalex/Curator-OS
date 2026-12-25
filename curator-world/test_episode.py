@@ -3,6 +3,7 @@ import struct
 import unittest
 import zlib
 
+import crowds
 from build import compile_world, read
 from composer import compose_all_rooms, load, cut
 
@@ -33,13 +34,14 @@ class LivingWorldCW05(unittest.TestCase):
         for r in rooms:
             if r["indoor"]:
                 continue
-            cols, rows = r["w"] // 32, r["h"] // 32
+            cols = r["w"] // 32
             y0 = r["bounds"][1]
             for dx, dy, dw, dh, dest, tx, ty, facing in r["doors"]:
                 if by_key[dest]["indoor"]:
                     continue
-                dcols, drows = by_key[dest]["w"] // 32, by_key[dest]["h"] // 32
+                dcols = by_key[dest]["w"] // 32
                 dy0 = by_key[dest]["bounds"][1]
+                y1, dy1 = y0 + r["bounds"][3], dy0 + by_key[dest]["bounds"][3]
                 if dx == 0:
                     self.assertGreaterEqual(tx, dcols - 4, f"{r['key']}->{dest} west exit must arrive on east")
                     self.assertEqual(facing, 3, f"{r['key']}->{dest} west exit must face west")
@@ -47,9 +49,9 @@ class LivingWorldCW05(unittest.TestCase):
                     self.assertLessEqual(tx, 3, f"{r['key']}->{dest} east exit must arrive on west")
                     self.assertEqual(facing, 2, f"{r['key']}->{dest} east exit must face east")
                 elif dy <= y0 and dh == 1:
-                    self.assertGreaterEqual(ty, drows - 4, f"{r['key']}->{dest} north exit must arrive on south")
+                    self.assertGreaterEqual(ty, dy1 - 4, f"{r['key']}->{dest} north exit must arrive on south")
                     self.assertEqual(facing, 1, f"{r['key']}->{dest} north exit must face north")
-                elif dy >= rows - 1 and dh == 1:
+                elif dy >= y1 - 1 and dh == 1:
                     self.assertLessEqual(ty, dy0 + 3, f"{r['key']}->{dest} south exit must arrive on north")
                     self.assertEqual(facing, 0, f"{r['key']}->{dest} south exit must face south")
 
@@ -74,6 +76,17 @@ class LivingWorldCW05(unittest.TestCase):
             count = sum(start<=hr<end if start<end else hr>=start or hr<end for start,end in windows)
             self.assertEqual(count,1,hr)
 
+    def test_lia_and_her_dog_every_hour_of_the_week(self):
+        rooms = compose_all_rooms()
+        for day in range(7):
+            for hr in range(24):
+                here = [(r["key"], sp[4]) for r in rooms for i, sp in enumerate(r["spots"])
+                        if (r["spot_days"].get(i) or 127) >> day & 1 and (sp[11] <= hr < sp[12] if sp[11] < sp[12] else hr >= sp[11] or hr < sp[12])]
+                lia = [room for room, actor in here if str(actor).startswith("lia")]
+                dog = [room for room, actor in here if str(actor).startswith("fuba")]
+                self.assertEqual(len(lia), 1, (day, hr, lia))
+                self.assertEqual(dog, lia, (day, hr))
+
     def test_cast_and_directions(self):
         cast = load("cast.json")
         for key in load("index.json"):
@@ -86,6 +99,7 @@ class LivingWorldCW05(unittest.TestCase):
         rooms = compose_all_rooms()
         actors = build_cast_and_cars(read("direction.json"))[-1]
         data = read("sabado.json")
+        crowds.install(data["nodes"])
         broken = {**actors,"nanda":(12,1,1)}
         with self.assertRaisesRegex(ValueError,"missing frames"):
             validate_cw05(rooms,data,broken)
@@ -109,9 +123,9 @@ class LivingWorldCW05(unittest.TestCase):
         from atelier import edit
         room = load("rooms/padaria.json")
         with self.assertRaises(ValueError):
-            edit(room,[dict(op="remove",id="mesa")])
-        edit(room,[dict(op="move",id="quadro",to=[13,11])])
-        self.assertEqual(next(o["x"] for o in room["objects"] if o["prop_id"]=="quadro"),13)
+            edit(room,[dict(op="remove",id="pizzaria_mesa_96")])
+        edit(room,[dict(op="move",id="padaria_vitrine_96",to=[8,8])])
+        self.assertEqual(next(o["x"] for o in room["objects"] if o["prop_id"]=="padaria_vitrine_96"),8)
 
     def test_tuning_limits(self):
         from unittest.mock import patch

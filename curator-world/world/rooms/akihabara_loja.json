@@ -1,7 +1,7 @@
 {
   "key": "akihabara_loja",
-  "pt": "Super Potato · Akihabara 1989 (JP)",
-  "en": "Super Potato Retro · Akihabara (JP)",
+  "pt": "Super Potato · Akihabara (JP)",
+  "en": "Super Potato · Akihabara (JP)",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -24,30 +24,16 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "akihabara",
       "arrival": [
-        5,
-        10,
-        0
-      ]
-    },
-    {
-      "area": [
-        1,
-        9,
         2,
-        1
-      ],
-      "to": "electric_sul",
-      "arrival": [
-        14,
-        21,
-        1
+        9,
+        0
       ]
     }
   ],
@@ -56,7 +42,7 @@
   "spots": [
     {
       "x": 9,
-      "y": 7,
+      "y": 5,
       "w": 2,
       "h": 1,
       "label": "Vitrine Game Boy 1989 / 1989 Game Boy Case",
@@ -64,5 +50,6 @@
         "jp_potato_89"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

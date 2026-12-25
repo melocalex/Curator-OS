@@ -29,7 +29,17 @@
     "nave": "snes_star_fox",
     "ourico": "sega_sonic_knuckles",
     "torneio": "snes_mortal_kombat_ii",
-    "rua_luta": "snes_final_fight"
+    "rua_luta": "snes_final_fight",
+    "monica": "SMS_monica_no_castelo_do_dragao",
+    "encanador": "nes_super_mario_bros_3",
+    "contra": "nes_contra",
+    "colunas": "gg_columns",
+    "chaotix": "32x_knuckles_chaotix",
+    "blocos": "gb_tetris",
+    "sapo": "SMS_sapo_xule_o_mestre_do_kung_fu",
+    "ourico2": "gg_sonic_the_hedgehog_2",
+    "bolso": "ngpc_sonic_the_hedgehog_pocket_adventure",
+    "gorilas": "ports_gorillas"
   },
   "nodes": {
     "nanda": {
@@ -450,8 +460,8 @@
     },
     "raimundo": {
       "who": "Seu Raimundo",
-      "pt": "Bom dia, campeão! Chegou revista nova de detonado de Super Nintendo. Dá uma olhada nas prateleiras dos lados!",
-      "en": "Morning, champ! Fresh Super Nintendo strategy guides just arrived. Browse the racks on both sides!",
+      "pt": "Bom dia, campeão! Chegou revista nova de detonado de Super Nintendo. Dá uma olhada nas prateleiras!",
+      "en": "Morning, champ! Fresh Super Nintendo strategy guides just arrived. Have a look at the shelves!",
       "options": []
     },
     "estante": {
@@ -474,8 +484,42 @@
     },
     "corsa": {
       "who": "R. Raimundo Lima",
-      "pt": "Um sedã prata anos 90 estacionado na sombra, com o porta-malas recém-arrumado pelo Seu Antônio.",
-      "en": "A 90s silver sedan parked in the shade along Raimundo Lima, trunk freshly packed by Seu Antônio.",
+      "pt": "Um hatch prata novinho estacionado na sombra, com o porta-malas recém-arrumado pelo Seu Antônio.",
+      "en": "A shiny new silver hatchback parked in the shade along Raimundo Lima, trunk freshly packed by Seu Antônio.",
+      "options": [
+        [
+          "Dirigir Corsa 96",
+          "Drive 96 Corsa",
+          "@car"
+        ],
+        [
+          "Deixar estacionado",
+          "Leave parked",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "corsa_picarra": {
+      "who": "Av. Miguel Rosa",
+      "pt": "O dono do Corsa foi cortar o cabelo e deixou a chave na ignição. “Dá uma volta, mas traz de volta!”",
+      "en": "The Corsa’s owner is getting a haircut and left the key in it. “Take it for a spin. Just bring it back!”",
+      "options": [
+        [
+          "Dirigir Corsa 96",
+          "Drive 96 Corsa",
+          "@car"
+        ],
+        [
+          "Deixar estacionado",
+          "Leave parked",
+          "fechar_conversa"
+        ]
+      ]
+    },
+    "corsa_tio": {
+      "who": "Corsa do Tio / Uncle’s Corsa",
+      "pt": "O Corsa do tio, lavado hoje cedo e parado na porta de casa. Ele deixa dirigir, mas confere a quilometragem.",
+      "en": "Uncle’s Corsa, washed this morning and parked right outside the house. He lets you drive it, but he checks the mileage.",
       "options": [
         [
           "Dirigir Corsa 96",
@@ -491,8 +535,8 @@
     },
     "cadeira_boa": {
       "who": "Cadeira de Palha / Wicker Chair",
-      "pt": "A famosa cadeira boa da cozinha — agora dá pra passar por trás dela até a televisão sem esbarrar!",
-      "en": "The famous good kitchen chair — now with plenty of room to walk right behind it to the TV!",
+      "pt": "A cadeira boa da vó! Ela diz que qualquer um pode sentar, desde que já tenha lavado o pé.",
+      "en": "Grandma's good chair! She says anybody can sit in it, as long as they've washed their feet.",
       "options": []
     },
     "hotdog": {
@@ -588,7 +632,7 @@
       "options": []
     },
     "padaria": {
-      "who": "Padaria da Avenida",
+      "who": "Padaria da Avenida / Avenue Bakery",
       "pt": "Cheirinho de pão francês quentinho e bolo de macaxeira saindo do forno na Av. Juarez Távora!",
       "en": "Fresh warm rolls and cassava cake straight out of the oven along Av. Juarez Távora!",
       "options": [
@@ -600,9 +644,9 @@
       ]
     },
     "farmacia": {
-      "who": "Farmácia do Bairro",
-      "pt": "Balança antiga na entrada e calendário de papel na parede. Todo mundo do Parque Piauí conhece o farmacêutico.",
-      "en": "Old scale by the door and a paper wall calendar. Everyone in Parque Piauí knows the pharmacist by name.",
+      "who": "Farmácia do Parque / Parque Pharmacy",
+      "pt": "Quer se pesar? A balança é ali, de graça. Metade do Parque Piauí só entra aqui por causa dela!",
+      "en": "Want to weigh yourself? The scale's right there, no charge. Half of Parque Piauí only comes in for that!",
       "options": [
         [
           "Dica de jogo",
@@ -612,7 +656,7 @@
       ]
     },
     "eletronica": {
-      "who": "Eletrônica & Consertos",
+      "who": "Eletrônica & Consertos / Electronics & Repairs",
       "pt": "Cheiro de solda e TVs de tubo na bancada! Aqui consertam controle de Super Nintendo e destravam fita que não pega.",
       "en": "Smell of solder and CRT TVs on the bench! They fix SNES controllers and revive stubborn cartridges here.",
       "options": [
@@ -624,9 +668,9 @@
       ]
     },
     "comercial": {
-      "who": "Comercial da Esquina",
-      "pt": "Caixas de refrigerante empilhadas na calçada — ponto clássico na esquina vindo da Praça da Faveira.",
-      "en": "Soda crates stacked on the sidewalk — the classic corner grocery right down from Praça da Faveira.",
+      "who": "Comercial da Dona Rita / Dona Rita's General Store",
+      "pt": "Na fachada tá Comercial, na placa aqui dentro tá Mercearia do Bairro. O povo só diz “vou ali na Rita”. E tu, vai levar o quê?",
+      "en": "The front says Comercial, the sign in here says Mercearia do Bairro. Folks just say “I'm off to Rita's.” So, what'll it be?",
       "options": [
         [
           "Dica de jogo",
@@ -636,25 +680,25 @@
       ]
     },
     "feira_frutas": {
-      "who": "Feira do Parque Piauí",
+      "who": "Feira do Parque Piauí / Parque Piauí Street Market",
       "pt": "Mangas maduras, caju fresquinho, banana prata e melancia doce — a feira mais animada da Zona Sul de Teresina!",
       "en": "Ripe mangoes, fresh cashew fruit, sweet bananas, and watermelons — the liveliest market in South Teresina!",
       "options": []
     },
     "feira_barro": {
-      "who": "Barraca de Cerâmica",
-      "pt": "Filtros de barro, potes e panelas do Poti Velho pra deixar a água geladinha nesse calor.",
-      "en": "Handcrafted clay water filters and terracotta pots to keep water icy cool in the Teresina heat.",
+      "who": "Verduras & Tecidos / Greens & Cloth",
+      "pt": "Coentro, quiabo, maxixe e tomate colhido hoje cedo! E na barraca do lado tem chita por metro, toalha e pano de prato.",
+      "en": "Cilantro, okra, gherkins and tomatoes picked this morning! And the next stall sells printed cotton by the meter, towels and dishcloths.",
       "options": []
     },
     "lanchonete_merc": {
-      "who": "Lanchonete do Mercado",
+      "who": "Lanchonete do Mercado / Market Snack Bar",
       "pt": "Cajuína bem gelada, coxinha quentinha e café coado na hora! Quer levar um salgado pra voltar jogando?",
       "en": "Ice-cold cajuína, hot coxinhas, and freshly brewed coffee! Grabbing a snack before heading back to play?",
       "options": []
     },
     "box_fitas": {
-      "who": "Box de Troca de Fitas",
+      "who": "Box de Troca de Fitas / Cartridge Swap Stall",
       "pt": "Olha esse tesouro escondido no Mercado! Cartuchos usados, controles e uma TV de tubo ligada rodando Streets of Rage 2!",
       "en": "What a hidden gem inside the Market! Used cartridges, gamepads, and a little CRT running Streets of Rage 2!",
       "options": [
@@ -671,9 +715,15 @@
       ]
     },
     "hortifruti": {
-      "who": "Hortifrúti & Temperos",
+      "who": "Hortifrúti & Temperos / Produce & Spices",
       "pt": "Cheiro de cheiro-verde, pimenta-de-cheiro e temperos em potes de vidro — a Vó Lia sempre compra aqui pro almoço.",
       "en": "Fresh herbs, sweet peppers, and glass spice jars — Grandma Lia always shops right here for Sunday lunch.",
+      "options": []
+    },
+    "mercado_acougue": {
+      "who": "Açougue do Mercado / Market Butcher",
+      "pt": "Carne boa acaba cedo. Quem acorda tarde só encontra o balcão lavado e o cheiro de sabão.",
+      "en": "The good meat goes early. Late risers only find a clean counter and the smell of soap.",
       "options": []
     },
     "q30": {
@@ -701,9 +751,9 @@
       ]
     },
     "antonieta": {
-      "who": "Portão da escola / School gate",
-      "pt": "Na saída a gente anotava as senhas no verso da tabuada. Um zero no lugar da letra O e lá ia o sábado.",
-      "en": "After school we wrote passwords on the back of our times tables. One zero instead of an O and there went Saturday.",
+      "who": "Mesa da professora / Teacher's Desk",
+      "pt": "Uma pilha de tabuada pra corrigir. No verso da minha tem uma senha de jogo. Botei um zero no lugar da letra O e lá se foi o sábado.",
+      "en": "A stack of times tables to grade. There's a game password on the back of mine. I put a zero instead of an O, and there went my Saturday.",
       "options": [
         [
           "Dica de jogo",
@@ -919,7 +969,7 @@
       "otherwise": "socorro_recibo"
     },
     "box_recibo": {
-      "who": "Box 96",
+      "who": "Box 96 / Stall 96",
       "pt": "O recibo azul! Aqui está o Goof Troop da Rebobina. Devolva ao Dito pra liberar a partida.",
       "en": "The blue receipt! Here’s Rebobina’s Goof Troop. Bring it to Dito to unlock the game.",
       "options": [],
@@ -928,9 +978,9 @@
       "grant": "resgate"
     },
     "box_volta": {
-      "who": "Box 96",
-      "pt": "A fita já está com você. Tem outra dupla na prateleira.",
-      "en": "You already picked it up. There’s another two-player game on the shelf.",
+      "who": "Box 96 / Stall 96",
+      "pt": "A fita já está com você. Tem outra dupla aqui na banca.",
+      "en": "You already picked it up. There’s another two-player game on the table.",
       "options": [
         [
           "Ver a outra fita",
@@ -1148,7 +1198,7 @@
       ]
     },
     "rent_home": {
-      "who": "Meu quarto / My room",
+      "who": "Sala de casa / Front room",
       "pt": "A TV tá livre. Qual vai ser?",
       "en": "The TV is free. What are you playing?",
       "options": [
@@ -1182,7 +1232,7 @@
       ]
     },
     "cajuina_gelada": {
-      "who": "Lanchonete do Caju",
+      "who": "Lanchonete do Caju / Caju Snack Bar",
       "pt": "Garrafas douradas de cajuína gelada suando no balcão — o melhor remédio pros 39°C de Teresina.",
       "en": "Golden bottles of ice-cold cajuína beading with condensation — the finest cure for Teresina's 39°C heat.",
       "options": []
@@ -1206,8 +1256,20 @@
     },
     "campinho_bola": {
       "who": "Campinho da Quadra 61",
-      "pt": "Bola de capotão gasta de tanto quicar no barro vermelho. Duas sandálias marcam a trave do fundo.",
-      "en": "A scuffed leather ball worn smooth by the red clay pitch. Two flip-flops mark the far goalpost.",
+      "pt": "Bola de capotão gasta de tanto quicar no barro vermelho. A trave são duas sandálias, quando alguém topa jogar descalço.",
+      "en": "A scuffed leather ball worn smooth by the red clay pitch. The goalposts are two flip-flops, whenever somebody agrees to play barefoot.",
+      "options": [
+        [
+          "Bater uma partida",
+          "Kick off a match",
+          "!futebol"
+        ]
+      ]
+    },
+    "parque_bola": {
+      "who": "Bola do Parque / Park Ball",
+      "pt": "Uma bola largada no campinho de terra. Ninguém aparece pra buscar, e todo mundo que passa dá um chute.",
+      "en": "A ball left on the little dirt pitch. Nobody ever comes to get it, and everybody who walks by gives it a kick.",
       "options": [
         [
           "Bater uma partida",
@@ -1218,7 +1280,7 @@
     },
     "clara_parada": {
       "who": "Clara",
-      "pt": "O Linha 706 Parque Piauí–Centro tá quase encostando! Vai pro Fliperama da Praça da Bandeira, pra Av. Frei Serafim ou pra Beira-Rio Poty?",
+      "pt": "A Linha 706 Parque Piauí–Centro tá quase encostando! Vai pro Fliperama da Praça da Bandeira, pra Av. Frei Serafim ou pra Beira-Rio Poty?",
       "en": "Line 706 Parque Piauí–Downtown is pulling up! Heading to the Bandeira Sq Arcade, Frei Serafim Ave, or Poty Riverfront?",
       "options": [
         [
@@ -1234,9 +1296,21 @@
       ]
     },
     "horario_onibus": {
-      "who": "Parada da Juarez · Linha 706",
-      "pt": "Ônibus Urbano de Teresina — Linha 706: Parque Piauí · Praça da Bandeira · Av. Frei Serafim · Beira-Rio Poty.",
-      "en": "Teresina City Bus — Line 706: Parque Piauí · Bandeira Square · Frei Serafim Ave · Poty Riverfront.",
+      "who": "Linha 706 / Line 706",
+      "pt": "Ônibus Urbano de Teresina — Linha 706: Praça do CSU · Av. Juarez · Integração · Hospital · Mercado Central · Praça da Bandeira · Av. Frei Serafim · Beira-Rio Poty.",
+      "en": "Teresina City Bus — Line 706: CSU Square · Juarez Ave · Integration Square · Hospital · Central Market · Bandeira Square · Frei Serafim Ave · Poty Riverfront.",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "horario_405": {
+      "who": "Linha 405 / Line 405",
+      "pt": "Linha 405: Integração · Potycabana · Teresina Shopping · UFPI. De vinte em vinte minutos, quando o motorista não para pra tomar caldo de cana.",
+      "en": "Line 405: Integration Square · Potycabana · Teresina Shopping · UFPI. Every twenty minutes, unless the driver stops for sugarcane juice.",
       "options": [
         [
           "Embarcar no ônibus",
@@ -1258,7 +1332,7 @@
       ]
     },
     "placa_celso": {
-      "who": "Av. Celso Pinheiro",
+      "who": "Av. Celso Pinheiro / Celso Pinheiro Avenue",
       "pt": "Rua de trás da Praça da Faveira — liga a Parada da Juarez até a saída da zona sul de Teresina.",
       "en": "The avenue behind Faveira Square — linking Juarez Bus Stop across south Teresina.",
       "options": []
@@ -1287,7 +1361,7 @@
       ]
     },
     "comercial_lista": {
-      "who": "Lista de Compras da Vó",
+      "who": "Lista de Compras da Vó / Grandma's Shopping List",
       "pt": "Dona Rita já separou no saco pardo: café torrado, farinha d'água, rapadura e duas garrafas de cajuína. No balcão, o filho dela só fala de Super Metroid.",
       "en": "Dona Rita packed the brown paper bag: roasted coffee, cassava flour, rapadura, and two cajuínas. Behind the counter her son raves about Super Metroid.",
       "options": [
@@ -1304,7 +1378,7 @@
       ]
     },
     "farmacia_calor": {
-      "who": "Dica de Teresina 39°C",
+      "who": "Dica de Teresina 39°C / 39°C Teresina Tip",
       "pt": "Meio-dia no Parque Piauí não perdoa: filtro de barro cheio, água gelada e ventilador no máximo enquanto pilota a nave de Star Fox.",
       "en": "Noon in Parque Piauí shows no mercy: clay water filter full, cold water, and fan on max while piloting the Star Fox Arwing.",
       "options": [
@@ -1321,7 +1395,7 @@
       ]
     },
     "oficina_pedal": {
-      "who": "Bicicletaria da Q.30",
+      "who": "Bicicletaria da Q.30 / Block 30 Bike Shop",
       "pt": "Corrente lubrificada e pneu calibrado pra voar nas quadras! Velocidade assim só lembra Sonic & Knuckles no Mega Drive.",
       "en": "Chain oiled and tires pumped to fly down the blocks! Speed like this reminds everyone of Sonic & Knuckles on Genesis.",
       "options": [
@@ -1338,7 +1412,7 @@
       ]
     },
     "venda_fliper": {
-      "who": "Mercearia & Fliperama",
+      "who": "Mercearia & Fliperama / Corner Store Arcade",
       "pt": "Guaraná de garrafa retornável e fichas separadas pro desafio de sábado: Mortal Kombat II ou Final Fight na trave!",
       "en": "Returnable-bottle guaraná and arcade tokens stacked for Saturday's showdown: Mortal Kombat II or Final Fight!",
       "options": [
@@ -1355,7 +1429,7 @@
       ]
     },
     "lanchonete_refri": {
-      "who": "Geladeira da Lanchonete",
+      "who": "Geladeira da Lanchonete / Snack Bar Fridge",
       "pt": "Cajuína, guaraná e suco de acerola tinindo de gelados. Perfeito pra comemorar uma vitória em Final Fight.",
       "en": "Ice-cold cajuína, guaraná, and acerola juice. Perfect after beating a stage in Final Fight.",
       "options": [
@@ -1367,7 +1441,7 @@
       ]
     },
     "parada_centro": {
-      "who": "Parada da Bandeira · Linha 706",
+      "who": "Parada da Bandeira · Linha 706 / Bandeira Square Stop · Line 706",
       "pt": "Centro de Teresina! Daqui sai ônibus direto de volta pro Parque Piauí, pra Av. Frei Serafim ou pra Beira-Rio Poty.",
       "en": "Downtown Teresina! Direct buses back to Parque Piauí, Frei Serafim Ave, or Poty Riverfront.",
       "options": [
@@ -1379,13 +1453,13 @@
       ]
     },
     "praca_bandeira_info": {
-      "who": "Praça da Bandeira · Centro",
-      "pt": "Coração do comércio de Teresina em 1996: gente descendo do ônibus, camelôs vendendo pilhas e o barulho das fichas no Fliperama da esquina.",
-      "en": "The beating heart of 1996 downtown Teresina: commuters stepping off buses, street stalls, and arcade tokens clinking on the corner.",
+      "who": "Praça da Bandeira · Centro / Bandeira Square · Downtown",
+      "pt": "Coração do comércio de Teresina em 1996: gente descendo do ônibus, camelô vendendo fita e pilha, e o barulho das fichas no Fliperama da esquina.",
+      "en": "The beating heart of 1996 downtown Teresina: commuters stepping off buses, stalls selling tapes and batteries, and arcade tokens clinking on the corner.",
       "options": []
     },
     "fliper_fichas": {
-      "who": "Fliperama do Centro",
+      "who": "Fliperama do Centro / Downtown Arcade",
       "pt": "Três fichas por um real! A fila no gabinete de Street Fighter II e Mortal Kombat II vira a esquina no sábado à tarde.",
       "en": "Three tokens for one real! The line for Street Fighter II and Mortal Kombat II wraps around the corner on Saturday afternoons.",
       "options": [
@@ -1402,7 +1476,7 @@
       ]
     },
     "fliper_luta": {
-      "who": "Gabinete de Luta",
+      "who": "Gabinete de Luta / Fighter Cabinet",
       "pt": "Manche meio gasto de tanto Hadouken e fatality! Coloca a ficha no vidro pra garantir a próxima.",
       "en": "Joystick well worn from endless Hadoukens and fatalities! Place your token on the glass to call next.",
       "options": [
@@ -1419,9 +1493,9 @@
       ]
     },
     "fliper_acao": {
-      "who": "Gabinete Clássico",
-      "pt": "Tubo CRT brilhando forte no fundo do salão — tem Final Fight e Sunset Riders pra jogar em dupla!",
-      "en": "Bright CRT glowing at the back of the arcade — Final Fight and Sunset Riders ready for co-op!",
+      "who": "Gabinete Clássico / Classic Cabinet",
+      "pt": "Essa aqui é pra jogar em dupla: Final Fight ou Sunset Riders. Quem perder primeiro paga a próxima ficha!",
+      "en": "This one's for two players: Final Fight or Sunset Riders. First one out buys the next token!",
       "options": [
         [
           "Jogar Final Fight",
@@ -1436,7 +1510,7 @@
       ]
     },
     "galeria_balcao": {
-      "who": "Galeria de Cartuchos",
+      "who": "Galeria de Cartuchos / Cartridge Gallery",
       "pt": "Troca e venda de fitas usadas no Centro de Teresina! Trouxeram cartuchos japoneses e americanos novinhos hoje.",
       "en": "Used cartridge trade shop in downtown Teresina! Fresh SNES and Genesis carts just arrived today.",
       "options": [
@@ -1453,7 +1527,7 @@
       ]
     },
     "galeria_rpg": {
-      "who": "Prateleira de RPGs",
+      "who": "Prateleira de RPGs / RPG Shelf",
       "pt": "Cartuchos com bateria interna salvando direitinho: Chrono Trigger e The Legend of Zelda: A Link to the Past.",
       "en": "Battery-backed RPG carts with saves intact: Chrono Trigger and The Legend of Zelda: A Link to the Past.",
       "options": [
@@ -1470,7 +1544,7 @@
       ]
     },
     "galeria_raras": {
-      "who": "Vitrine de Raridades 16-bit",
+      "who": "Vitrine de Raridades 16-bit / 16-bit Rarities Case",
       "pt": "Peças cobiçadas da galeria: Super Metroid, Super Castlevania IV e Mega Man X com encarte original.",
       "en": "Prized 16-bit showcase: Super Metroid, Super Castlevania IV, and Mega Man X with original manuals.",
       "options": [
@@ -1487,7 +1561,7 @@
       ]
     },
     "parada_frei": {
-      "who": "Parada Frei Serafim · Linha 706",
+      "who": "Parada Frei Serafim · Linha 706 / Frei Serafim Stop · Line 706",
       "pt": "Canteiro central da Av. Frei Serafim — a avenida mais famosa de Teresina! Pegue o ônibus pra qualquer ponto da cidade.",
       "en": "Central promenade of Frei Serafim Ave — Teresina's most famous boulevard! Catch the bus across town.",
       "options": [
@@ -1499,13 +1573,13 @@
       ]
     },
     "canteiro_info": {
-      "who": "Av. Frei Serafim",
+      "who": "Av. Frei Serafim / Frei Serafim Avenue",
       "pt": "Sombras longas no canteiro central entre as duas pistas. Para oeste fica o Centro; para leste a ponte sobre o Rio Poty.",
       "en": "Long leafy shadows along the central promenade between both lanes. West leads to Downtown; east to the Poty River.",
       "options": []
     },
     "sorvete_buriti": {
-      "who": "Sorveteria Frei Serafim",
+      "who": "Sorveteria Frei Serafim / Frei Serafim Ice Cream",
       "pt": "Picolé cremoso de buriti, cajá e bacuri bem gelado! Ninguém enfrenta o sol de Teresina sem parar aqui.",
       "en": "Creamy buriti, cajá, and bacuri popsicles! Nobody braves Teresina's sun without stopping here.",
       "options": [
@@ -1522,7 +1596,7 @@
       ]
     },
     "sorvete_taca": {
-      "who": "Taça de Bacuri",
+      "who": "Taça de Bacuri / Bacuri Sundae",
       "pt": "Taça generosa de sorvete de bacuri com cobertura de caju. Energia pura pra encarar Aladdin ou Sonic & Knuckles!",
       "en": "Generous bacuri sundae topped with cashew syrup. Pure fuel for Aladdin or Sonic & Knuckles!",
       "options": [
@@ -1539,7 +1613,7 @@
       ]
     },
     "parada_poty": {
-      "who": "Parada Beira-Rio · Linha 706",
+      "who": "Parada Beira-Rio · Linha 706 / Riverfront Stop · Line 706",
       "pt": "Av. Raul Lopes na beira do Rio Poty! O vento do rio refresca o fim de tarde. Quer pegar o ônibus?",
       "en": "Raul Lopes Ave along the Poty River! The river breeze cools the afternoon. Ready to catch the bus?",
       "options": [
@@ -1551,15 +1625,15 @@
       ]
     },
     "rio_poty_info": {
-      "who": "Orla do Rio Poty",
+      "who": "Orla do Rio Poty / Poty Riverfront",
       "pt": "Brisa constante soprando do Rio Poty. Subindo a alameda ao norte você chega no Mirante do Parque da Cidade.",
       "en": "Steady breeze blowing off the Poty River. Head north up the path to reach City Park Overlook.",
       "options": []
     },
     "coco_mirante": {
-      "who": "Água de Coco Gelada",
-      "pt": "Coco verde gelado aberto na hora no Parque da Cidade! Ótimo pra descansar depois de pedalar ou correr.",
-      "en": "Chilled green coconut cracked fresh at City Park! Great after a bike ride or jog.",
+      "who": "Banca de Frutas / Fruit Stall",
+      "pt": "Banana, laranja, abacaxi e melancia cortada na hora! Depois de pedalar nesse sol, uma fatia dessas salva o dia.",
+      "en": "Bananas, oranges, pineapple and watermelon sliced on the spot! After a bike ride in this sun, one slice saves the day.",
       "options": [
         [
           "Jogar Mario Kart",
@@ -1575,12 +1649,12 @@
     },
     "mirante_info": {
       "who": "Parque da Cidade · Mirante",
-      "pt": "Daqui se vê o encontro dos bairros de Teresina sob o céu azul-forte do Piauí — do Parque Piauí ao sul até o Rio Poty.",
-      "en": "From here you can see Teresina's neighborhoods under Piauí's deep blue sky — from Parque Piauí south to the Poty River.",
+      "pt": "Daqui dá pra seguir o Parnaíba com o dedo até o Encontro dos Rios, lá pro lado do nascente, onde o Poty chega. Nesse calor, só de olhar já refresca.",
+      "en": "From here you can trace the Parnaíba with your finger, east to the Meeting of Rivers, where the Poty flows in. In this heat, just looking at it cools you down.",
       "options": []
     },
     "quiosque_tapioca": {
-      "who": "Quiosque do Poty",
+      "who": "Lanchonete do Parque da Cidade / City Park Snack Bar",
       "pt": "Tapioca quentinha com manteiga da terra e queijo coalho! A turma da Zona Leste se reúne aqui pra trocar dicas de jogos.",
       "en": "Warm tapioca with local butter and coalho cheese! East-side kids gather here to swap game tips.",
       "options": [
@@ -1590,16 +1664,16 @@
           "!nave"
         ],
         [
-          "Jogar Mega Man X",
-          "Play Mega Man X",
-          "!megaman"
+          "Jogar Columns no Game Gear",
+          "Play Columns on Game Gear",
+          "!colunas"
         ]
       ]
     },
     "quiosque_jogos": {
-      "who": "Estante do Quiosque",
-      "pt": "Revistas Ação Games e SuperGamePower empilhadas junto com Rock n' Roll Racing e Super Mario World!",
-      "en": "Brazilian Ação Games and SuperGamePower magazines stacked beside Rock n' Roll Racing and Super Mario World!",
+      "who": "Estante da Lanchonete / Snack Bar Game Shelf",
+      "pt": "Rock n' Roll Racing, Super Mario World e mais um monte de fita na prateleira. Pediu tapioca, joga enquanto espera.",
+      "en": "Rock n' Roll Racing, Super Mario World and plenty more on the shelf. Order a tapioca and you play while you wait.",
       "options": [
         [
           "Jogar Rock n' Roll Racing",
@@ -1637,7 +1711,7 @@
       ]
     },
     "armazem_tv": {
-      "who": "TV de Vitrine · 20\"",
+      "who": "TV de Vitrine · 20\" / Display TV · 20\"",
       "pt": "Televisão de tubo novinha ligada no controle do balcão! Dá pra testar Mega Man X ou Rock n' Roll Racing antes de sair.",
       "en": "Brand-new 20-inch CRT hooked up to the demo pad! Test Mega Man X or Rock n' Roll Racing right in the aisle.",
       "options": [
@@ -1654,7 +1728,7 @@
       ]
     },
     "parada_br316": {
-      "who": "Av. Wall Ferraz · BR-316",
+      "who": "Av. Wall Ferraz · BR-316 / Wall Ferraz Ave · BR-316",
       "pt": "Grande avenida expressa da Zona Sul! Subindo ao norte você chega direto no Estádio Albertão; descendo ao sul entra na Av. Conselheiro Alcides Nunes.",
       "en": "Major south-side expressway! Walk north straight to Albertão Stadium, south to Alcides Nunes Ave, or hop on the bus.",
       "options": [
@@ -1678,19 +1752,24 @@
       "options": []
     },
     "colegio_mural": {
-      "who": "Colégio São José",
-      "pt": "Mural de recados da gincana escolar e torneio de futebol interclasses! No recreio todo mundo troca senha de fase.",
-      "en": "School bulletin board for the science fair and soccer tournament! Everyone swaps cheat codes here at recess.",
+      "who": "Colégio São José / São José School",
+      "pt": "Em cima da mesa, a lista da gincana e a tabela do interclasses de futebol. No recreio todo mundo troca senha de fase.",
+      "en": "On the desk, the sign-up sheet for the school games and the class soccer bracket. At recess everyone trades level passwords.",
       "options": [
         [
           "Jogar Bomberman 2",
           "Play Bomberman 2",
           "!bomba"
+        ],
+        [
+          "Jogar Tetris no Game Boy",
+          "Play Tetris on Game Boy",
+          "!blocos"
         ]
       ]
     },
     "colegio_biblio": {
-      "who": "Estante do Colégio",
+      "who": "Estante do Colégio / School Bookcase",
       "pt": "Atlas do Piauí, cadernos quadriculados e mapas desenhados à mão das cavernas de Zelda e Super Metroid.",
       "en": "Piauí geography atlases, graph notebooks, and hand-drawn dungeon maps for Zelda and Super Metroid.",
       "options": [
@@ -1707,7 +1786,7 @@
       ]
     },
     "parada_albertao": {
-      "who": "Parada Albertão · Av. Gil Martins",
+      "who": "Parada Albertão · Av. Gil Martins / Albertão Stop · Gil Martins Ave",
       "pt": "O Gigante da Redenção! Em dia de River x Flamengo-PI a avenida inteira treme. Quer pegar o ônibus pra outro ponto de Teresina?",
       "en": "The Giant of Redenção! On River vs Flamengo-PI match days the whole avenue shakes. Ready to catch the bus?",
       "options": [
@@ -1719,9 +1798,9 @@
       ]
     },
     "albertao_barraca": {
-      "who": "Barraca do Estádio",
-      "pt": "Espetinho, pipoca e água gelada na esplanada do Albertão! A torcida já está aquecendo pro jogo.",
-      "en": "Skewers, popcorn, and cold water on Albertão's esplanade! Fans are already warming up for kickoff.",
+      "who": "Lanche do Estádio / Stadium Hotdog Cart",
+      "pt": "Cachorro-quente caprichado e água bem gelada na esplanada do Albertão! A torcida já está aquecendo pro jogo.",
+      "en": "Loaded hotdogs and ice-cold water on Albertão's esplanade! Fans are already warming up for kickoff.",
       "options": [
         [
           "Jogar Futebol",
@@ -1731,7 +1810,7 @@
       ]
     },
     "albertao_bola": {
-      "who": "Esplanada do Albertão",
+      "who": "Esplanada do Albertão / Albertão Esplanade",
       "pt": "Bola oficial rolando na esplanada do maior estádio do Piauí! Que tal um clássico no International Superstar Soccer Deluxe?",
       "en": "Match ball rolling across Piauí's biggest stadium plaza! Up for a derby in International Superstar Soccer Deluxe?",
       "options": [
@@ -1748,7 +1827,7 @@
       ]
     },
     "bar_estadio_balcao": {
-      "who": "Lanchonete do Albertão",
+      "who": "Lanchonete do Albertão / Albertão Snack Bar",
       "pt": "Pastel de carne, cajuína trincando e rádio AM ligado na narração esportiva! Tradição de fim de semana em Teresina.",
       "en": "Meat pastel, ice-cold cajuína, and AM radio broadcasting the match! A classic Teresina weekend tradition.",
       "options": [
@@ -1772,8 +1851,8 @@
     },
     "rio_branco_sebo": {
       "who": "Banca de Sebos",
-      "pt": "Pilhas de revistas antigas, gibis e manuais de videogame dos anos 90 com códigos secretos anotados à caneta.",
-      "en": "Stacks of 90s comics and gaming magazines with secret cheat codes scribbled in the margins.",
+      "pt": "Pilhas de gibis, revistas e manuais de videogame, com códigos secretos anotados à caneta.",
+      "en": "Stacks of comics and gaming magazines with secret cheat codes scribbled in the margins.",
       "options": [
         [
           "Jogar Chrono Trigger",
@@ -1783,9 +1862,9 @@
       ]
     },
     "livraria_balcao": {
-      "who": "Livraria & Sebo Rio Branco",
-      "pt": "Livros de história do Piauí, discos de vinil e uma caixa cheia de revistas SuperGamePower de 1995 e 1996.",
-      "en": "Piauí history books, vinyl records, and a crate full of 1995–1996 Brazilian gaming magazines.",
+      "who": "Livraria & Sebo Rio Branco / Rio Branco Book Shop",
+      "pt": "História do Piauí até o teto! As revistas SuperGamePower de 1995 e 1996 ficam guardadas atrás do balcão. É só pedir.",
+      "en": "Piauí history up to the ceiling! The 1995 and 1996 gaming magazines are kept behind the counter. Just ask.",
       "options": [
         [
           "Jogar Castlevania IV",
@@ -1800,7 +1879,7 @@
       ]
     },
     "livraria_guias": {
-      "who": "Estante de Detonados",
+      "who": "Estante de Detonados / Game Guide Shelf",
       "pt": "Guias completos pra achar todas as estrelas de Kirby Super Star e todos os finais de Chrono Trigger!",
       "en": "Complete walkthroughs for every Kirby Super Star secret and all Chrono Trigger endings!",
       "options": [
@@ -1816,8 +1895,49 @@
         ]
       ]
     },
+    "parada_hospital": {
+      "who": "Parada do Pronto-Socorro · Linha 706 / ER Bus Stop · Line 706",
+      "pt": "Linha 706: Parque Piauí · Pronto-Socorro · Albertão · Praça da Bandeira · Frei Serafim. De dia passa toda hora!",
+      "en": "Line 706: Parque Piauí · City ER · Albertão · Bandeira Square · Frei Serafim. Plenty of buses during the day!",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "parada_mercado_central": {
+      "who": "Parada Mercado Central · Linha 706 / Central Market Stop · Line 706",
+      "pt": "Linha 706: Parque Piauí · Praça da Bandeira · Mercado Central · Frei Serafim. Segura bem a sacola da feira na hora de subir!",
+      "en": "Line 706: Parque Piauí · Bandeira Square · Central Market · Frei Serafim. Hold on to your groceries when you climb aboard!",
+      "options": [
+        [
+          "Embarcar no ônibus",
+          "Board the bus",
+          "@bus"
+        ]
+      ]
+    },
+    "corsa_rua": {
+      "who": "Corsa 96 / 96 Corsa",
+      "pt": "Um Corsa 96 parado no meio-fio, o hatch pequeno, de duas portas. A chave tá no contato e o tanque, quase cheio.",
+      "en": "A 96 Corsa parked at the curb, the little two-door hatchback. The key's in the ignition and the tank is almost full.",
+      "options": [
+        [
+          "Dirigir Corsa 96",
+          "Drive 96 Corsa",
+          "@car"
+        ],
+        [
+          "Deixar estacionado",
+          "Leave parked",
+          "fechar_conversa"
+        ]
+      ]
+    },
     "parada_encontro": {
-      "who": "Parada Encontro dos Rios · Linha 401",
+      "who": "Parada Encontro dos Rios · Linha 401 / Meeting of Rivers Stop · Line 401",
       "pt": "Zona Norte de Teresina! Daqui sai ônibus direto pro Centro, Frei Serafim, Albertão e Parque Piauí.",
       "en": "North Teresina! Buses run straight to Downtown, Frei Serafim, Albertão, and Parque Piauí.",
       "options": [
@@ -1829,36 +1949,42 @@
       ]
     },
     "encontro_info": {
-      "who": "Encontro dos Rios · Poti & Parnaíba",
+      "who": "Encontro dos Rios · Poti & Parnaíba / Meeting of Rivers · Poti & Parnaíba",
       "pt": "Onde as águas do Rio Poti encontram o velho Rio Parnaíba — o berço histórico de Teresina no bairro Poti Velho.",
       "en": "Where the Poty River meets the mighty Parnaíba — Teresina's historic birthplace in Poti Velho.",
       "options": []
     },
+    "poti_redes": {
+      "who": "Banca de Tecidos · Poti Velho / Cloth Stall · Poti Velho",
+      "pt": "Chita, pano de prato e toalha bordada, tudo daqui do Poti Velho. Pesca, barro e tear: é disso que o bairro vive!",
+      "en": "Printed cotton, dish towels and embroidered cloth, all made here in Poti Velho. Fishing, clay and the loom: that's how this neighborhood gets by!",
+      "options": []
+    },
     "poti_ceramica": {
-      "who": "Cerâmica do Poti Velho",
+      "who": "Cerâmica do Poti Velho / Poti Velho Pottery",
       "pt": "Filtros de barro, moringas e esculturas moldadas pelos artesãos do Poti Velho — mantém a água fresca mesmo no calor de 40°C!",
       "en": "Clay water filters and pottery shaped by Poti Velho artisans — keeps water cool even in 40°C heat!",
       "options": []
     },
     "artesanato_balcao": {
-      "who": "Casa de Artesanato · Poti Velho",
-      "pt": "Peças de barro queimado, redes tecidas e histórias da Cabeça de Cuia! Os artesãos deixam um Super Nintendo nos fundos pras crianças.",
-      "en": "Fired clay pottery, woven hammocks, and local folklore! The artisans keep a Super Nintendo in back for the kids.",
+      "who": "Casa de Artesanato · Poti Velho / Poti Velho Pottery House",
+      "pt": "Peças de barro queimado, redes tecidas e histórias da Cabeça de Cuia! Os artesãos deixam um Master System ali no canto pras crianças.",
+      "en": "Fired clay pottery, woven hammocks, and local folklore! The artisans keep a Master System over in the corner for the kids.",
       "options": [
         [
-          "Jogar Aladdin",
-          "Play Aladdin",
-          "!tapete"
+          "Jogar Mônica",
+          "Play Mônica",
+          "!monica"
         ],
         [
-          "Jogar Star Fox",
-          "Play Star Fox",
-          "!nave"
+          "Jogar Sapo Xulé",
+          "Play Sapo Xulé",
+          "!sapo"
         ]
       ]
     },
     "tiago_albertao": {
-      "who": "Tiago · Torcedor",
+      "who": "Tiago · Torcedor / Tiago · Soccer Fan",
       "pt": "Vim cedo pro Estádio Albertão! Quando a bola rola no gramado de Teresina, ninguém fica parado. Bora bater uma no Super Nintendo?",
       "en": "Got to Albertão Stadium early! When kickoff hits in Teresina, nobody sits still. Up for a match on Super Nintendo?",
       "options": [
@@ -1893,7 +2019,7 @@
       ]
     },
     "padaria_saci_bolo": {
-      "who": "Padaria & Confeitaria Saci",
+      "who": "Padaria & Confeitaria Saci / Saci Bakery",
       "pt": "Bolo de milho verde, café coado na hora e pão doce quentinho na Praça do Saci!",
       "en": "Warm sweet corn cake, freshly brewed coffee, and sweet rolls right on Saci Square!",
       "options": [
@@ -1929,7 +2055,7 @@
       ]
     },
     "promorar_locadora": {
-      "who": "Vídeo Clube Promorar",
+      "who": "Mega Vídeo · Promorar / Mega Vídeo · Promorar",
       "pt": "A locadora rival da Rebobina na Zona Sul! Tem Mega Drive, Super Nintendo e torneio de fim de semana.",
       "en": "Rebobina's friendly South-Side rival! Stocked with Genesis, Super Nintendo, and weekend tournaments.",
       "options": [
@@ -1946,9 +2072,9 @@
       ]
     },
     "parada_leste": {
-      "who": "Parada Teresina Shopping · Zona Leste",
-      "pt": "Zona Leste de Teresina! Entre no Shopping pro Playland ou pegue o ônibus de volta pra Zona Sul e Centro.",
-      "en": "East Side Teresina! Step inside the mall for Playland or catch a bus back downtown and south.",
+      "who": "Teresina Shopping · 1997",
+      "pt": "O Teresina Shopping abriu em 1997, então nesta rua já é o ano que vem! Entre pro Playland ou pegue o ônibus de volta pra Zona Sul e pro Centro.",
+      "en": "Teresina Shopping opened in 1997, so on this street it’s already next year! Step inside for Playland or catch a bus back south and downtown.",
       "options": [
         [
           "Embarcar no ônibus",
@@ -1958,9 +2084,9 @@
       ]
     },
     "shopping_corrida": {
-      "who": "Playland · Gabinete de Corrida",
-      "pt": "Volante grande, banco de corrida e som no talo no ar-condicionado do Teresina Shopping!",
-      "en": "Full racing cockpit with blasting speakers inside Teresina Shopping's air-conditioned Playland!",
+      "who": "Playland · Gabinete de Corrida / Playland · Racing Cabinet",
+      "pt": "Som no talo, fila de cinco e o ar-condicionado do Teresina Shopping no máximo! Quem bate o recorde não paga a próxima.",
+      "en": "Speakers blasting, five kids in line and Teresina Shopping's AC on full! Beat the record and the next race is free.",
       "options": [
         [
           "Jogar F-Zero",
@@ -1975,9 +2101,9 @@
       ]
     },
     "shopping_acao": {
-      "who": "Playland · Gabinete de Luta",
-      "pt": "Torneio valendo refrigerante na praça de alimentação: Mortal Kombat II ou Final Fight!",
-      "en": "Tournament for a food-court soda: Mortal Kombat II or Final Fight!",
+      "who": "Playland · Gabinete de Luta / Playland · Fighting Cabinet",
+      "pt": "Torneio valendo refrigerante no balcão: Mortal Kombat II ou Final Fight!",
+      "en": "Tournament for a soda at the counter: Mortal Kombat II or Final Fight!",
       "options": [
         [
           "Jogar Mortal Kombat II",
@@ -1992,19 +2118,19 @@
       ]
     },
     "shopping_lanche": {
-      "who": "Praça de Alimentação",
-      "pt": "Ar-condicionado gelado salvando do sol de 40°C! Milk-shake, cachorro-quente e risada com a turma.",
-      "en": "Ice-cold AC rescue from the 40°C sun! Milkshakes, hot dogs, and laughs with friends.",
+      "who": "Playland · Balcão de Lanches / Playland · Snack Counter",
+      "pt": "Ar-condicionado gelado salvando do sol de 40°C! Torta, pão doce e risada com a turma.",
+      "en": "Ice-cold AC rescue from the 40°C sun! Cake, sweet rolls and laughs with friends.",
       "options": []
     },
     "sao_benedito_info": {
       "who": "Igreja de São Benedito",
-      "pt": "No alto da Av. Frei Serafim, a igreja de São Benedito vigia Teresina desde o século XIX. Vento bom e vista de toda a avenida!",
-      "en": "Atop Frei Serafim Avenue, São Benedito Church has watched over Teresina since the 19th century. Cool breeze and sweeping views!",
+      "pt": "Quem sobe a Frei Serafim a pé chega aqui sem fôlego. A igreja de São Benedito está neste alto desde o século XIX, e o vento compensa a subida.",
+      "en": "Walk all the way up Frei Serafim Avenue and you get here out of breath. São Benedito Church has stood up here since the 19th century, and the breeze is worth the climb.",
       "options": []
     },
     "parada_lourival": {
-      "who": "Parada Lourival Parente · Linha 706",
+      "who": "Parada Lourival Parente · Linha 706 / Lourival Parente Stop · Line 706",
       "pt": "Bairro Lourival Parente, colado no Parque Piauí! Ao leste fica a Rodoviária de Teresina; quer embarcar no ônibus?",
       "en": "Lourival Parente district, right beside Parque Piauí! Teresina Bus Station lies east; ready to board?",
       "options": [
@@ -2016,9 +2142,9 @@
       ]
     },
     "lourival_feira": {
-      "who": "Feira Coberta · Lourival",
-      "pt": "Cheiro de bolo de goma, queijo coalho e carne de sol na feira do Lourival Parente!",
-      "en": "Warm tapioca cake, coalho cheese, and sun-cured beef at the Lourival Parente covered market!",
+      "who": "Feira Coberta · Lourival / Lourival Covered Market",
+      "pt": "Feijão, farinha, macaxeira e verdura do interior, tudo pesado na hora. Quem chega cedo na feira do Lourival Parente ainda leva um bolo de goma quentinho!",
+      "en": "Beans, flour, cassava and greens from the countryside, weighed while you wait. Come early to the Lourival Parente market and you'll still catch a warm tapioca cake!",
       "options": [
         [
           "Jogar Goof Troop",
@@ -2027,8 +2153,14 @@
         ]
       ]
     },
+    "lourival_iara": {
+      "who": "Iara · Bolo de Goma / Iara · Tapioca Cakes",
+      "pt": "De manhã é bolo de goma aqui na feira. De tarde é tapioca lá na lanchonete do Parque da Cidade. Goma é a mesma, quem corre sou eu.",
+      "en": "Mornings I sell tapioca cakes here at the market. Afternoons it's tapioca pancakes at the City Park snack bar. Same starch, I'm the one running around.",
+      "options": []
+    },
     "bela_vista_bola": {
-      "who": "Praça das Crianças · Bela Vista",
+      "who": "Praça das Crianças · Bela Vista / Children's Square · Bela Vista",
       "pt": "A turma da Bela Vista joga golzinho aqui toda tarde depois da escola!",
       "en": "Bela Vista kids play small-goal soccer here every afternoon after school!",
       "options": [
@@ -2040,13 +2172,13 @@
       ]
     },
     "bela_vista_info": {
-      "who": "Bela Vista · Praça das Crianças",
+      "who": "Bela Vista · Praça das Crianças / Bela Vista · Children's Square",
       "pt": "Praça arborizada da Bela Vista, logo ao sul da Rua Marechal Rondon e do Parque Piauí.",
       "en": "Leafy Bela Vista square just south of Marechal Rondon St and Parque Piauí.",
       "options": []
     },
     "bela_vista_sucos": {
-      "who": "Sucos & Açaí Bela Vista",
+      "who": "Sucos & Açaí Bela Vista / Bela Vista Juice Bar",
       "pt": "Vitamina de buriti, suco de cajá e açaí gelado na medida pro fim de tarde!",
       "en": "Chilled buriti smoothie, cajá juice, and açaí just right for late afternoon!",
       "options": [
@@ -2054,13 +2186,18 @@
           "Jogar Donkey Kong",
           "Play Donkey Kong",
           "!selva"
+        ],
+        [
+          "Jogar Super Mario Bros. 3",
+          "Play Super Mario Bros. 3",
+          "!encanador"
         ]
       ]
     },
     "estaiada_info": {
       "who": "Ponte sobre o Poty · Norte",
-      "pt": "Daqui de cima se vê a curva larga do Rio Poty brilhando sob o sol de Teresina!",
-      "en": "From up here you can watch the wide bend of the Poty River gleaming under Teresina's sun!",
+      "pt": "Daqui de cima se vê o Rio Poty vindo largo lá de longe e passando debaixo da gente, brilhando sob o sol de Teresina!",
+      "en": "From up here you can watch the Poty River come wide from far away and slide right under us, gleaming in the Teresina sun!",
       "options": []
     },
     "parada_pedro2": {
@@ -2076,7 +2213,7 @@
       ]
     },
     "cafe_teatro_info": {
-      "who": "Café Cultural · Pedro II",
+      "who": "Café Cultural · Pedro II / Pedro II Cultural Café",
       "pt": "Café coado, música instrumental e artistas conversando depois do ensaio no Theatro 4 de Setembro.",
       "en": "Brewed coffee, instrumental music, and artists chatting after rehearsal at 4 de Setembro Theater.",
       "options": [
@@ -2100,7 +2237,7 @@
       ]
     },
     "paroquia_socorro": {
-      "who": "Dona Socorro / Dona Socorro",
+      "who": "Dona Fátima",
       "pt": "A Paróquia de Nossa Senhora do Perpétuo Socorro junta todo o Parque Piauí nos festejos de junho! Entre no salão que já tem bolo de macaxeira.",
       "en": "Our Lady of Perpetual Help Parish brings all of Parque Piauí together! Step inside the hall — there's warm cassava cake.",
       "options": []
@@ -2137,8 +2274,8 @@
     },
     "mercado_central_box": {
       "who": "Dona Iracema / Dona Iracema",
-      "pt": "Rede de algodão, manteiga da terra, castanha de caju torrada e rapadura! Teresina inteira passa por este corredor.",
-      "en": "Cotton hammocks, clarified butter, roasted cashews, and cane sugar blocks! All of Teresina walks through this hall.",
+      "pt": "Pimenta de cheiro, manteiga da terra, castanha de caju torrada e rapadura! Teresina inteira passa por este corredor. Rede? É com o Pedro, lá na porta.",
+      "en": "Sweet peppers, clarified butter, roasted cashews and blocks of cane sugar! All of Teresina walks through this hall. Hammocks? That's Pedro, out front.",
       "options": [
         [
           "Jogar Donkey Kong",
@@ -2146,6 +2283,12 @@
           "!selva"
         ]
       ]
+    },
+    "mercado_central_temperos": {
+      "who": "Temperos & Cajuína / Spices & Cajuína",
+      "pt": "Colorau, cominho, pimenta seca e alho pendurado em trança. Cinco minutos aqui e a camisa fica com cheiro de almoço de domingo.",
+      "en": "Annatto, cumin, dried chilies and braids of garlic. Five minutes here and your shirt smells like Sunday lunch.",
+      "options": []
     },
     "mercado_central_doce": {
       "who": "Banca de Doces / Sweets Stall",
@@ -2157,6 +2300,12 @@
       "who": "Ponte Metálica (1939) / Steel Bridge (1939)",
       "pt": "O velho Velho Monge — o Rio Parnaíba — brilha largo lá embaixo separando Teresina de Timon, no Maranhão. O vento aqui no meio refresca os 40°C!",
       "en": "The mighty Parnaíba River gleams wide below, separating Teresina from Timon across in Maranhão. The breeze out here cools the 40°C sun!",
+      "options": []
+    },
+    "timon_chegada": {
+      "who": "Timon · Maranhão",
+      "pt": "Atravessou o rio, mudou de estado! Aqui já é Timon, no Maranhão. Tem gente que mora deste lado, trabalha em Teresina e cruza a ponte todo santo dia.",
+      "en": "Cross the river and you change states! This is Timon, in Maranhão. Plenty of people live on this side, work in Teresina and cross the bridge every single day.",
       "options": []
     },
     "ponte_metalica_ciclista": {
@@ -2191,13 +2340,13 @@
     },
     "potycabana_clara": {
       "who": "Clara / Clara",
-      "pt": "O Parque Potycabana abriu nos anos 90 e já virou o ponto preferido de domingo! Dá pra atravessar a ponte pro Albertão ou subir pro Teresina Shopping.",
+      "pt": "O Parque Potycabana abriu em 1990 e já virou o ponto preferido de domingo! Dá pra atravessar a ponte pro Albertão ou subir pro Teresina Shopping.",
       "en": "Potycabana Park opened in 1990 and became everyone's favorite Sunday hangout! Cross west to Albertão or head north to Teresina Shopping.",
       "options": [
         [
-          "Jogar Sonic 2",
-          "Play Sonic 2",
-          "!ourico"
+          "Jogar Sonic 2 no Game Gear",
+          "Play Sonic 2 on Game Gear",
+          "!ourico2"
         ]
       ]
     },
@@ -2208,7 +2357,7 @@
       "options": []
     },
     "quiosque_poty_zeca": {
-      "who": "Zeca do Quiosque / Zeca",
+      "who": "Zeca da Sorveteria / Zeca",
       "pt": "Cajuína bem gelada, água de coco verde e picolé de bacuri! Quem pedala da Zona Sul até a Potycabana merece um descanso na sombra.",
       "en": "Ice-cold cajuína, fresh green coconut water, and bacuri popsicles! Anyone cycling from the South Zone deserves shade here.",
       "options": []
@@ -2219,6 +2368,12 @@
       "en": "Buriti, cajá, tamarind, and cupuaçu popsicles — true relief from the 1996 Teresina afternoon heat.",
       "options": []
     },
+    "quiosque_poty_cajuina": {
+      "who": "Geladeira da Cajuína / Cajuína Fridge",
+      "pt": "Cajuína, água de coco e guaraná suando atrás do vidro. Abre, escolhe e fecha logo, que o Zeca tá de olho na conta de luz.",
+      "en": "Cajuína, coconut water and guaraná sweating behind the glass. Open, pick, close. Zeca keeps an eye on the power bill.",
+      "options": []
+    },
     "ufpi_estudante": {
       "who": "Universitária / UFPI Student",
       "pt": "Bem-vindo ao Campus da Ininga da UFPI! Os cobogós da fachada deixam o vento cruzar os corredores mesmo às duas da tarde.",
@@ -2227,13 +2382,18 @@
     },
     "ufpi_lab": {
       "who": "Monitor de Informática / Lab Tutor",
-      "pt": "No laboratório da Biblioteca Central da UFPI em 1996 a gente estuda Pascal de dia e troca dicas de Chrono Trigger no intervalo!",
-      "en": "In UFPI's 1996 computer lab we code Pascal by day and swap Chrono Trigger tips on break!",
+      "pt": "O laboratório é na sala aqui do lado: Pascal de dia, dica de Chrono Trigger no intervalo. E sempre sobra um micro pro Gorillas!",
+      "en": "The computer lab is right next door: Pascal by day, Chrono Trigger tips on break. And there's always a PC free for Gorillas!",
       "options": [
         [
           "Jogar Chrono Trigger",
           "Play Chrono Trigger",
           "!relogio"
+        ],
+        [
+          "Jogar Gorillas no PC",
+          "Play Gorillas on the PC",
+          "!gorilas"
         ]
       ]
     },
@@ -2263,14 +2423,14 @@
     },
     "karnak_jardim": {
       "who": "Jardins de Burle Marx / Palace Gardens",
-      "pt": "Palmeiras imperiais e sombra fresca no coração histórico de Teresina.",
-      "en": "Royal palms and cool shade in the historic heart of Teresina.",
+      "pt": "Palmeiras altas e sombra fresca no coração histórico de Teresina.",
+      "en": "Tall palms and cool shade in the historic heart of Teresina.",
       "options": []
     },
     "museu_acervo": {
       "who": "Museu do Piauí / Piauí Museum",
-      "pt": "Casa de Odilon Nunes na Praça da Bandeira! Mapas antigos de Teresina, peças indígenas, cerâmicas do Poti e relíquias do século XIX.",
-      "en": "Odilon Nunes House on Bandeira Square! Historic Teresina maps, indigenous artifacts, Poti ceramics, and 19th-century relics.",
+      "pt": "Casa de Odilon Nunes, na Praça da Bandeira! Louça do século XIX na cristaleira, potes antigos na vitrine e gente séria nos retratos. Será que ninguém sorria em 1890?",
+      "en": "Odilon Nunes House, on Bandeira Square! 19th-century china in the cabinet, ancient pots in the case and serious faces on the wall. Did nobody smile in 1890?",
       "options": [
         [
           "Jogar Zelda",
@@ -2278,6 +2438,12 @@
           "!espada"
         ]
       ]
+    },
+    "museu_costura": {
+      "who": "Máquina de costura / Sewing Machine",
+      "pt": "Igualzinha à da Vó Lia. Se ela souber que a máquina dela já é peça de museu, eu fico de castigo até o ano 2000.",
+      "en": "Exactly like Grandma Lia's. If she finds out hers belongs in a museum, I'm grounded until the year 2000.",
+      "options": []
     },
     "museu_capivara": {
       "who": "Sala Serra da Capivara / Capivara Hall",
@@ -2293,8 +2459,8 @@
     },
     "metro_bilheteria": {
       "who": "Bilheteria do Metrô / Metro Booth",
-      "pt": "Próximo trem para o Itararé e Dirceu em 15 minutos! Enquanto espera, que tal uma partida rápida de Top Gear?",
-      "en": "Next train to Itararé and Dirceu in 15 minutes! While waiting, how about a quick race in Top Gear?",
+      "pt": "Próximo trem pro Itararé e o Dirceu em 15 minutos! Dá tempo de uma corrida de Top Gear. Topa?",
+      "en": "Next train to Itararé and Dirceu in 15 minutes! That's enough for one Top Gear race. You in?",
       "options": [
         [
           "Embarcar no Metrô M1",
@@ -2302,9 +2468,9 @@
           "@metro"
         ],
         [
-          "Voltar para a plataforma",
-          "Back to platform",
-          "fechar_conversa"
+          "Jogar Top Gear",
+          "Play Top Gear",
+          "!race"
         ]
       ]
     },
@@ -2316,9 +2482,14 @@
     },
     "aeroporto_voos": {
       "who": "Painel de Voos · 1996 / Flight Board · 1996",
-      "pt": "Painel de Voos 1996 · Portão Esquerdo: Voo Direto TÓQUIO / AKIHABARA (Japão)! Portão Direito: Voo Direto CHICAGO / LOS ANGELES (EUA)! Embarque andando pelos portões!",
-      "en": "1996 Flight Board · Left Gate: Direct Flight TOKYO / AKIHABARA (Japan)! Right Gate: Direct Flight CHICAGO / LOS ANGELES (USA)! Walk through either gate to board!",
+      "pt": "Portões 1 e 2 levam à pista. Você pilota: decole, siga a seta e pouse. Tóquio fica a oeste, Chicago ao norte.",
+      "en": "Gates 1 and 2 lead to the runway. You are the pilot: take off, follow the arrow and land. Tokyo is west, Chicago north.",
       "options": [
+        [
+          "Embarcar e pilotar",
+          "Board and fly",
+          "@flight"
+        ],
         [
           "Jogar Pilotwings",
           "Play Pilotwings",
@@ -2340,8 +2511,8 @@
     },
     "mega_video_balcao": {
       "who": "Renan · Mega Vídeo / Renan · Mega Vídeo",
-      "pt": "Fala, parceiro! Aqui na Mega Vídeo Sul o forte é Mega Drive e ação 16-bit: Sonic & Knuckles, Streets of Rage 2, Aladdin e Rock n' Roll Racing!",
-      "en": "Hey buddy! Here at Mega Vídeo South we specialize in Sega 16-bit & fast action: Sonic & Knuckles, Streets of Rage 2, Aladdin, and Rock n' Roll Racing!",
+      "pt": "Fala, parceiro! Aqui na Mega Vídeo o forte é Mega Drive e ação 16-bit: Sonic & Knuckles, Streets of Rage 2, Aladdin e Rock n' Roll Racing!",
+      "en": "Hey buddy! Here at Mega Vídeo we specialize in Sega 16-bit & fast action: Sonic & Knuckles, Streets of Rage 2, Aladdin, and Rock n' Roll Racing!",
       "options": [
         [
           "Alugar Sega & Ação",
@@ -2416,8 +2587,8 @@
     },
     "churrasco_tio_ze": {
       "who": "Tio Zé · Churrasco / Uncle Zé · BBQ",
-      "pt": "Chega mais, sobrinho! Domingo na Casa do Tio tem churrasco na brasa desde as 11h: picanha, linguicinha, espetinho e cajuína trincando no isopor!",
-      "en": "Come on in! Sunday at Uncle's House means charcoal BBQ from 11 AM: picanha, grilled sausage, skewers, and ice-cold cajuína in the cooler!",
+      "pt": "Chega mais, sobrinho! Domingo na Casa do Tio tem churrasco na brasa desde as 11h: picanha, linguicinha, espetinho e cajuína trincando na geladeira da varanda!",
+      "en": "Come on in! Sunday at Uncle's House means charcoal BBQ from 11 AM: picanha, grilled sausage, skewers, and ice-cold cajuína in the porch fridge!",
       "options": []
     },
     "churrasco_tia": {
@@ -2445,8 +2616,8 @@
     },
     "csu_raimundo": {
       "who": "Avô Raimundo / Grandpa Raimundo",
-      "pt": "Esta é a Praça do CSU, a outra grande praça do Parque Piauí! Nos anos 90 tem dominó de tarde, pizzaria no sábado e forró de sanfona à noite!",
-      "en": "This is CSU Square, Parque Piauí's other big plaza! In 1996 there's dominoes by afternoon, Saturday pizza night, and live accordion forró at dusk!",
+      "pt": "Esta é a Praça do CSU, a outra grande praça do Parque Piauí! Tem dominó de tarde, pizzaria no sábado e forró de sanfona à noite!",
+      "en": "This is CSU Square, Parque Piauí's other big plaza! There's dominoes in the afternoon, pizza on Saturdays, and live accordion forró at dusk!",
       "options": []
     },
     "csu_sanfoneiro": {
@@ -2461,6 +2632,12 @@
       "en": "Parque Piauí's CSU Community Center brings kids together for futsal, volleyball, and theater! Right next door are the Video Club and Pizzeria.",
       "options": []
     },
+    "csu_carlos_salao": {
+      "who": "Prof. Carlos · CSU / Coach Carlos · CSU",
+      "pt": "O CSU do Parque Piauí junta a garotada pro futsal, vôlei e teatro! A turma da liga fica lá nos fundos: sai pela esquerda, onde tem o capacho.",
+      "en": "The Parque Piauí CSU gets the kids together for futsal, volleyball and theater! The league crowd is out back: go left, by the doormat.",
+      "options": []
+    },
     "csu_mural": {
       "who": "Mural do CSU / CSU Noticeboard",
       "pt": "Agenda da Semana: Seg–Sex Esportes · Sáb 19h Noite da Pizza · Dom 11h Churrasco na Casa do Tio · Dom 18h Hotdog na Praça!",
@@ -2469,8 +2646,14 @@
     },
     "hospital_helena": {
       "who": "Dra. Helena · Hospital / Dr. Helena · Hospital",
-      "pt": "Bem-vindo ao Grande Hospital de Urgência! No calor de 40°C do B-R-Ó BRÓ de Teresina, beba bastante água de filtro de barro e descanse na sombra!",
-      "en": "Welcome to Teresina's Big Emergency Hospital! During the 40°C B-R-Ó BRÓ heat, drink plenty of clay-filter water and rest in the shade!",
+      "pt": "Bem-vindo ao Pronto-Socorro! No calor de 40°C do B-R-Ó BRÓ de Teresina, beba bastante água de filtro de barro e descanse na sombra!",
+      "en": "Welcome to the emergency room! During the 40°C B-R-Ó BRÓ heat, drink plenty of clay-filter water and rest in the shade!",
+      "options": []
+    },
+    "hospital_porta": {
+      "who": "Só pessoal autorizado / Staff Only",
+      "pt": "Daqui pra lá, só quem trabalha no hospital. Fiz cara de doutor, mas o chinelo me entregou.",
+      "en": "Past here it's hospital staff only. I put on my best doctor face, but the flip-flops gave me away.",
       "options": []
     },
     "hospital_beto": {
@@ -2510,8 +2693,8 @@
     },
     "show_potycabana": {
       "who": "Arena de Shows · Potycabana / Concert Arena",
-      "pt": "Palco ao ar livre na beira do Rio Poty! Às 20:00 as luzes coloridas acendem pro Show ao Vivo de Forró e Rock 90s de Teresina!",
-      "en": "Open-air stage on the Rio Poty shore! At 20:00 the colored spotlights kick on for Teresina's Live Forró & 90s Rock Concert!",
+      "pt": "Palco ao ar livre na beira do Rio Poty! Às 20:00 as luzes coloridas acendem pro Show ao Vivo de Forró e Rock de Teresina!",
+      "en": "Open-air stage on the Rio Poty shore! At 20:00 the colored spotlights kick on for Teresina's Live Forró & Rock Concert!",
       "options": [
         [
           "Ir pro Show das 20h!",
@@ -2574,6 +2757,11 @@
           "Jogar Aladdin",
           "Play Aladdin",
           "!tapete"
+        ],
+        [
+          "Testar Sapo Xulé no Master",
+          "Try Sapo Xulé on Master System",
+          "!sapo"
         ]
       ]
     },
@@ -2591,20 +2779,20 @@
     },
     "dom_severino_info": {
       "who": "Av. Dom Severino / Dom Severino Ave",
-      "pt": "Barbearia clássica de rádio AM, sorvete de bacuri e cajá na esquina — um dos passeios favoritos de Teresina nos anos 90!",
-      "en": "Classic AM-radio barbershop and bacuri & cajá ice cream on the corner — a favorite 1990s Teresina evening stroll!",
+      "pt": "Barbearia clássica de rádio AM, sorvete de bacuri e cajá na esquina — um dos passeios favoritos de Teresina!",
+      "en": "Classic AM-radio barbershop and bacuri & cajá ice cream on the corner — one of Teresina’s favorite evening strolls!",
       "options": []
     },
     "picarra_info": {
       "who": "Bairro Piçarra · Av. Miguel Rosa / Piçarra",
-      "pt": "A Av. Miguel Rosa liga a Estação Ferroviária direto ao Hospital de Urgência, Estádio Albertão e Parque Piauí — estrada livre pro Corsa 96!",
-      "en": "Miguel Rosa Avenue links the Railway Station straight to Emergency Hospital, Albertão Stadium, and Parque Piauí — open road for the 96 Corsa!",
+      "pt": "A Av. Miguel Rosa liga a Estação Ferroviária direto ao Pronto-Socorro, Estádio Albertão e Parque Piauí — estrada livre pro Corsa 96!",
+      "en": "Miguel Rosa Avenue links the Railway Station straight to the city ER, Albertão Stadium, and Parque Piauí — open road for the 96 Corsa!",
       "options": []
     },
     "mafua_bolo_frito": {
       "who": "Mercado do Mafuá / Mafuá Market",
-      "pt": "Clássico absoluto de Teresina: bolo frito crocante saindo quentinho de madrugada com café coado na hora!",
-      "en": "Pure Teresina classic: crispy hot fried dough cake (bolo frito) straight from the skillet with fresh drip coffee!",
+      "pt": "O Mafuá acorda de madrugada: bolo frito crocante saindo do óleo e café coado na hora. Fome grande? Tem panelada com baião!",
+      "en": "Mafuá wakes up before dawn: crispy fried cakes straight from the pan and fresh coffee. Really hungry? There's tripe stew with rice and beans!",
       "options": []
     },
     "pacoca_caramelo": {
@@ -2661,7 +2849,7 @@
         [
           "Jogar Futebol 16-Bit!",
           "Play 16-Bit Soccer!",
-          "?futebol"
+          "!futebol"
         ],
         [
           "Depois da aula eu volto!",
@@ -2670,8 +2858,20 @@
         ]
       ]
     },
+    "hotdog_show": {
+      "who": "Lanche do Show / Concert Hotdog",
+      "pt": "Dia de show a chapa não esfria! Pega teu cachorro-quente antes das oito, que depois que a banda sobe no palco a fila dobra.",
+      "en": "Concert days, the grill never cools down! Grab your hotdog before eight. Once the band is on stage, the line doubles.",
+      "options": []
+    },
+    "hotdog_clube": {
+      "who": "Lanche do Clube / Club Hotdog",
+      "pt": "Saiu da piscina com fome, né? Senta aí na sombra que eu capricho no molho e na batata palha. Domingo sempre acaba o pão cedo!",
+      "en": "Out of the pool and starving, right? Sit in the shade, I'll go heavy on the sauce and shoestring potatoes. On Sundays the buns run out early!",
+      "options": []
+    },
     "pipoqueiro_zeca_fala": {
-      "who": "Seu Zeca Pipoqueiro",
+      "who": "Seu Zeca Pipoqueiro / Zeca the Popcorn Man",
       "pt": "Pipoca quentinha na manteiga e pipoca doce vermelha! No show da Potycabana e na Praça do CSU não pode faltar saquinho de pipoca!",
       "en": "Hot buttered popcorn and sweet red kettle corn! A Potycabana concert or CSU night isn't complete without a bag!",
       "options": [
@@ -2688,7 +2888,7 @@
       ]
     },
     "barbeiro_nonato_fala": {
-      "who": "Mestre Nonato · Barbearia 96",
+      "who": "Mestre Nonato · Barbearia 96 / Nonato the Barber · Barber Shop 96",
       "pt": "Senta na cadeira, campeão! O rádio AM tá ligado no campeonato piauiense. Vai querer corte social, tigelinha 96 ou estilo Ronaldinho?",
       "en": "Hop in the chair, champ! AM radio's on the Piauí league. Classic trim, 96 bowl cut, or Ronaldinho style today?",
       "options": [
@@ -2705,7 +2905,7 @@
       ]
     },
     "barbeiro_pronto": {
-      "who": "Mestre Nonato · Barbearia 96",
+      "who": "Mestre Nonato · Barbearia 96 / Nonato the Barber · Barber Shop 96",
       "pt": "Zzz-zzz! Tesoura afiada e talco no pescoço! Ficou novo em folha pra passear pela Dom Severino e ir ao show de noite!",
       "en": "Snip-snip! Crisp trim and talcum powder on the collar! Looking sharp for Dom Severino and tonight's concert!",
       "options": [
@@ -2718,8 +2918,8 @@
     },
     "pescador_raimundo_fala": {
       "who": "Seu Raimundo · Rio Parnaíba",
-      "pt": "Olha a correnteza calma do Velho Monge... Na minha canoa eu já vi muito pôr do sol dourado e ouvi história antiga do Cabeça de Cuia no Encontro dos Rios!",
-      "en": "Watch the steady current of the Parnaíba... From my canoe I've seen golden sunsets and heard old tales of Cabeça de Cuia at Meeting of the Rivers!",
+      "pt": "Olha a correnteza calma do Velho Monge... A canoa hoje tá com o compadre, mas nela eu já vi muito pôr do sol dourado e ouvi história antiga do Cabeça de Cuia no Encontro dos Rios!",
+      "en": "Watch the steady current of the Parnaíba... A friend has my canoe today, but from it I've seen golden sunsets and heard old tales of Cabeça de Cuia at Meeting of the Rivers!",
       "options": [
         [
           "Conta a lenda do Cabeça de Cuia!",
@@ -2774,8 +2974,25 @@
         ]
       ]
     },
+    "carteiro_valdir_estacao": {
+      "who": "Carteiro Valdir · Correios 96 / Mailman Valdir · Correios 96",
+      "pt": "De tarde eu entrego aqui na Miguel Rosa. O malote chega cheio, e metade é revista Ação Games pra molecada!",
+      "en": "Afternoons I deliver here on Miguel Rosa. The mailbag comes in full, and half of it is Ação Games magazines for the kids!",
+      "options": [
+        [
+          "Alguma revista de games hoje?",
+          "Any game mags today?",
+          "carteiro_dica"
+        ],
+        [
+          "Bom trabalho, Valdir!",
+          "Keep it up, Valdir!",
+          "fechar_conversa"
+        ]
+      ]
+    },
     "carteiro_valdir_fala": {
-      "who": "Carteiro Valdir · Correios 96",
+      "who": "Carteiro Valdir · Correios 96 / Mailman Valdir · Correios 96",
       "pt": "Camisa amarela dos Correios na Frei Serafim! Entrego cartas, contas e até revista Ação Games que a molecada assina pelo correio!",
       "en": "Yellow Correios uniform down Frei Serafim! Delivering letters, bills, and even Ação Games magazines kids subscribe to by mail!",
       "options": [
@@ -2792,7 +3009,7 @@
       ]
     },
     "carteiro_dica": {
-      "who": "Carteiro Valdir · Correios 96",
+      "who": "Carteiro Valdir · Correios 96 / Mailman Valdir · Correios 96",
       "pt": "Dica quente: domingo de manhã o Beto monta a banca de fitas piratas bem na frente do Mercado do Parque Piauí, e tem pechincha!",
       "en": "Hot tip: Sunday morning Beto sets up his pirate cartridge stall right in front of Parque Piauí Market, and he haggles!",
       "options": [
@@ -2804,7 +3021,7 @@
       ]
     },
     "garcom_tonho_fala": {
-      "who": "Garçom Tonho · Pizzaria do Parque",
+      "who": "Garçom Tonho · Pizzaria do Parque / Tonho · Waiter",
       "pt": "Sábado à noite é tradição em Teresina: pizza meia calabresa meia mussarela saindo fumegando do forno a lenha e Cajuína trincando!",
       "en": "Saturday night tradition in Teresina: half calabresa half mozzarella fresh from the wood oven with ice-cold Cajuína!",
       "options": [
@@ -2821,7 +3038,7 @@
       ]
     },
     "garcom_fatia": {
-      "who": "Garçom Tonho · Pizzaria do Parque",
+      "who": "Garçom Tonho · Pizzaria do Parque / Tonho · Waiter",
       "pt": "Servido! Queijo derretendo, orégano cheiroso e aquela Cajuína gelada que salva do calor de Teresina!",
       "en": "Served! Melty cheese, fragrant oregano, and ice-cold Cajuína that cures the Teresina heat!",
       "options": [
@@ -2833,7 +3050,7 @@
       ]
     },
     "metro_chicao_fala": {
-      "who": "Maquinista Chicão · Metrô M1",
+      "who": "Maquinista Chicão · Metrô M1 / Chicão · M1 Train Driver",
       "pt": "Próximo trem do Metrô de Teresina! Ligando Estação Ferroviária no Centro, Piçarra e Grande Dirceu sobre a ponte metálica!",
       "en": "Next Teresina Metro M1 train! Linking Centro Railway Station, Piçarra, and Grande Dirceu across the steel bridge!",
       "options": [
@@ -2850,7 +3067,7 @@
       ]
     },
     "dona_raimunda_fala": {
-      "who": "Dona Raimunda do Leque",
+      "who": "Dona Raimunda do Leque / Dona Raimunda and her Fan",
       "pt": "Ô calor do B-R-Ó BRÓ, meu filho! Só esse leque de palha de carnaúba e um suco de caju pra aguentar o meio-dia no Mafuá e na Troca-Troca!",
       "en": "Oh this B-R-Ó BRÓ heat, child! Only my carnaúba straw fan and cashew juice get me through midday at Mafuá and Troca-Troca!",
       "options": [
@@ -2867,7 +3084,7 @@
       ]
     },
     "raimunda_reliquia": {
-      "who": "Dona Raimunda do Leque",
+      "who": "Dona Raimunda do Leque / Dona Raimunda and her Fan",
       "pt": "Na Troca-Troca o povo troca desde vitrola e álbum de figurinhas da Copa 94 até controle de Super Nintendo conservado!",
       "en": "At Troca-Troca folks barter everything from record players and 94 World Cup sticker albums to mint Super Nintendo pads!",
       "options": [
@@ -2879,7 +3096,7 @@
       ]
     },
     "fotografo_96_fala": {
-      "who": "Beto Fotógrafo · Filme 36 Poses",
+      "who": "Beto Fotógrafo · Filme 36 Poses / Beto the Photographer · 36 Shots",
       "pt": "Sorria pro flash da câmera Kodak 36 poses! Tô registrando os bastidores do show de 1996 em Teresina — luzes no palco às 20h em ponto!",
       "en": "Smile for the 36-shot Kodak camera! Documenting the 1996 Teresina concert backstage — stage spotlights fire up at 20:00 sharp!",
       "options": [
@@ -2896,7 +3113,7 @@
       ]
     },
     "fotografo_clique": {
-      "who": "Beto Fotógrafo · Filme 36 Poses",
+      "who": "Beto Fotógrafo · Filme 36 Poses / Beto the Photographer · 36 Shots",
       "pt": "CLIQUE-FLASH! Guardado no filme de 1996: uma lembrança inesquecível da música, dos amigos e do verão de Teresina!",
       "en": "CLICK-FLASH! Captured on 1996 film: an unforgettable memory of music, friends, and summer in Teresina!",
       "options": [
@@ -2907,8 +3124,20 @@
         ]
       ]
     },
+    "camarim_som": {
+      "who": "Rack de som / Sound Rack",
+      "pt": "Som passado, fita no ponto e um papelzinho colado: “NÃO MEXER, principalmente tu, Beto.” Falta só acender as luzes do palco.",
+      "en": "Sound checked, tape cued up, and a note stuck on: “DON'T TOUCH, especially you, Beto.” All that's missing is the stage lights.",
+      "options": [
+        [
+          "Acender Luzes do Show (20:00)!",
+          "Fire Up 20:00 Concert Lights!",
+          "@concert"
+        ]
+      ]
+    },
     "caixa_dagua_marco": {
-      "who": "Caixa d'Água · Parque Piauí",
+      "who": "Caixa d'Água · Parque Piauí / Water Tower · Parque Piauí",
       "pt": "O maior marco do Parque Piauí! A caixa d'água gigante dá pra ver de quase toda quadra do bairro — ponto de referência clássico de Teresina desde os anos 80!",
       "en": "Parque Piauí's tallest landmark! You can spot the iconic concrete water tower from nearly every block in the neighborhood!",
       "options": [
@@ -2925,7 +3154,7 @@
       ]
     },
     "caixa_dagua_vista": {
-      "who": "Caixa d'Água · Parque Piauí",
+      "who": "Caixa d'Água · Parque Piauí / Water Tower · Parque Piauí",
       "pt": "Dali dá pra sentir o vento das mangueiras, ouvir a molecada jogando bola nas quadras e ver o caminho pro Mercado e pro Clube dos 100!",
       "en": "From the base you feel the mango breeze, hear kids playing ball down the blocks, and spot the way to the Market and Clube dos 100!",
       "options": [
@@ -2949,7 +3178,7 @@
       ]
     },
     "clube_100_piscina_fala": {
-      "who": "Piscina & Quiosque · Clube dos 100",
+      "who": "Piscina & Quiosque · Clube dos 100 / Pool & Kiosk · Clube dos 100",
       "pt": "Água fresquinha pra vencer os 39°C do B-R-Ó BRÓ! No quiosque de palha sai Cajuína trincando, pastel na hora e muita música boa de domingo!",
       "en": "Cool turquoise water to beat the 39C B-R-Ó BRÓ heat! The thatched kiosk serves ice-cold Cajuína, fresh pastel, and Sunday tunes!",
       "options": [
@@ -2966,7 +3195,7 @@
       ]
     },
     "clube_100_mergulho": {
-      "who": "Piscina & Quiosque · Clube dos 100",
+      "who": "Piscina & Quiosque · Clube dos 100 / Pool & Kiosk · Clube dos 100",
       "pt": "TCHIBUM! Nada melhor que um mergulho no Clube dos 100 no calor de Teresina — energia 100% recarregada pra explorar o resto da cidade!",
       "en": "SPLASH! Nothing beats a swim at Clube dos 100 in Teresina's afternoon sun — energy 100% recharged for the rest of the city!",
       "options": [
@@ -2978,7 +3207,7 @@
       ]
     },
     "fabrica_brahma_fala": {
-      "who": "Fábrica da Brahma · Teresina 1996",
+      "who": "Fábrica da Brahma · Teresina 1996 / Brahma Brewery · Teresina 1996",
       "pt": "A imponente Fábrica da Brahma na Zona Sul de Teresina! Os silos prateados brilham no sol enquanto o aroma de malte toma conta da avenida inteira!",
       "en": "Teresina's monumental South-Zone Brahma Brewery! Silver fermentation silos gleam in the sun while roasted malt scents the whole avenue!",
       "options": [
@@ -2995,7 +3224,7 @@
       ]
     },
     "caminhao_brahma_fala": {
-      "who": "Caminhão Brahma · 1996",
+      "who": "Caminhão Brahma · 1996 / Brahma Truck · 1996",
       "pt": "Um caminhão Mercedes vermelho e branco lotado de engradados amarelos e vermelhos, pronto pra abastecer os mercadinhos, churrascos e festas de Teresina!",
       "en": "A classic red-and-white Mercedes beverage truck stacked high with yellow and red bottle crates, heading out to Teresina's markets and weekend BBQs!",
       "options": [
@@ -3007,7 +3236,7 @@
       ]
     },
     "mercado_cajuina_fala": {
-      "who": "Banca de Cajuína & Temperos",
+      "who": "Banca de Cajuína & Temperos / Cajuína & Spice Stall",
       "pt": "Cajuína piauiense autêntica de garrafa de vidro, colorau fresquinho, pimenta de cheiro e farinha de puba direto do interior! Sabor de verdade do Mercado do Parque Piauí!",
       "en": "Authentic glass-bottled Piauí Cajuína, bright urucum spice, sweet peppers, and manioc flour straight from the countryside!",
       "options": [
@@ -3023,8 +3252,14 @@
         ]
       ]
     },
+    "mercado_tecidos_fala": {
+      "who": "Chita & Renda / Calico & Lace",
+      "pt": "Chita, xadrez e renda. A Vó Lia vem comprar dois metros e volta com quatro, porque a conversa tava boa.",
+      "en": "Calico, gingham and lace. Grandma Lia comes for two meters and goes home with four, because the chat was good.",
+      "options": []
+    },
     "mercado_cajuina_gole": {
-      "who": "Banca de Cajuína & Temperos",
+      "who": "Banca de Cajuína & Temperos / Cajuína & Spice Stall",
       "pt": "Âmbar cristalino e doce na medida certa — patrimônio cultural do Piauí! Os corredores do Mercado estão sempre cheios de vida!",
       "en": "Crystal-amber and naturally sweet — Piauí's cultural pride! The market aisles are buzzing with neighborhood life!",
       "options": [
@@ -3036,7 +3271,7 @@
       ]
     },
     "mercado_panelada_fala": {
-      "who": "Box da Panelada & Baião",
+      "who": "Box da Panelada & Baião / Panelada & Baião Stall",
       "pt": "Panelada fumegando desde 6h da manhã, baião de dois com queijo coalho, coxinha crocante e cafezinho forte! Quem cruza o Mercado do Parque Piauí não resiste!",
       "en": "Steaming panelada stew since 6 AM, baião de dois with coalho cheese, crispy coxinha, and strong coffee — nobody walks through the Market without stopping!",
       "options": [
@@ -3053,7 +3288,7 @@
       ]
     },
     "mercado_panelada_prato": {
-      "who": "Box da Panelada & Baião",
+      "who": "Box da Panelada & Baião / Panelada & Baião Stall",
       "pt": "Prato caprichado com cheiro-verde e pimenta de cheiro! Agora sim você tem fôlego pra atravessar Teresina inteira!",
       "en": "Hearty plate topped with fresh herbs and mild pepper! Now you've got fuel to walk all across Teresina!",
       "options": [
@@ -3065,21 +3300,69 @@
       ]
     },
     "mercado_box16_fala": {
-      "who": "Box Eletrônicos 96 · Box 16-Bit",
+      "who": "Box Eletrônicos 96 · Box 16-Bit / Electronics 96 · 16-Bit Stall",
       "pt": "TV de tubo ligada no balcão, som portátil, conserto de controle e cartuchos 16-bit de Super Nintendo e Mega Drive! Quer testar uma fita direto na TV do box?",
       "en": "CRT TV glowing on the counter, boomboxes, controller repair, and 16-bit SNES & Mega Drive carts! Want to test a cartridge live on the stall TV?",
       "options": [
         [
           "Testar Street Fighter / Luta 16-Bit!",
           "Test 16-Bit Fighter on CRT!",
-          "?luta"
+          "!luta"
         ],
         [
           "Ver fita de plataforma!",
           "Test 16-Bit Platformer!",
-          "?mundo"
+          "!mundo"
         ]
       ]
+    },
+    "mercado_box_conserto": {
+      "who": "Assistência Técnica / Repair Bench",
+      "pt": "Seis videogames na fila e o ferro de solda quente. O bilhete diz: “Volta sábado. Se não voltar, virou peça.”",
+      "en": "Six consoles in line and a hot soldering iron. The note says: “Come back Saturday. If you don't, it's spare parts.”",
+      "options": []
+    },
+    "mercado_box_troca": {
+      "who": "Box 14 · Troca de Fitas / Stall 14 · Cartridge Swap",
+      "pt": "Leva uma, deixa outra. Mas testa antes, que tem cartucho aqui que só pega na terceira assoprada.",
+      "en": "Take one, leave one. But test it first. Some cartridges here only start on the third blow.",
+      "options": [
+        [
+          "Jogar Sunset Riders",
+          "Play Sunset Riders",
+          "!faroeste"
+        ]
+      ]
+    },
+    "mercado_box_usados": {
+      "who": "Box 15 · Fitas Usadas / Stall 15 · Used Games",
+      "pt": "Fita usada sai pela metade do preço, com o nome do antigo dono de brinde. A TV tá desligada, mas é só pedir que ligam.",
+      "en": "Used cartridges go for half price, with the last owner's name thrown in for free. The TV is off, but they'll switch it on if you ask.",
+      "options": [
+        [
+          "Jogar Mega Man X",
+          "Play Mega Man X",
+          "!megaman"
+        ]
+      ]
+    },
+    "mercado_box_pirata": {
+      "who": "Banca de Fitas / Tape Table",
+      "pt": "“100 em 1”, promete a etiqueta. São sete jogos e noventa e três jeitos de escrever Tetris.",
+      "en": "“100 in 1”, says the label. It's seven games and ninety-three ways to spell Tetris.",
+      "options": [
+        [
+          "Jogar Tetris",
+          "Play Tetris",
+          "!blocos"
+        ]
+      ]
+    },
+    "mercado_deposito": {
+      "who": "Porta do Depósito / Storeroom Door",
+      "pt": "Só entra quem trabalha no mercado. Lá dentro alguém empilha caixa e canta pagode fora do tom.",
+      "en": "Market staff only. Someone in there is stacking crates and singing pagode off-key.",
+      "options": []
     },
     "teo_mortal_kombat": {
       "who": "Téo · Praça do CSU",
@@ -3111,7 +3394,7 @@
       ]
     },
     "feirante_mercado_fala": {
-      "who": "Seu Manel · Mercado do Parque Piauí",
+      "who": "Seu Manel · Mercado do Parque Piauí / Seu Manel · Parque Piauí Market",
       "pt": "Chega mais na Ala Central! Manga rosa docinha, caju fresquinho e panelada fumegando! Por aqui você atravessa o Mercado inteiro até a Quadra 33!",
       "en": "Step into the Central Aisle! Sweet mangoes, fresh cashews, and steaming panelada! Walk straight through the Market all the way to Quadra 33!",
       "options": [
@@ -3123,9 +3406,9 @@
       ]
     },
     "vendedor_cajuina_fala": {
-      "who": "Zé da Cajuína · Galeria dos Boxes",
-      "pt": "Cajuína gelada na garrafa de vidro e o Box 16-Bit bem do lado trocando fita de SNES e Mega Drive! O Mercado do Parque Piauí tem de tudo!",
-      "en": "Ice-cold glass-bottle Cajuína right next to the 16-Bit Box trading SNES and Mega Drive carts! Parque Piauí Market has everything!",
+      "who": "Zé da Cajuína · Ala Central / Zé · Cajuína Seller",
+      "pt": "Cajuína gelada na garrafa de vidro e, no salão do lado, o Box 16-Bit trocando fita de SNES e Mega Drive! O Mercado do Parque Piauí tem de tudo!",
+      "en": "Ice-cold glass-bottle Cajuína here, and in the hall next door the 16-Bit Box trading SNES and Mega Drive carts! Parque Piauí Market has everything!",
       "options": [
         [
           "Beleza, Zé!",
@@ -3135,7 +3418,7 @@
       ]
     },
     "dona_feira_fala": {
-      "who": "Dona Lúcia · Compras do Sábado",
+      "who": "Dona Lúcia · Compras do Sábado / Dona Lúcia · Saturday Shopping",
       "pt": "Vim fazer a feira da semana no Mercado e depois passo perto da Caixa d'Água! Aqui no Parque Piauí todas as ruas se ligam num circuito gostoso de andar.",
       "en": "Doing the Saturday grocery run at the Market, then walking past the Water Tower! Here in Parque Piauí every street loops right back around.",
       "options": [
@@ -3147,7 +3430,7 @@
       ]
     },
     "menina_pipa_fala": {
-      "who": "Bia da Pipa · Caixa d'Água",
+      "who": "Bia da Pipa · Caixa d'Água / Bia and her Kite · Water Tower",
       "pt": "O vento aqui na Praça da Caixa d'Água é o melhor de Teresina pra soltar pipa! Ei — ouvi dizer que o Téo tá te esperando na Praça do CSU com Mortal Kombat!",
       "en": "The breeze by the Water Tower Square is Teresina's best spot to fly a kite! Hey — I heard Téo is waiting for you at CSU Square with Mortal Kombat!",
       "options": [
@@ -3159,7 +3442,7 @@
       ]
     },
     "menino_bike_fala": {
-      "who": "Gui da Bike · Parque Piauí",
+      "who": "Gui da Bike · Parque Piauí / Gui and his Bike · Parque Piauí",
       "pt": "De bike ou de Corsa 96 agora dá pra dar a volta completa: Praça do CSU, Clube dos 100, Fábrica da Brahma, Promorar e voltar pela Juarez Távora!",
       "en": "By bike or 96 Corsa you can now ride full-circle: CSU Square, Clube dos 100, Brahma Brewery, Promorar, and loop right back up Juarez Távora!",
       "options": [
@@ -3171,7 +3454,7 @@
       ]
     },
     "padre_paroquia_fala": {
-      "who": "Padre Francisco · Perpétuo Socorro",
+      "who": "Padre Francisco · Perpétuo Socorro / Father Francisco · Perpétuo Socorro",
       "pt": "Paz e bem! Domingo depois da missa tem quermesse no salão paroquial e toda a vizinhança se encontra na Praça do CSU logo ali ao lado.",
       "en": "Peace be with you! Sunday after mass we host the parish festival, and the whole neighborhood gathers right next door at CSU Square.",
       "options": [
@@ -3200,7 +3483,7 @@
       ]
     },
     "mecanico_brahma_fala": {
-      "who": "Mestre Chico · Av. da Brahma",
+      "who": "Mestre Chico · Av. da Brahma / Mechanic Chico · Brahma Ave",
       "pt": "A oficina aqui perto da Fábrica da Brahma não para! Caminhão vermelho chegando e saindo o dia todo — e se seguir a pista pro leste já cai direto no Promorar!",
       "en": "Our garage near the Brahma Brewery never sleeps! Red delivery trucks roll in and out all day — keep heading east on this road and you hit Promorar!",
       "options": [
@@ -3224,7 +3507,7 @@
       ]
     },
     "taxista_96_fala": {
-      "who": "Taxista Evaldo · Aeroporto 96",
+      "who": "Taxista Evaldo · Aeroporto 96 / Evaldo the Cabbie · Airport 96",
       "pt": "Voo de Recife e São Paulo acabou de pousar em Teresina! Quer pegar um ônibus ou metrô pra atravessar a cidade rapidinho?",
       "en": "Flights from Recife and São Paulo just landed in Teresina! Need a quick bus or Metro ride across town?",
       "options": [
@@ -3241,7 +3524,7 @@
       ]
     },
     "corredor_orla_fala": {
-      "who": "Rafael · Corredor da Orla",
+      "who": "Rafael · Corredor da Orla / Rafael · Riverfront Runner",
       "pt": "Nada como correr na brisa da Beira-Rio do Poty de manhã e depois dar um mergulho gelado na piscina do Clube dos 100 à tarde!",
       "en": "Nothing beats jogging along the Rio Poty breeze in the morning and jumping into Clube dos 100's cool pool in the afternoon!",
       "options": [
@@ -3253,7 +3536,7 @@
       ]
     },
     "estudante_ufpi_fala": {
-      "who": "Camila · Estudante da UFPI",
+      "who": "Camila · Estudante da UFPI / Camila · UFPI Student",
       "pt": "Semana inteira estudando no Campus Ininga da UFPI, mas sábado à tarde eu tô garantida no quiosque da piscina do Clube dos 100 tomando Cajuína!",
       "en": "Studying all week at UFPI Ininga Campus, so Saturday afternoon you'll definitely find me at Clube dos 100's poolside bar sipping Cajuína!",
       "options": [
@@ -3265,9 +3548,9 @@
       ]
     },
     "bombeiro_pp_fala": {
-      "who": "Sargento Mendes · Bombeiros PI",
-      "pt": "No B-R-Ó BRÓ o calor de Teresina exige muita água e sombra! Nossa equipe fica de prontidão entre o Hospital de Urgência e a Zona Sul.",
-      "en": "During Teresina's B-R-Ó BRÓ season, drink plenty of water and stay cool! Our crew stays on watch between the Emergency Hospital and South Zone.",
+      "who": "Sargento Mendes · Bombeiros PI / Sergeant Mendes · Piauí Fire Dept",
+      "pt": "No B-R-Ó BRÓ o calor de Teresina exige muita água e sombra! Nossa equipe fica de prontidão entre o Pronto-Socorro e a Zona Sul.",
+      "en": "During Teresina's B-R-Ó BRÓ season, drink plenty of water and stay cool! Our crew stays on watch between the city ER and the South Zone.",
       "options": [
         [
           "Valeu, Sargento!",
@@ -3277,7 +3560,7 @@
       ]
     },
     "artesa_poti_fala": {
-      "who": "Mestra Rosa · Cerâmica Poti Velho",
+      "who": "Mestra Rosa · Cerâmica Poti Velho / Master Rosa · Poti Velho Pottery",
       "pt": "Cada pote de barro e jarro pintado nasce da argila das margens do Rio Poty. Tradição que passa de geração em geração em Teresina!",
       "en": "Every clay jar and painted vase is shaped from Rio Poty riverbank clay — a Teresina craft passed down through generations!",
       "options": [
@@ -3289,7 +3572,7 @@
       ]
     },
     "vendedor_rede_fala": {
-      "who": "Seu Pedro das Redes · Mercado Central",
+      "who": "Seu Pedro das Redes",
       "pt": "Rede de algodão trançada à mão pra tirar aquela soneca depois do almoço no quintal! Tem listrada, branca e colorida!",
       "en": "Hand-woven cotton hammocks for that post-lunch backyard nap! Striped, white, and colorful Piauí weaves!",
       "options": [
@@ -3302,8 +3585,8 @@
     },
     "echo_plumber_90": {
       "who": "Eco 1990 · Encanador / 1990 Echo · Red Plumber",
-      "pt": "Mamma mia! 1990 no Japão: o Super Famicom acendeu a Era de Ouro 16-Bit! Recuperei a Relíquia 1990 — agora você pode usar a Warp Star na aba 89-08 do Caderno para viajar entre eras!",
-      "en": "Mamma mia! 1990 Japan: the Super Famicom sparked the 16-Bit Golden Age! You awakened the 1990 Relic — use Warp Star in Notebook tab 89-08 to fast-travel across eras!",
+      "pt": "Mamma mia! 1990 no Japão: o Super Famicom acendeu a Era de Ouro 16-Bit! Recuperei a Relíquia 1990 — agora você pode usar a Warp Star na aba 89-08 do Caderno para viajar num piscar de olhos dentro do país!",
+      "en": "Mamma mia! 1990 Japan: the Super Famicom sparked the 16-Bit Golden Age! You awakened the 1990 Relic — use Warp Star in Notebook tab 89-08 to fast-travel anywhere in the country!",
       "options": [
         [
           "Ver Game Boy 1989 (1ª Pessoa)",
@@ -3421,8 +3704,8 @@
     },
     "echo_portal_07": {
       "who": "Eco 2007 · Piloto de Portais / 2007 Echo · Portal Explorer",
-      "pt": "O bolo não é mentira em Teresina! 2007 juntou Portal (EUA) e Mario Galaxy (Japão). Ative o Portal 2007 na aba 89-08 para marcar um Portal Azul na rua e voltar de qualquer ponto da cidade!",
-      "en": "The cake is real in Teresina! 2007 united Portal (USA) and Mario Galaxy (Japan). Activate the 2007 Portal in tab 89-08 to drop a Blue Portal outdoors and warp back from anywhere!",
+      "pt": "O bolo não é mentira em Teresina! 2007 juntou Portal (EUA) e Mario Galaxy (Japão). Ative o Portal 2007 na aba 89-08 para marcar um Portal Azul na rua e voltar de qualquer ponto do país!",
+      "en": "The cake is real in Teresina! 2007 united Portal (USA) and Mario Galaxy (Japan). Activate the 2007 Portal in tab 89-08 to drop a Blue Portal outdoors and warp back from anywhere in the country!",
       "options": [
         [
           "Ver Console 2001-2008 (1ª Pessoa)",
@@ -3454,7 +3737,7 @@
       ]
     },
     "chronicle_gb_89": {
-      "who": "Vitrine 1989 · Game Boy & Tetris / 1989 Showcase · Game Boy & Tetris",
+      "who": "1989 · Game Boy & Tetris",
       "pt": "1989 · Japão lança o Game Boy com Tetris — a fagulha inicial da nossa Crônica de 20 Anos! Complete 4 Relíquias de qualquer Ato para ganhar o bônus TETRIS (+R$15 e +250 XP)!",
       "en": "1989 · Japan launches the Game Boy with Tetris — the opening spark of our 20-Year Chronicle! Complete all 4 Relics of any Act to score a TETRIS Line-Clear (+R$15 & +250 XP)!",
       "options": [
@@ -3472,35 +3755,35 @@
     },
     "intl_narita_board": {
       "who": "Aeroporto de Tóquio · Narita / Tokyo Narita Airport",
-      "pt": "Bem-vindo ao Japão! Pela porta sul você sai direto em Akihabara (Tóquio). Pela esquerda volta ao Aeroporto de Teresina (Brasil), e pela direita cruza o Pacífico para os EUA!",
-      "en": "Welcome to Japan! Head south straight into Akihabara (Tokyo). Left gate flies back to Teresina Airport (Brazil), and right gate crosses the Pacific to the USA!",
+      "pt": "Bem-vindo ao Japão! A porta sul é o trem para Akihabara. Os portões levam à pista: Chicago fica a leste, Teresina a sudeste. O avião é seu.",
+      "en": "Welcome to Japan! The south door is the train to Akihabara. The gates lead to the runway: Chicago lies east, Teresina southeast. The plane is yours.",
       "options": [
+        [
+          "Embarcar e pilotar",
+          "Board and fly",
+          "@flight"
+        ],
         [
           "Ver Game Boy 1989 (1ª Pessoa)",
           "Watch 1989 Game Boy (1st-Person)",
           "@console0"
-        ],
-        [
-          "Abrir Crônica 1989–2008",
-          "Open 1989–2008 Chronicle",
-          "@chronicle"
         ]
       ]
     },
     "intl_usa_board": {
       "who": "Aeroporto Internacional EUA / USA International Terminal",
-      "pt": "Bem-vindo aos Estados Unidos! Saia ao sul para a Chicago Arcade Blvd (1992). Pela esquerda volte a Teresina (Brasil), e pela direita voe direto para Tóquio (Japão)!",
-      "en": "Welcome to the United States! Head south to Chicago Arcade Blvd (1992). Left gate flies back to Teresina (Brazil), and right gate flies straight to Tokyo (Japan)!",
+      "pt": "Bem-vindo aos Estados Unidos! A saída sul dá em Chicago, 1992. Os portões levam à pista: Tóquio fica a oeste, Teresina ao sul. O avião é seu.",
+      "en": "Welcome to the United States! The south exit opens on Chicago, 1992. The gates lead to the runway: Tokyo lies west, Teresina south. The plane is yours.",
       "options": [
+        [
+          "Embarcar e pilotar",
+          "Board and fly",
+          "@flight"
+        ],
         [
           "Ver Console 2001-2008 (1ª Pessoa)",
           "Watch 2001-2008 Console (1st-Person)",
           "@console3"
-        ],
-        [
-          "Abrir Crônica 1989–2008",
-          "Open 1989–2008 Chronicle",
-          "@chronicle"
         ]
       ]
     },
@@ -3522,9 +3805,9 @@
       ]
     },
     "jp_potato_89": {
-      "who": "Super Potato · Akihabara 1989 / Super Potato · Akihabara 1989",
-      "pt": "1989 · Nas vitrines de Akihabara, o primeiro Game Boy com Tetris brilha intacto! Relíquia 1989 do Japão recuperada — complete 4 Relíquias de qualquer Ato para o bônus TETRIS!",
-      "en": "1989 · Inside Akihabara's glass cases, the original Game Boy with Tetris shines! Japan's 1989 Relic recovered — clear any 4-Relic Act for a TETRIS bonus!",
+      "who": "Super Potato · Akihabara / Super Potato · Akihabara",
+      "pt": "Na vitrine da loja, um Game Boy de 1989, dos primeiros, com Tetris, brilha intacto! Relíquia 1989 do Japão recuperada — complete 4 Relíquias de qualquer Ato para o bônus TETRIS!",
+      "en": "In the shop's glass case, one of the first Game Boys from 1989 still shines, Tetris and all! Japan's 1989 Relic recovered — clear any 4-Relic Act for a TETRIS bonus!",
       "options": [
         [
           "Ver Game Boy 1989 (1ª Pessoa)",
@@ -3540,8 +3823,8 @@
     },
     "jp_taito_94": {
       "who": "Eco 1994 · Taito Akihabara / 1994 Echo · Taito Akihabara",
-      "pt": "1994 · Nos fliperamas de Akihabara, a arte 16-bit chegou ao auge com Super Metroid e Street Fighter! Use o Visor Raio-X na aba 89-08 para rastrear Relíquias entre Brasil, Japão e EUA!",
-      "en": "1994 · In Akihabara's arcades, 16-bit mastery peaked with Super Metroid and Street Fighter! Toggle X-Ray Visor in tab 89-08 to track Relics across Brazil, Japan & USA!",
+      "pt": "1994 · Em casa, Super Metroid. Nos fliperamas de Akihabara, fila para jogar Street Fighter! Use o Visor Raio-X na aba 89-08 para rastrear Relíquias entre Brasil, Japão e EUA!",
+      "en": "1994 · At home, Super Metroid. In Akihabara's arcades, a long line for Street Fighter! Toggle X-Ray Visor in tab 89-08 to track Relics across Brazil, Japan & USA!",
       "options": [
         [
           "Abrir Crônica 1989–2008",
@@ -3557,8 +3840,8 @@
     },
     "jp_kyoto_mario": {
       "who": "Eco 1990 · Santuário de Kyoto / 1990 Echo · Kyoto Shrine",
-      "pt": "Aqui em Kyoto, onde cartas Hanafuda viraram videogames em 1990, nasceu a magia do Super Mario World! A Warp Star agora liga Kyoto, Akihabara, Chicago, Los Angeles e Teresina!",
-      "en": "Right here in Kyoto, where Hanafuda cards evolved into video games in 1990, Super Mario World was born! Warp Star now links Kyoto, Akihabara, Chicago, LA & Teresina!",
+      "pt": "Aqui em Kyoto, onde cartas Hanafuda viraram videogames em 1990, nasceu a magia do Super Mario World! A Warp Star agora liga Kyoto a Akihabara; para Chicago ou Teresina, só de avião!",
+      "en": "Right here in Kyoto, where Hanafuda cards evolved into video games in 1990, Super Mario World was born! Warp Star now links Kyoto & Akihabara; to Chicago or Teresina only the plane goes!",
       "options": [
         [
           "Ver Game Boy 1989 (1ª Pessoa)",
@@ -3591,8 +3874,8 @@
     },
     "jp_shibuya_ff7": {
       "who": "Eco 1997 · Shibuya Crossing / 1997 Echo · Shibuya Crossing",
-      "pt": "1997 · Os telões de Shibuya anunciam o lançamento de Final Fantasy VII no PlayStation! Sua Barra LIMIT BREAK agora vibra em 3 países — em 100%, aperte X na rua!",
-      "en": "1997 · Shibuya's jumbotrons light up for Final Fantasy VII on PlayStation! Your LIMIT BREAK gauge now powers up across 3 countries — at 100%, press X outdoors!",
+      "pt": "1997 · O telão de Shibuya anuncia o lançamento de Final Fantasy VII no PlayStation! Sua Barra LIMIT BREAK agora vibra em 3 países — em 100%, aperte X na rua!",
+      "en": "1997 · Shibuya's big screen lights up for Final Fantasy VII on PlayStation! Your LIMIT BREAK gauge now powers up across 3 countries — at 100%, press X outdoors!",
       "options": [
         [
           "Ver PlayStation 1 (1ª Pessoa)",
@@ -3625,8 +3908,8 @@
     },
     "us_chicago_ninja": {
       "who": "Eco 1992 · Chicago Arcade Blvd / 1992 Echo · Chicago Arcade Blvd",
-      "pt": "Chicago, 1992! Foi nesta avenida de tijolos vermelhos sob o trem elevado que Mortal Kombat nasceu — e viajou até as mãos do seu amigo Téo na Praça do CSU em Teresina!",
-      "en": "Chicago, 1992! Right on this red-brick avenue under the L-train, Mortal Kombat was born — and traveled all the way to your friend Téo at CSU Square in Teresina!",
+      "pt": "Chicago, 1992! Foi aqui, na cidade do tijolo vermelho e do trem elevado, que Mortal Kombat nasceu — e viajou até as mãos do seu amigo Téo na Praça do CSU em Teresina!",
+      "en": "Chicago, 1992! Right here, in the city of red brick and elevated trains, Mortal Kombat was born — and traveled all the way to your friend Téo at CSU Square in Teresina!",
       "options": [
         [
           "Jogar Mortal Kombat (Chicago/CSU)!",
@@ -3676,8 +3959,8 @@
     },
     "us_cali_pier_99": {
       "who": "Píer de Santa Monica · Califórnia 1999 / Santa Monica Pier · 1999",
-      "pt": "1999 na Califórnia! Brisa do Pacífico, manobras de Tony Hawk Pro Skater (aperte X na rua!) e máquinas Gachapon trazidas de Yokosuka no Japão!",
-      "en": "1999 California! Pacific ocean breeze, Tony Hawk Pro Skater trick combos (press X outdoors!) and Gachapon machines shipped straight from Yokosuka, Japan!",
+      "pt": "1999 na Califórnia! Brisa do Pacífico e um banco todo riscado de skate. Aperte X na rua e mande as manobras de Tony Hawk's Pro Skater! Todo mundo troca cápsula Gachapon de Yokosuka.",
+      "en": "California, 1999! A Pacific breeze and a bench scraped up by skateboards. Press X outdoors for Tony Hawk's Pro Skater tricks! Everyone trades Gachapon capsules from Yokosuka.",
       "options": [
         [
           "Abrir Crônica 1989–2008",
@@ -3685,9 +3968,9 @@
           "@chronicle"
         ],
         [
-          "Ver PlayStation 1 (1ª Pessoa)",
-          "Watch PlayStation 1 (1st-Person)",
-          "@console2"
+          "Jogar Neo Geo Pocket na fila",
+          "Play Neo Geo Pocket in line",
+          "!bolso"
         ]
       ]
     },
@@ -3710,8 +3993,8 @@
     },
     "us_terminal_portal": {
       "who": "Eco 2007 · Terminal EUA / 2007 Echo · USA Terminal",
-      "pt": "2007 · Portal (EUA) + Super Mario Galaxy (Japão)! Com seu Portal Azul/Laranja você dobra o espaço entre Chicago, Tóquio e Parque Piauí! Pronto para o Grande Final em Teresina?",
-      "en": "2007 · Portal (USA) + Super Mario Galaxy (Japan)! With your Blue/Orange Portal you bend space between Chicago, Tokyo & Parque Piauí! Ready for the Grand Finale in Teresina?",
+      "pt": "2007 · Portal (EUA) + Super Mario Galaxy (Japão)! Com seu Portal Azul/Laranja você dobra o espaço dentro de cada país; o mar, só de avião! Pronto para o Grande Final em Teresina?",
+      "en": "2007 · Portal (USA) + Super Mario Galaxy (Japan)! With your Blue/Orange Portal you bend space within each country; the sea takes a plane! Ready for the Grand Finale in Teresina?",
       "options": [
         [
           "Ver Console 2001-2008 (1ª Pessoa)",
@@ -3727,8 +4010,8 @@
     },
     "electric_sul_caso": {
       "who": "Haru",
-      "pt": "Quem montou o controle azul? Procura no balcão.",
-      "en": "Who built the blue pad? Look on the counter.",
+      "pt": "Quem montou o controle azul? Olha nas gavetas da loja de peças.",
+      "en": "Who built the blue pad? Check the drawers at the parts shop.",
       "options": []
     },
     "electric_sul_pista": {
@@ -3775,8 +4058,8 @@
     },
     "radio_kaikan_caso": {
       "who": "Ren",
-      "pt": "De onde veio o chiado da fita? Olha na mesa.",
-      "en": "Where did the hiss come from? Check the table.",
+      "pt": "De onde veio o chiado da fita? Olha no balcão.",
+      "en": "Where did the hiss come from? Look on the counter.",
       "options": []
     },
     "radio_kaikan_pista": {
@@ -3805,13 +4088,13 @@
     },
     "pecas_akiba_pista": {
       "who": "Pista / Clue",
-      "pt": "O contato de saída está gasto. Por isso ninguém conseguia pausar. Volte a falar com Jun.",
+      "pt": "O contato do botão Start está gasto. Por isso ninguém conseguia pausar. Volte a falar com Jun.",
       "en": "The Start contact is worn. That explains why nobody could pause. Talk to Jun again.",
       "options": []
     },
     "pecas_akiba_fim": {
       "who": "Jun",
-      "pt": "O contato de saída está gasto. Por isso ninguém conseguia pausar.",
+      "pt": "O contato do botão Start está gasto. Por isso ninguém conseguia pausar.",
       "en": "The Start contact is worn. That explains why nobody could pause.",
       "options": [
         [
@@ -3823,8 +4106,8 @@
     },
     "potato_2f_caso": {
       "who": "Nao",
-      "pt": "Por que a caixa está tão pesada? Confere a TV.",
-      "en": "Why is the box so heavy? Check the TV.",
+      "pt": "Por que a caixa está tão pesada? Olha na vitrine dos portáteis.",
+      "en": "Why is the box so heavy? Check the handheld case.",
       "options": []
     },
     "potato_2f_pista": {
@@ -3847,20 +4130,20 @@
     },
     "osaka_den_caso": {
       "who": "Kota",
-      "pt": "O que significam as três letras no topo do placar? Procura no balcão.",
-      "en": "What are those initials on the high score board? Look on the counter.",
+      "pt": "O que significam as três letras no topo do placar? Olha no banco do canal.",
+      "en": "What are those initials on the high score board? Look at the bench by the canal.",
       "options": []
     },
     "osaka_den_pista": {
       "who": "Pista / Clue",
-      "pt": "BIA foi gravado na madeira. Nem desligando a máquina o nome some. Volte a falar com Kota.",
-      "en": "BIA is carved in the wood. Even a power cut cannot erase it. Talk to Kota again.",
+      "pt": "BIA também está gravado na madeira do banco. Desse placar ninguém apaga o nome. Volte a falar com Kota.",
+      "en": "BIA is carved in the bench too. Nobody can wipe that score. Talk to Kota again.",
       "options": []
     },
     "osaka_den_fim": {
       "who": "Kota",
-      "pt": "BIA foi gravado na madeira. Nem desligando a máquina o nome some.",
-      "en": "BIA is carved in the wood. Even a power cut cannot erase it.",
+      "pt": "BIA também está gravado na madeira do banco. Desse placar ninguém apaga o nome.",
+      "en": "BIA is carved in the bench too. Nobody can wipe that score.",
       "options": [
         [
           "Vamos jogar",
@@ -3871,20 +4154,20 @@
     },
     "taito_2f_caso": {
       "who": "Saki",
-      "pt": "Por que a fila parou se o jogo continua? Procura no balcão.",
-      "en": "Why has the queue stopped while the game runs? Look on the counter.",
+      "pt": "Por que a fila parou se o jogo continua? Olha na máquina de bebidas.",
+      "en": "Why has the queue stopped while the game runs? Check the drinks machine.",
       "options": []
     },
     "taito_2f_pista": {
       "who": "Pista / Clue",
-      "pt": "A ficha na borda guarda o lugar de quem saiu para buscar troco. Volte a falar com Saki.",
-      "en": "A coin on the edge saves a place for someone getting change. Talk to Saki again.",
+      "pt": "A ficha em cima da máquina guarda o lugar de quem saiu para buscar troco. Volte a falar com Saki.",
+      "en": "The token on top of the machine saves a place for someone getting change. Talk to Saki again.",
       "options": []
     },
     "taito_2f_fim": {
       "who": "Saki",
-      "pt": "A ficha na borda guarda o lugar de quem saiu para buscar troco.",
-      "en": "A coin on the edge saves a place for someone getting change.",
+      "pt": "A ficha em cima da máquina guarda o lugar de quem saiu para buscar troco.",
+      "en": "The token on top of the machine saves a place for someone getting change.",
       "options": [
         [
           "Vamos jogar",
@@ -3895,20 +4178,20 @@
     },
     "hi_tech_caso": {
       "who": "Kei",
-      "pt": "Qual dos dois monitores atrasava? Confere a TV.",
-      "en": "Which monitor lagged behind? Check the TV.",
+      "pt": "Qual dos dois monitores atrasava? Olha o reflexo no vidro da máquina de bebidas.",
+      "en": "Which monitor lagged behind? Check the reflection in the drinks machine.",
       "options": []
     },
     "hi_tech_pista": {
       "who": "Pista / Clue",
-      "pt": "O reflexo na janela mostra os dois pulos juntos. Era a gravação. Volte a falar com Kei.",
-      "en": "Both jumps line up in the window reflection. It was the recording. Talk to Kei again.",
+      "pt": "O reflexo no vidro mostra os dois pulos juntos. Era a gravação. Volte a falar com Kei.",
+      "en": "Both jumps line up in the glass. It was the recording. Talk to Kei again.",
       "options": []
     },
     "hi_tech_fim": {
       "who": "Kei",
-      "pt": "O reflexo na janela mostra os dois pulos juntos. Era a gravação.",
-      "en": "Both jumps line up in the window reflection. It was the recording.",
+      "pt": "O reflexo no vidro mostra os dois pulos juntos. Era a gravação.",
+      "en": "Both jumps line up in the glass. It was the recording.",
       "options": [
         [
           "Vamos jogar",
@@ -3919,8 +4202,8 @@
     },
     "osaka_duelo_caso": {
       "who": "Mai",
-      "pt": "Quem pagou pela revanche? Olha na mesa.",
-      "en": "Who paid for the rematch? Check the table.",
+      "pt": "Quem pagou pela revanche? Olha no balcão, no livro do caixa.",
+      "en": "Who paid for the rematch? Check the ledger on the counter.",
       "options": []
     },
     "osaka_duelo_pista": {
@@ -3967,8 +4250,8 @@
     },
     "kyoto_cartas_caso": {
       "who": "Yui",
-      "pt": "Para quem era o maço com uma carta a menos? Procura no balcão.",
-      "en": "Who was the short deck for? Look on the counter.",
+      "pt": "Para quem era o maço com uma carta a menos? Olha no banco vermelho da casa de chá.",
+      "en": "Who was the short deck for? Look on the red bench outside the tea house.",
       "options": []
     },
     "kyoto_cartas_pista": {
@@ -4015,8 +4298,8 @@
     },
     "bambu_caso": {
       "who": "Miki",
-      "pt": "Por que dobraram o mapa pelo meio? Procura no balcão.",
-      "en": "Why fold the map in half? Look on the counter.",
+      "pt": "Por que dobraram o mapa pelo meio? Ele ficou ali no banco, dá uma olhada.",
+      "en": "Why fold the map in half? It's still on that bench, take a look.",
       "options": []
     },
     "bambu_pista": {
@@ -4039,8 +4322,8 @@
     },
     "cha_kyoto_caso": {
       "who": "Hina",
-      "pt": "A carta molhou antes de ser enviada? Confere a TV.",
-      "en": "Was the letter wet before mailing? Check the TV.",
+      "pt": "A carta molhou antes de ser enviada? Olha na mesa.",
+      "en": "Was the letter wet before mailing? Look on the table.",
       "options": []
     },
     "cha_kyoto_pista": {
@@ -4063,8 +4346,8 @@
     },
     "kyoto_trem_caso": {
       "who": "Aki",
-      "pt": "Qual trem levou a encomenda? Olha na mesa.",
-      "en": "Which train carried the parcel? Check the table.",
+      "pt": "Qual trem levou a encomenda? Olha no guichê.",
+      "en": "Which train carried the parcel? Check the ticket window.",
       "options": []
     },
     "kyoto_trem_pista": {
@@ -4087,8 +4370,8 @@
     },
     "center_gai_caso": {
       "who": "Hiro",
-      "pt": "Onde foi tirada a foto da capa? Procura no balcão.",
-      "en": "Where was the cover shot taken? Look on the counter.",
+      "pt": "Onde foi tirada a foto da capa? Olha as revistas na porta da editora.",
+      "en": "Where was the cover shot taken? Check the magazines outside the publisher.",
       "options": []
     },
     "center_gai_pista": {
@@ -4111,8 +4394,8 @@
     },
     "harajuku_caso": {
       "who": "Rin",
-      "pt": "Quem fez a munhequeira de Bia? Confere a TV.",
-      "en": "Who made Bia’s wristband? Check the TV.",
+      "pt": "Quem fez a munhequeira de Bia? Olha na prateleira.",
+      "en": "Who made Bia’s wristband? Check the shelf.",
       "options": []
     },
     "harajuku_pista": {
@@ -4183,8 +4466,8 @@
     },
     "tokyo_lock_caso": {
       "who": "Tomo",
-      "pt": "Qual chave abre o armário de Emi? Confere a TV.",
-      "en": "Which key opens Emi’s locker? Check the TV.",
+      "pt": "Qual chave abre o armário de Emi? Olha no guichê.",
+      "en": "Which key opens Emi’s locker? Check the ticket window.",
       "options": []
     },
     "tokyo_lock_pista": {
@@ -4205,22 +4488,52 @@
         ]
       ]
     },
+    "trem_narita": {
+      "who": "Trem do aeroporto / Airport Train",
+      "pt": "O trem para o aeroporto de Narita sai daqui. Leva pouco mais de uma hora, e mala grande viaja no corredor.",
+      "en": "The train to Narita airport leaves from here. It takes a little over an hour, and big suitcases ride in the aisle.",
+      "options": []
+    },
+    "trem_osaka": {
+      "who": "Estação de Osaka / Osaka Station",
+      "pt": "O trem para Kyoto sai por esta porta e chega em meia hora. Dá tempo de comer uma porção de takoyaki, não duas.",
+      "en": "The train to Kyoto leaves through this door and gets there in half an hour. Time for one tray of takoyaki, not two.",
+      "options": []
+    },
+    "canal_lamen": {
+      "who": "Balcão do lámen / Ramen Counter",
+      "pt": "Três banquinhos e uma panela que ferve desde cedo. O dono só pergunta uma coisa: com ovo ou sem ovo?",
+      "en": "Three stools and a pot that has been boiling since morning. The owner asks just one thing: egg or no egg?",
+      "options": []
+    },
+    "canal_agua": {
+      "who": "Canal / Canal",
+      "pt": "De dia o canal é quieto. De noite as lanternas acendem e a água fica cheia de riscos vermelhos.",
+      "en": "By day the canal is quiet. At night the lanterns come on and red streaks run all over the water.",
+      "options": []
+    },
+    "canal_banco": {
+      "who": "Banco do canal / Canal Bench",
+      "pt": "Alguém riscou no encosto o placar de um duelo: 7 a 6. Embaixo, com outra letra: revanche amanhã.",
+      "en": "Someone scratched a match score into the backrest: 7 to 6. Below it, in another hand: rematch tomorrow.",
+      "options": []
+    },
     "chicago_blvd_caso": {
       "who": "Jo",
-      "pt": "Por que o rival jogou de costas? Procura no balcão.",
-      "en": "Why did the rival face away? Look on the counter.",
+      "pt": "Por que o rival jogou de costas? Olha na vitrine da pizzaria.",
+      "en": "Why did the rival face away? Check the pizzeria window.",
       "options": []
     },
     "chicago_blvd_pista": {
       "who": "Pista / Clue",
-      "pt": "O vidro da lanchonete refletia a tela do segundo jogador. Volte a falar com Jo.",
-      "en": "The diner window reflected player two’s screen. Talk to Jo again.",
+      "pt": "O vidro da pizzaria refletia a tela do segundo jogador. Volte a falar com Jo.",
+      "en": "The pizzeria window reflected player two’s screen. Talk to Jo again.",
       "options": []
     },
     "chicago_blvd_fim": {
       "who": "Jo",
-      "pt": "O vidro da lanchonete refletia a tela do segundo jogador.",
-      "en": "The diner window reflected player two’s screen.",
+      "pt": "O vidro da pizzaria refletia a tela do segundo jogador.",
+      "en": "The pizzeria window reflected player two’s screen.",
       "options": [
         [
           "Vamos jogar",
@@ -4231,8 +4544,8 @@
     },
     "chicago_l_caso": {
       "who": "Lou",
-      "pt": "O barulho de trem prova o horário? Procura no balcão.",
-      "en": "Can train noise prove the time? Look on the counter.",
+      "pt": "O barulho de trem prova o horário? Olha na bilheteria.",
+      "en": "Can train noise prove the time? Check the ticket booth.",
       "options": []
     },
     "chicago_l_pista": {
@@ -4255,8 +4568,8 @@
     },
     "deep_dish_caso": {
       "who": "Dee",
-      "pt": "Quantos ficaram para a partida extra? Confere a TV.",
-      "en": "How many stayed for the extra match? Check the TV.",
+      "pt": "Quantos ficaram para a partida extra? Olha perto da geladeira.",
+      "en": "How many stayed for the extra match? Look by the fridge.",
       "options": []
     },
     "deep_dish_pista": {
@@ -4279,8 +4592,8 @@
     },
     "mocap_caso": {
       "who": "Cal",
-      "pt": "De quem é a sombra ao lado da câmera? Olha na mesa.",
-      "en": "Whose shadow is beside the camera? Check the table.",
+      "pt": "De quem é a sombra ao lado da câmera? Vai lá ver de perto.",
+      "en": "Whose shadow is beside the camera? Go take a closer look.",
       "options": []
     },
     "mocap_pista": {
@@ -4303,8 +4616,8 @@
     },
     "porch_lan_caso": {
       "who": "Val",
-      "pt": "Por que um jogador não aparecia na rede? Procura no balcão.",
-      "en": "Why was one player missing from the network? Look on the counter.",
+      "pt": "Por que um jogador não aparecia na rede? Olha no computador.",
+      "en": "Why was one player missing from the network? Check the computer.",
       "options": []
     },
     "porch_lan_pista": {
@@ -4327,8 +4640,8 @@
     },
     "la_oeste_caso": {
       "who": "Mo",
-      "pt": "Qual crachá passou duas vezes? Procura no balcão.",
-      "en": "Which pass was scanned twice? Look on the counter.",
+      "pt": "Qual crachá passou duas vezes? Pergunta no carrinho de cachorro-quente.",
+      "en": "Which pass was scanned twice? Ask at the hot dog cart.",
       "options": []
     },
     "la_oeste_pista": {
@@ -4351,8 +4664,8 @@
     },
     "west_hall_caso": {
       "who": "Ana",
-      "pt": "A demonstração era ao vivo? Olha na mesa.",
-      "en": "Was it a live demo? Check the table.",
+      "pt": "A demonstração era ao vivo? Olha nos monitores do fundo.",
+      "en": "Was it a live demo? Check the monitors at the back.",
       "options": []
     },
     "west_hall_pista": {
@@ -4375,8 +4688,8 @@
     },
     "south_hall_caso": {
       "who": "Lee",
-      "pt": "Qual versão foi mostrada ao público? Procura no balcão.",
-      "en": "Which version did visitors see? Look on the counter.",
+      "pt": "Qual versão foi mostrada ao público? Olha no estande do fundo.",
+      "en": "Which version did visitors see? Check the booth at the back.",
       "options": []
     },
     "south_hall_pista": {
@@ -4399,8 +4712,8 @@
     },
     "la_press_caso": {
       "who": "Pat",
-      "pt": "Por que a notícia chegou um dia antes? Confere a TV.",
-      "en": "Why did the story arrive a day early? Check the TV.",
+      "pt": "Por que a notícia chegou um dia antes? Olha no fax.",
+      "en": "Why did the story arrive a day early? Check the fax.",
       "options": []
     },
     "la_press_pista": {
@@ -4423,8 +4736,8 @@
     },
     "garage_valley_caso": {
       "who": "Sam",
-      "pt": "Como salvar sem um cartão de memória? Olha na mesa.",
-      "en": "How could they save without a memory card? Check the table.",
+      "pt": "Como salvar sem um cartão de memória? Olha na bancada.",
+      "en": "How could they save without a memory card? Check the workbench.",
       "options": []
     },
     "garage_valley_pista": {
@@ -4447,8 +4760,8 @@
     },
     "seattle_rain_caso": {
       "who": "Noa",
-      "pt": "Qual pacote sobreviveu à chuva? Procura no balcão.",
-      "en": "Which package survived the rain? Look on the counter.",
+      "pt": "Qual pacote sobreviveu à chuva? Olha na caixa de jornal do outro lado da rua.",
+      "en": "Which package survived the rain? Check the paper box across the street.",
       "options": []
     },
     "seattle_rain_pista": {
@@ -4471,8 +4784,8 @@
     },
     "cafe_seattle_caso": {
       "who": "Kim",
-      "pt": "Quem virou a noite no estúdio? Confere a TV.",
-      "en": "Who worked through the night? Check the TV.",
+      "pt": "Quem virou a noite no estúdio? Olha no caixa.",
+      "en": "Who worked through the night? Check the cash register.",
       "options": []
     },
     "cafe_seattle_pista": {
@@ -4495,8 +4808,8 @@
     },
     "dev_seattle_caso": {
       "who": "Ray",
-      "pt": "Por que o erro só aparece na segunda partida? Olha na mesa.",
-      "en": "Why does the bug only appear on replay? Check the table.",
+      "pt": "Por que o erro só aparece na segunda partida? Olha no mural.",
+      "en": "Why does the bug only appear on replay? Check the notice board.",
       "options": []
     },
     "dev_seattle_pista": {
@@ -4519,8 +4832,8 @@
     },
     "retro_seattle_caso": {
       "who": "Ali",
-      "pt": "Qual peça falta no mostruário? Procura no balcão.",
-      "en": "What is missing from the display? Look on the counter.",
+      "pt": "Qual peça falta no mostruário? Olha na vitrine da esquerda.",
+      "en": "What is missing from the display? Check the glass case on the left.",
       "options": []
     },
     "retro_seattle_pista": {
@@ -4543,20 +4856,20 @@
     },
     "night_build_caso": {
       "who": "Sky",
-      "pt": "Quem ficou para assinar os créditos? Confere a TV.",
-      "en": "Who stayed to sign the credits? Check the TV.",
+      "pt": "Quem ficou para assinar os créditos? Olha no mural.",
+      "en": "Who stayed to sign the credits? Check the notice board.",
       "options": []
     },
     "night_build_pista": {
       "who": "Pista / Clue",
-      "pt": "Uma lista de testadores foi presa ao verso da caixa. Volte a falar com Sky.",
-      "en": "A list of testers is taped to the back of the box. Talk to Sky again.",
+      "pt": "Uma lista de testadores está presa no mural. Volte a falar com Sky.",
+      "en": "A list of testers is pinned to the notice board. Talk to Sky again.",
       "options": []
     },
     "night_build_fim": {
       "who": "Sky",
-      "pt": "Uma lista de testadores foi presa ao verso da caixa.",
-      "en": "A list of testers is taped to the back of the box.",
+      "pt": "Uma lista de testadores está presa no mural.",
+      "en": "A list of testers is pinned to the notice board.",
       "options": [
         [
           "Vamos jogar",
@@ -4567,8 +4880,8 @@
     },
     "venice_caso": {
       "who": "Kit",
-      "pt": "Onde acaba a corrida gravada por Rui? Procura no balcão.",
-      "en": "Where does Rui’s recorded run end? Look on the counter.",
+      "pt": "Onde acaba a corrida gravada por Rui? Olha na bicicleta do calçadão.",
+      "en": "Where does Rui’s recorded run end? Check the bike on the boardwalk.",
       "options": []
     },
     "venice_pista": {
@@ -4591,8 +4904,8 @@
     },
     "santa_monica_caso": {
       "who": "Max",
-      "pt": "Qual câmera filmou a queda? Procura no balcão.",
-      "en": "Which camera caught the fall? Look on the counter.",
+      "pt": "Qual câmera filmou a queda? Procura no balcão de prêmios.",
+      "en": "Which camera caught the fall? Look on the prize counter.",
       "options": []
     },
     "santa_monica_pista": {
@@ -4615,8 +4928,8 @@
     },
     "mall_games_caso": {
       "who": "Eli",
-      "pt": "Qual fita voltou para a prateleira errada? Confere a TV.",
-      "en": "Which cart went on the wrong shelf? Check the TV.",
+      "pt": "Qual fita voltou para a prateleira errada? Confere a do fundo, à direita.",
+      "en": "Which cart went on the wrong shelf? Check the one at the back, on the right.",
       "options": []
     },
     "mall_games_pista": {
@@ -4639,8 +4952,8 @@
     },
     "times_square_caso": {
       "who": "Ivy",
-      "pt": "Por que a tela gigante ficou sem som? Olha na mesa.",
-      "en": "Why did the big screen go silent? Check the table.",
+      "pt": "Por que a tela gigante ficou sem som? Olha no guichê de fichas.",
+      "en": "Why did the big screen go silent? Check the token booth.",
       "options": []
     },
     "times_square_pista": {
@@ -4663,8 +4976,8 @@
     },
     "ny_flagship_caso": {
       "who": "Ben",
-      "pt": "Quem ganhou o último torneio da loja? Procura no balcão.",
-      "en": "Who won the final store tournament? Look on the counter.",
+      "pt": "Quem ganhou o último torneio da loja? Procura no estande 1989-2008.",
+      "en": "Who won the final store tournament? Look at the 1989-2008 stand.",
       "options": []
     },
     "ny_flagship_pista": {
@@ -4709,6 +5022,24 @@
         ]
       ]
     },
+    "csu_fundos_liga": {
+      "who": "Clube da Liga / League Club",
+      "pt": "Casa azul, sem placa. Pela janela vem torcida e barulho de controle: é o Clube da Liga.",
+      "en": "A blue house with no sign. Cheering and button mashing come through the window: this is the League Club.",
+      "options": []
+    },
+    "csu_fundos_radio": {
+      "who": "Rádio da praça / Square Radio",
+      "pt": "Casa azul, sem placa. Pela janela, alguém testa o microfone: é a Rádio da praça.",
+      "en": "A blue house with no sign. Through the window, someone is testing the microphone: this is Square Radio.",
+      "options": []
+    },
+    "csu_fundos_final": {
+      "who": "Sala da revanche / Rematch Room",
+      "pt": "Casa azul, sem placa. Lá dentro alguém pede mais uma: é a Sala da revanche.",
+      "en": "A blue house with no sign. Someone inside is asking for one more match: this is the Rematch Room.",
+      "options": []
+    },
     "csu_liga_caso": {
       "who": "Rita",
       "pt": "Como montaram a chave do torneio? Olha na mesa.",
@@ -4717,8 +5048,8 @@
     },
     "csu_liga_pista": {
       "who": "Pista / Clue",
-      "pt": "Os nomes saíram de um saco de tampinhas numeradas. Volte a falar com Rita.",
-      "en": "Names came out of a bag of numbered bottle caps. Talk to Rita again.",
+      "pt": "Debaixo da mesa, um saco de tampinhas numeradas. Os nomes saíram dali! Volte a falar com Rita.",
+      "en": "Under the table, a bag of numbered bottle caps. That's where the names came from! Talk to Rita again.",
       "options": []
     },
     "csu_liga_fim": {
@@ -4733,10 +5064,16 @@
         ]
       ]
     },
+    "csu_liga_chave": {
+      "who": "Chave do torneio / Tournament Bracket",
+      "pt": "Oito nomes na tachinha e a linha da final em branco. Alguém já escreveu o próprio nome lá, a lápis, bem fraquinho.",
+      "en": "Eight names pinned up and a blank line for the final. Somebody already put their own name there, in pencil, very lightly.",
+      "options": []
+    },
     "csu_radio_caso": {
       "who": "Léo",
-      "pt": "Quem pediu silêncio na transmissão? Procura no balcão.",
-      "en": "Who asked for silence on air? Look on the counter.",
+      "pt": "Quem pediu silêncio na transmissão? Procura na mesa do rádio.",
+      "en": "Who asked for silence on air? Look on the desk with the radio.",
       "options": []
     },
     "csu_radio_pista": {
@@ -4759,20 +5096,20 @@
     },
     "csu_final_caso": {
       "who": "Bia",
-      "pt": "Por que o troféu ficou aqui? Confere a TV.",
-      "en": "Why did the trophy stay here? Check the TV.",
+      "pt": "Cadê o troféu da revanche? Olha atrás da TV.",
+      "en": "Where did the rematch trophy go? Look behind the TV.",
       "options": []
     },
     "csu_final_pista": {
       "who": "Pista / Clue",
-      "pt": "A base é o peso que segura a porta aberta pra meninada. Volte a falar com Bia.",
-      "en": "Its base holds the door open for the neighborhood kids. Talk to Bia again.",
+      "pt": "Um bilhete: “O troféu tá segurando a porta do CSU aberta pra meninada.” Volte a falar com Bia.",
+      "en": "A note: “The trophy is propping the CSU door open for the kids.” Talk to Bia again.",
       "options": []
     },
     "csu_final_fim": {
       "who": "Bia",
-      "pt": "A base é o peso que segura a porta aberta pra meninada.",
-      "en": "Its base holds the door open for the neighborhood kids.",
+      "pt": "Então é o troféu que segura a porta do CSU aberta pra meninada! Deixa ele lá.",
+      "en": "So the trophy is what keeps the CSU door open for the kids! Let's leave it there.",
       "options": [
         [
           "Vamos jogar",
@@ -4805,10 +5142,40 @@
         ]
       ]
     },
+    "anexo_vitrine": {
+      "who": "Cartuchos do Bairro / Neighborhood Cartridges",
+      "pt": "Cada fita tem uma etiqueta escrita à mão: a locadora de onde veio e o nome de quem doou. Tem até marca de mordida.",
+      "en": "Every cartridge has a handwritten tag: the rental shop it came from and who gave it away. One even has bite marks.",
+      "options": []
+    },
+    "anexo_azulejos": {
+      "who": "Azulejos / Painted Tiles",
+      "pt": "Antes de virar museu, isto aqui era um mercado coberto. Os azulejos ficaram. Fui contar as florzinhas, cheguei em quarenta e me perdi.",
+      "en": "Before it was a museum, this was a covered market. The tiles stayed. I tried counting the flowers, got to forty and lost track.",
+      "options": []
+    },
+    "anexo_bandeirinhas": {
+      "who": "Bandeirinhas / Party Flags",
+      "pt": "Sobraram do São João do museu, e ninguém teve coragem de tirar. Ficaram bem em cima dos videogames.",
+      "en": "Left over from the museum's June party, and nobody had the heart to take them down. They look good above the consoles.",
+      "options": []
+    },
+    "anexo_consoles": {
+      "who": "Videogames Doados / Donated Consoles",
+      "pt": "Videogames que o bairro doou pro museu, todos ligados. A plaquinha avisa: “Pode jogar. Só não puxe o fio!”",
+      "en": "Consoles the neighborhood gave to the museum, all switched on. The little sign says: “Go ahead and play. Just don’t yank the cord!”",
+      "options": []
+    },
+    "anexo_fliperama": {
+      "who": "Fliperama Antigo / Old Arcade Cabinet",
+      "pt": "Veio de um bar que fechou. Na lateral, alguém riscou o recorde a canivete, e o museu não deixou lixar.",
+      "en": "It came from a bar that closed down. Somebody carved the high score into the side, and the museum wouldn’t let anyone sand it off.",
+      "options": []
+    },
     "arquivo_piaui_caso": {
       "who": "Nina",
-      "pt": "Dito guardou a nota da televisão? Procura no balcão.",
-      "en": "Did Dito keep the TV receipt? Look on the counter.",
+      "pt": "Dito guardou a nota da televisão? Procura no armário de fitas da direita.",
+      "en": "Did Dito keep the TV receipt? Look in the tape cabinet on the right.",
       "options": []
     },
     "arquivo_piaui_pista": {
@@ -4876,6 +5243,165 @@
           "@badge19"
         ]
       ]
+    },
+    "lanchonete_tv": {
+      "who": "TV da Lanchonete / Snack Bar TV",
+      "pt": "O Nintendinho da casa fica ligado o dia todo. Se a fita não pegar, é só assoprar e tentar de novo.",
+      "en": "The snack bar's NES stays on all day. If the cartridge won't start, just blow on it and try again.",
+      "options": [
+        [
+          "Jogar Contra",
+          "Play Contra",
+          "!contra"
+        ],
+        [
+          "Jogar Super Mario Bros. 3",
+          "Play Super Mario Bros. 3",
+          "!encanador"
+        ]
+      ]
+    },
+    "armazem_32x": {
+      "who": "Demonstração · 32X / 32X Demo",
+      "pt": "Novidade no Armazém: um 32X encaixado em cima do Mega Drive. O vendedor deixa jogar enquanto a mãe escolhe a geladeira.",
+      "en": "New at the Armazém: a 32X plugged into the top of a Mega Drive. The salesman lets you play while mom picks a fridge.",
+      "options": [
+        [
+          "Jogar Knuckles' Chaotix",
+          "Play Knuckles' Chaotix",
+          "!chaotix"
+        ]
+      ]
+    },
+    "us_lago_vista": {
+      "who": "Fim do deque / End of the jetty",
+      "pt": "Não dá pra ver a outra margem. Tem onda, tem gaivota, tem vento de mar, mas a água é doce que nem a do Poti. Lá em casa ninguém vai acreditar.",
+      "en": "You can't see the other side. It has waves, gulls and a sea wind, yet the water is as fresh as the Poti. Nobody back home will believe it.",
+      "options": []
+    },
+    "us_beco_maquina": {
+      "who": "Cartaz do torneio / Tournament flyer",
+      "pt": "Colaram um cartaz na caixa de jornal: torneio hoje no fliperama da avenida. A primeira ficha já veio junto, presa com fita adesiva.",
+      "en": "Somebody taped a flyer to the paper box: tournament tonight at the arcade on the avenue. The first token comes with it, stuck on with tape.",
+      "options": [
+        [
+          "Jogar a ficha",
+          "Use the token",
+          "!torneio"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?torneio"
+        ]
+      ]
+    },
+    "us_parque_lanche": {
+      "who": "Cachorro-quente / Hot dogs",
+      "pt": "Aqui vem mostarda, pepino, tomate, cebola e pimenta. Pedi ketchup e o moço fingiu que não ouviu. Imagina se eu peço milho e batata palha.",
+      "en": "It comes with mustard, pickle, tomato, onion and peppers. I asked for ketchup and he pretended not to hear. Imagine if I ask for corn and potato sticks.",
+      "options": []
+    },
+    "us_blvd_jornal": {
+      "who": "Jornal grátis / Free paper",
+      "pt": "Página de classificados: vendo Super Nintendo com dois controles, motivo casamento. Alguém escreveu do lado, à caneta: não casa!",
+      "en": "Classified ads: Super Nintendo for sale, two controllers, reason: wedding. Someone wrote next to it in pen: don't do it!",
+      "options": [
+        [
+          "Jogar em dupla",
+          "Play for two",
+          "!coop"
+        ]
+      ]
+    },
+    "us_pier_vista": {
+      "who": "Ponta do píer / End of the pier",
+      "pt": "Daqui pra frente é só o Pacífico. Pelo mapa, seguindo reto a gente chega no Japão. De ônibus e avião deu bem mais trabalho.",
+      "en": "From here on it is all Pacific. On the map, straight ahead takes you to Japan. By bus and plane it was a lot more work.",
+      "options": []
+    },
+    "us_shopping_maquina": {
+      "who": "Cachorro-quente / Hot dogs",
+      "pt": "O moço aposta um cachorro-quente com quem chegar mais longe que ele no jogo de briga. Até hoje só pagou um, e foi pra própria mãe.",
+      "en": "He bets a hot dog with anyone who gets further than him in the fighting game. So far he has only paid up once, to his own mom.",
+      "options": [
+        [
+          "Topar a aposta",
+          "Take the bet",
+          "!rua_luta"
+        ],
+        [
+          "Ver ficha",
+          "Details",
+          "?rua_luta"
+        ]
+      ]
+    },
+    "us_venice_curva": {
+      "who": "Curva da praia / Bend of the beach",
+      "pt": "A praia faz a curva aqui. De um lado o píer, do outro o estacionamento. Dá pra ver quem chega antes de quem chega ver a gente.",
+      "en": "The beach bends here. The pier on one side, the car park on the other. You see who is coming before they see you.",
+      "options": []
+    },
+    "parada_akihabara": {
+      "who": "Estação Akihabara / Akihabara Station",
+      "pt": "Por esta porta, a linha verde chega a Shibuya em meia hora. O trem para Kyoto sai no minuto marcado: trinta segundos depois, já é outro trem.",
+      "en": "Through this door, the green line reaches Shibuya in half an hour. The train to Kyoto leaves on the minute: thirty seconds late and it is another train.",
+      "options": [
+        [
+          "Ver destinos",
+          "See destinations",
+          "@bus"
+        ]
+      ]
+    },
+    "parada_kyoto": {
+      "who": "Ponto de ônibus / Bus Stop",
+      "pt": "Este ônibus vai para a estação. De lá sai o trem-bala para Tóquio: em dia limpo, dá para ver o Fuji do lado esquerdo.",
+      "en": "This bus goes to the station. The bullet train to Tokyo leaves from there: on a clear day, Mt Fuji shows on the left.",
+      "options": [
+        [
+          "Ver destinos",
+          "See destinations",
+          "@bus"
+        ]
+      ]
+    },
+    "parada_chicago": {
+      "who": "Rodoviária de Chicago / Chicago Bus Depot",
+      "pt": "Ônibus para Los Angeles. São dois dias de estrada; leve moeda para o fliperama das paradas.",
+      "en": "Coach to Los Angeles. Two days on the road; bring quarters for the arcade at every rest stop.",
+      "options": [
+        [
+          "Ver destinos",
+          "See destinations",
+          "@bus"
+        ]
+      ]
+    },
+    "parada_la": {
+      "who": "Terminal de Los Angeles / Los Angeles Depot",
+      "pt": "Ônibus para Chicago pela Rota 66. O motorista só para onde tem café e uma máquina de pinball.",
+      "en": "Coach to Chicago along Route 66. The driver only stops where there is coffee and a pinball machine.",
+      "options": [
+        [
+          "Ver destinos",
+          "See destinations",
+          "@bus"
+        ]
+      ]
+    },
+    "us_trem_la": {
+      "who": "Horário do trem / Train times",
+      "pt": "Trem pra Chicago: duas noites dormindo sentado, um deserto inteiro na janela e um vagão só pra tomar café.",
+      "en": "Train to Chicago: two nights sleeping in your seat, a whole desert in the window and a car just for coffee.",
+      "options": []
+    },
+    "us_trem_seattle": {
+      "who": "Horário do trem / Train times",
+      "pt": "Trem pra Chicago: duas noites de viagem, com montanha dos dois lados. Leva um portátil e pilha de sobra.",
+      "en": "Train to Chicago: two nights on board, mountains on both sides. Bring a handheld and plenty of batteries.",
+      "options": []
     }
   },
   "milestones": {

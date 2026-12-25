@@ -22,16 +22,18 @@ def identities():
 
 def schedules(rooms):
     ids = identities()
-    seen = {}
+    seen, days = {}, {}
     for room in rooms:
-        for spot in room["spots"]:
+        for i, spot in enumerate(room["spots"]):
             if not spot[4]:
                 continue
+            mine = room["spot_days"].get(i) or 127
             for hour in range(24):
                 if active(spot[11],spot[12],hour):
                     key = (ids[spot[4]] or spot[4]), hour
-                    check(key not in seen, f"{spot[4]} at {hour}h in {seen.get(key)} and {room['key']}")
-                    seen[key] = room["key"]
+                    check(not days.get(key,0) & mine, f"{spot[4]} at {hour}h in {seen.get(key)} and {room['key']}")
+                    days[key] = days.get(key,0) | mine
+                    seen.setdefault(key, room["key"])
     return seen
 
 def brains(nodes):
@@ -127,7 +129,8 @@ def profiles(nodes):
         check(all(type(v)==int and 0<=v<=100 for v in traits),name)
         contact = ids[row["contact"]] if "contact" in row else 0
         check(contact!=idx,name)
-        blob[idx*8:idx*8+8] = bytes(games+traits+[contact,1])
+        kind = list(config["styles"]).index(row.get("style","collector" if name in cases else "neighbor"))+1
+        blob[idx*8:idx*8+8] = bytes(games+traits+[contact,kind])
     return blob
 
 
@@ -160,19 +163,20 @@ def describe(actor=None,hour=12):
 
 
 def inspect_save(raw, identity):
-    """Read V6 only. Never open a world or write to the save directory."""
+    """Read V8 only. Never open a world or write to the save directory."""
     import zlib
-    check(len(raw)==7640 and struct.unpack_from("<I",raw,24)[0]==6, "Expected a CW05 V6 save")
+    check(len(raw)==9976 and struct.unpack_from("<I",raw,4)[0]==8, "Expected a CW05 V8 save")
     check(zlib.crc32(raw[:-4])==struct.unpack_from("<I",raw,len(raw)-4)[0],"Save checksum mismatch")
     check(0<identity<=255,"Invalid resident")
-    offset=840+223*12  # V5 body + extended friend records
+    offset=3608  # Of life in CwSave
     node,speaker,last,played,cycle,when,news,origin,br,jp,us=struct.unpack_from("<HBBIII5B",raw,offset)
     last_node,visits,trust,rivalry,topic,source,favorite,chat,shared=struct.unpack_from(
         "<H6BII",raw,offset+24+16*identity)
-    now=struct.unpack_from("<I",raw,28)[0]*1440+(struct.unpack_from("<I",raw,16)[0]&65535)
+    clock,day=struct.unpack_from("<2I",raw,8)
+    now=day*1440+(clock&65535)
     def games(mask):
         return [i for i in range(20) if mask&(1<<i)]
-    return dict(save_version=6,minute=now,conversation=node,speaker=speaker,
+    return dict(save_version=8,minute=now,conversation=node,speaker=speaker,
                 last_dialogue=last_node,invitation_progress=visits,trust=trust,rivalry=rivalry,
                 last_chat_minute=chat-1 if chat else None,
                 games_together=games(shared),last_shared=favorite-1 if favorite else None,

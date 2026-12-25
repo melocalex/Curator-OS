@@ -31,29 +31,43 @@
       "plaza",
       8,
       8,
-      24,
+      15,
       5
+    ],
+    [
+      "beco",
+      24,
+      4,
+      9,
+      5
+    ],
+    [
+      "quadra",
+      24,
+      6,
+      9,
+      6
     ],
     [
       "road",
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       29,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -74,11 +88,6 @@
       }
     },
     {
-      "prop_id": "muro_flor",
-      "x": 25,
-      "y": 8
-    },
-    {
       "prop_id": "sobrado",
       "x": 34,
       "y": 8
@@ -90,8 +99,8 @@
     },
     {
       "prop_id": "soccer_ball",
-      "x": 22,
-      "y": 11,
+      "x": 28,
+      "y": 10,
       "interaction": {
         "label": "Bola do Recreio / Recess Soccer",
         "nodes": [
@@ -111,23 +120,23 @@
     },
     {
       "prop_id": "streetlamp",
-      "x": 32,
+      "x": 34,
       "y": 12
     },
     {
-      "prop_id": "turquesa",
-      "x": 2,
-      "y": 23
-    },
-    {
-      "prop_id": "rosa",
+      "prop_id": "uno",
       "x": 14,
-      "y": 23
+      "y": 18
     },
     {
-      "prop_id": "varanda",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 3,
+      "y": 18
     }
   ],
   "doors": [
@@ -136,12 +145,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "praca_integracao",
       "arrival": [
-        2,
-        11,
+        1,
+        9,
         2
       ]
     },
@@ -150,12 +159,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "quadra_escola",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     }
@@ -163,10 +172,10 @@
   "spots": [
     {
       "x": 18,
-      "y": 11,
+      "y": 9,
       "w": 2,
       "h": 1,
-      "label": "Sino da Escola · 07:30 / School Bell",
+      "label": "Entrada da Escola · Aula 07h–12h / School Door · Class 7AM–12PM",
       "nodes": [
         "escola_aula_quiz"
       ]
@@ -187,19 +196,6 @@
       ]
     }
   ],
-  "lanes": [
-    {
-      "y": 478,
-      "direction": "left",
-      "speed": 4,
-      "cars": 15
-    },
-    {
-      "y": 536,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
-    }
-  ],
+  "lanes": [],
   "weather": "street"
 }

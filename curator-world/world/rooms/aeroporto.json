@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -99,19 +99,14 @@
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 2,
-      "y": 23
+      "prop_id": "uno",
+      "x": 22,
+      "y": 12
     },
     {
-      "prop_id": "sobrado",
-      "x": 14,
-      "y": 23
-    },
-    {
-      "prop_id": "turquesa",
-      "x": 27,
-      "y": 23
+      "prop_id": "uno",
+      "x": 20,
+      "y": 18
     }
   ],
   "doors": [
@@ -120,12 +115,12 @@
         39,
         9,
         1,
-        8
+        12
       ],
       "to": "mirante",
       "arrival": [
-        2,
-        14,
+        1,
+        9,
         2
       ]
     },
@@ -134,12 +129,12 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "mercado_mafua",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     }
@@ -173,15 +168,15 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
-      "speed": 5,
-      "cars": 31
+      "speed": 4,
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 31
     }
   ],

@@ -1,7 +1,7 @@
 {
   "key": "locadora_promorar",
-  "pt": "Vídeo Clube Promorar",
-  "en": "Promorar Video Club",
+  "pt": "Mega Vídeo · Promorar",
+  "en": "Mega Vídeo · Promorar",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "promorar",
@@ -44,7 +44,7 @@
       "x": 6,
       "y": 7,
       "interaction": {
-        "label": "Locadora da Zona Sul / South Video Club",
+        "label": "Balcão da Mega Vídeo / Mega Vídeo Counter",
         "nodes": [
           "mega_video_balcao"
         ]
@@ -52,33 +52,24 @@
     },
     {
       "prop_id": "ilha",
-      "x": 2,
+      "x": 4,
       "y": 10
     },
     {
-      "prop_id": "ilha",
-      "x": 14,
-      "y": 10
-    },
-    {
-      "prop_id": "tapes",
-      "x": 1,
-      "y": 6
-    },
-    {
-      "prop_id": "tapes",
-      "x": 15,
-      "y": 6
+      "prop_id": "tv_sega",
+      "x": 12,
+      "y": 10,
+      "interaction": {
+        "label": "Mega Drive",
+        "nodes": [
+          "promorar_locadora"
+        ]
+      }
     },
     {
       "prop_id": "fan",
-      "x": 18,
+      "x": 13,
       "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
     }
   ],
   "spots": [

@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       12,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       26,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -111,14 +111,24 @@
     },
     {
       "prop_id": "corsa_96",
-      "x": 24,
-      "y": 19,
+      "x": 19,
+      "y": 18,
       "interaction": {
         "label": "Corsa 96 · Dirceu / Drive 96 Corsa",
         "nodes": [
-          "corsa"
+          "corsa_rua"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 4,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 31,
+      "y": 18
     }
   ],
   "doors": [
@@ -127,42 +137,42 @@
         0,
         9,
         1,
-        8
+        12
       ],
       "to": "av_dom_severino",
       "arrival": [
-        37,
-        11,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        12,
+        9,
         1,
-        6
+        12
       ],
       "to": "clube_dos_100",
       "arrival": [
-        2,
-        15,
+        1,
+        9,
         2
       ]
     }
   ],
   "lanes": [
     {
-      "y": 462,
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 31
-    },
-    {
-      "y": 518,
-      "direction": "left",
-      "speed": 5,
-      "cars": 15
     }
   ],
   "spots": [

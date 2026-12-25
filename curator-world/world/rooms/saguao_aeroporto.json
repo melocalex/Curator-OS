@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -38,12 +38,12 @@
     },
     {
       "area": [
-        1,
+        0,
         8,
         1,
         2
       ],
-      "to": "narita_terminal",
+      "to": "ceu",
       "arrival": [
         3,
         9,
@@ -52,12 +52,12 @@
     },
     {
       "area": [
-        18,
+        19,
         8,
         1,
         2
       ],
-      "to": "usa_terminal",
+      "to": "ceu",
       "arrival": [
         3,
         9,
@@ -68,40 +68,34 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "vitrine",
-      "x": 6,
-      "y": 7,
-      "interaction": {
-        "label": "Painel de Voos / Flight Board",
-        "nodes": [
-          "aeroporto_voos"
-        ]
-      }
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 10
     },
     {
-      "prop_id": "bebidas",
-      "x": 1,
-      "y": 6
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 12
     },
     {
-      "prop_id": "mesa",
-      "x": 2,
-      "y": 11
-    },
-    {
-      "prop_id": "mesa",
+      "prop_id": "bench_blue",
       "x": 14,
-      "y": 11
+      "y": 10
     },
     {
-      "prop_id": "fan",
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "prop_id": "capacho",
+      "x": 0,
+      "y": 9
+    },
+    {
+      "prop_id": "capacho",
       "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "y": 9
     }
   ],
   "spots": [
@@ -112,6 +106,16 @@
       "label": "Eco 2007 · Portais / 2007 Echo · Portal Explorer",
       "nodes": [
         "echo_portal_07"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "w": 2,
+      "h": 1,
+      "label": "Painel de Voos / Flight Board",
+      "nodes": [
+        "aeroporto_voos"
       ]
     }
   ]

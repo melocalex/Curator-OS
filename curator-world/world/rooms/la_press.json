@@ -25,37 +25,20 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "la_oeste",
       "arrival": [
-        17,
         10,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "tv_lia",
-      "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "la_press_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_la_press",
@@ -70,6 +53,17 @@
         9,
         21
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 12,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "la_press_pista"
+      ]
     }
-  ]
+  ],
+  "region": "us"
 }

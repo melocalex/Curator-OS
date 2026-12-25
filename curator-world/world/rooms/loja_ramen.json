@@ -1,0 +1,51 @@
+{
+  "key": "loja_ramen",
+  "pt": "Casa de Ramen",
+  "en": "Ramen Shop",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "shop",
+  "region": "jp",
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_loja_ramen",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        21,
+        26,
+        2,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "frente_ramen_bicicleta",
+      "x": 31,
+      "y": 17
+    }
+  ],
+  "spots": [],
+  "lanes": []
+}

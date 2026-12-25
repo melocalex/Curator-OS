@@ -21,25 +21,11 @@
         39,
         21,
         1,
-        8
+        9
       ],
       "to": "av_juarez",
       "arrival": [
-        2,
-        12,
-        2
-      ]
-    },
-    {
-      "area": [
-        39,
-        15,
         1,
-        4
-      ],
-      "to": "q33",
-      "arrival": [
-        2,
         11,
         2
       ]
@@ -49,27 +35,27 @@
         0,
         21,
         1,
-        8
+        9
       ],
-      "to": "ponto_onibus",
+      "to": "av_wall_ferraz",
       "arrival": [
-        37,
-        18,
+        38,
+        20,
         3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 842,
+      "y": 810,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 914,
+      "y": 886,
       "direction": "right",
-      "speed": 5,
+      "speed": 4,
       "cars": 15
     }
   ],
@@ -206,7 +192,7 @@
       "motion": "idle",
       "facing": 0,
       "route": [],
-      "label": "Barracas & Cerâmica / Clay & Produce",
+      "label": "Verduras & Tecidos / Greens & Cloth",
       "nodes": [
         "feira_barro"
       ],
@@ -270,8 +256,8 @@
     },
     {
       "prop_id": "utility_pole",
-      "x": 38,
-      "y": 23
+      "x": 37,
+      "y": 19
     },
     {
       "prop_id": "lanches",
@@ -300,24 +286,14 @@
       "y": 11
     },
     {
-      "prop_id": "uno",
-      "x": 7,
-      "y": 14
-    },
-    {
-      "prop_id": "pickup",
-      "x": 26,
-      "y": 14
-    },
-    {
       "prop_id": "moto",
       "x": 15,
       "y": 14
     },
     {
       "prop_id": "cargueira",
-      "x": 36,
-      "y": 17
+      "x": 29,
+      "y": 13
     },
     {
       "prop_id": "oferta",
@@ -346,8 +322,8 @@
     },
     {
       "prop_id": "graos",
-      "x": 11,
-      "y": 21
+      "x": 23,
+      "y": 19
     },
     {
       "prop_id": "caixas",
@@ -364,6 +340,21 @@
           "banca_pirata_beto"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 26,
+      "y": 29
+    },
+    {
+      "prop_id": "uno",
+      "x": 16,
+      "y": 29
+    },
+    {
+      "prop_id": "uno",
+      "x": 15,
+      "y": 23
     }
   ],
   "ground": [

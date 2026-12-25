@@ -2,115 +2,255 @@
   "key": "akihabara",
   "pt": "Akihabara Electric Town · Tóquio (JP)",
   "en": "Akihabara Electric Town · Tokyo (JP)",
-  "w": 960,
+  "w": 1280,
   "h": 768,
   "indoor": 0,
   "wind": 1,
+  "land": "tokyo",
   "bounds": [
     0,
     9,
-    30,
-    14
+    40,
+    12
   ],
   "ground": [
     [
-      "floor_jp_akihabara",
+      "cement",
       0,
       0,
-      30,
+      40,
       24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
     ]
   ],
   "doors": [
     {
       "area": [
-        5,
+        39,
         9,
-        2,
-        1
-      ],
-      "to": "akihabara_loja",
-      "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        14,
-        9,
-        2,
-        1
-      ],
-      "to": "narita_terminal",
-      "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        23,
-        9,
-        2,
-        1
-      ],
-      "to": "akihabara_arcade",
-      "arrival": [
-        9,
-        12,
-        1
-      ]
-    },
-    {
-      "area": [
-        29,
-        10,
         1,
         12
       ],
-      "to": "shibuya_97",
+      "to": "electric_sul",
       "arrival": [
         1,
-        15,
+        9,
         2
       ]
     },
     {
       "area": [
         0,
-        10,
+        9,
         1,
         12
       ],
-      "to": "kyoto_santuario",
+      "to": "electric_sul",
       "arrival": [
-        28,
-        15,
+        38,
+        9,
         3
       ]
     }
   ],
-  "lanes": [
+  "objects": [
     {
-      "y": 448,
-      "direction": "right",
-      "speed": 4,
-      "cars": 15
+      "prop_id": "jp_akihabara_loja",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "akihabara_loja",
+        9,
+        12,
+        1
+      ]
     },
     {
-      "y": 530,
-      "direction": "left",
-      "speed": 4,
-      "cars": 15
+      "prop_id": "jp_ramen",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_arcade",
+      "x": 13,
+      "y": 8,
+      "link": [
+        "akihabara_arcade",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_narita",
+      "x": 20,
+      "y": 8,
+      "link": [
+        "narita_terminal",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_trem",
+      "x": 27,
+      "y": 8,
+      "link": [
+        "tokyo_lock",
+        13,
+        6,
+        0
+      ]
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 33,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 19,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_guarda_chuvas",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 19,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 11,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 20
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 29,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 18
     }
   ],
-  "objects": [],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
   "spots": [
     {
-      "x": 11,
+      "x": 17,
       "y": 10,
       "actor": "jp_speedster",
       "label": "Eco 1991 · Ouriço Veloz (JP) / 1991 Speedster (JP)",
@@ -119,14 +259,25 @@
       ]
     },
     {
-      "x": 19,
-      "y": 19,
+      "x": 27,
+      "y": 8,
       "w": 2,
       "h": 1,
-      "label": "Voo / Ônibus Internacional / Intl Flight Stop",
+      "label": "Estação Akihabara / Akihabara Station",
       "nodes": [
-        "clara_parada"
+        "parada_akihabara"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "label": "Trem do aeroporto / Airport Train",
+      "nodes": [
+        "trem_narita"
       ]
     }
-  ]
+  ],
+  "region": "jp"
 }

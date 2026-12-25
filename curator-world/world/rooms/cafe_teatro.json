@@ -24,9 +24,9 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        8,
+        14,
+        4,
         1
       ],
       "to": "teatro_4_setembro",
@@ -41,7 +41,7 @@
   "objects": [
     {
       "prop_id": "cafezinho",
-      "x": 15,
+      "x": 4,
       "y": 6,
       "interaction": {
         "label": "Café do Theatro / Theater Coffee",
@@ -51,29 +51,29 @@
       }
     },
     {
-      "prop_id": "vitrine",
-      "x": 5,
-      "y": 7
-    },
-    {
       "prop_id": "bebidas",
       "x": 1,
       "y": 6
     },
     {
-      "prop_id": "mesa",
+      "prop_id": "cafe",
       "x": 2,
+      "y": 9
+    },
+    {
+      "prop_id": "cafe",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "cafe",
+      "x": 11,
       "y": 11
     },
     {
-      "prop_id": "mesa",
-      "x": 13,
-      "y": 11
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "quadro",
+      "x": 15,
+      "y": 12
     }
   ],
   "spots": []

@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_museu",
+      "floor_museu_cinema",
       0,
       0,
       20,
@@ -25,13 +25,13 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "museu_anexo",
       "arrival": [
-        17,
+        19,
         10,
         0
       ]
@@ -40,9 +40,9 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "mesa",
+      "prop_id": "tea",
       "x": 12,
-      "y": 10,
+      "y": 9,
       "interaction": {
         "label": "Pista / Clue",
         "nodes": [
@@ -51,9 +51,49 @@
       }
     },
     {
-      "prop_id": "fan",
-      "x": 17,
+      "prop_id": "wicker_chair",
+      "x": 6,
+      "y": 10
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 12,
+      "y": 11
+    },
+    {
+      "prop_id": "wicker_chair",
+      "x": 14,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 5,
       "y": 12
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 13
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 15,
+      "y": 13
     }
   ],
   "spots": [

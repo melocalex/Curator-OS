@@ -31,31 +31,14 @@
       ],
       "to": "chicago_blvd",
       "arrival": [
-        17,
-        10,
+        27,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 12,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "mocap_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_mocap",
@@ -70,6 +53,23 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 2,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "mocap_pista"
+      ]
     }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_pit_fighter",
+    "snes_mortal_kombat_3",
+    "nes_narc",
+    "snes_ultimate_mortal_kombat_3"
   ]
 }

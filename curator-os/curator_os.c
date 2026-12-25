@@ -1077,6 +1077,7 @@ static void act_toggle_favorite(int gi);
 #include "progression.h"
 #include "curator_discover_ui.h"
 #include "ui_home.h"
+static const char *locadora_note(int gi);
 #include "ui_world.h"
 static void cw_accepted_launch(int gi) {
     if (!cw.pack || g_st.screen!=SCR_WORLD) return;
@@ -1087,6 +1088,7 @@ static void cw_accepted_launch(int gi) {
         cw_badge_award(i,0);
         break;
     }
+    cw_tale_played(gi);
     cw_check_achievements();
     cw_save();
 }
@@ -4321,6 +4323,8 @@ void retro_run(void) {
             int tw = typo_measure(TYPE_ACTION, g_toast_msg) + 28;
             if (tw > C_W - 40) tw = C_W - 40;
             int tx = (C_W - tw) / 2, ty = C_H - 72;
+            if (g_st.screen == SCR_WORLD && !cw.book) /* clear of dialogue, prompt and map */
+                ty = cw.active_node && !cw.tip && cw_box_y > 60 ? cw_box_y - 38 : cw.active_node ? ty - 118 : ty - 54 < cw_say_y - 34 ? ty - 54 : cw_say_y - 34;
             fill_rounded(g_fb, tx, ty, tw, 30, 8, P->text, 255);
             draw_role_text(g_fb, tx + 14, ty + 6, tw - 28, g_toast_msg, P->canvas, TYPE_ACTION);
         }
@@ -4972,6 +4976,26 @@ void curator_qa_set_prefs(int appearance, int lang, int hc, int text_large, int 
 
 int curator_qa_world_version(void) { return cw.pack ? cw.pack->capability : 0; }
 #ifdef CW_PREVIEW
+/* Play one song from its first bar, alone, into out. Returns the samples in one turn of the song. */
+int curator_qa_score(int song,int16_t *out,int frames) {
+    if (!cw.pack || song<0 || song>=CW_SONGS) return 0;
+    int loop=0;
+    const CwScore *s=&cw.pack->scores[song];
+    if (!cw_cycle[0][64]) cw_cycles();
+    memset(&cw_song,0,sizeof(cw_song));
+    cw_song.theme=song;
+    cw_song.gain=cw_song.target=3200;
+    for (int i=0;i<frames;i++) {
+        int32_t l=0,r=0;
+        cw_sample(&l,&r);
+        out[2*i]=(int16_t)(l>32767 ? 32767 : l<-32768 ? -32768 : l);
+        out[2*i+1]=(int16_t)(r>32767 ? 32767 : r<-32768 ? -32768 : r);
+    }
+    loop=(s->step[0]|s->step[1]<<8)*64*s->length;
+    memset(&cw_song,0,sizeof(cw_song));
+    return loop;
+}
+int curator_qa_song(void) { return cw_song.target ? cw_song.theme : -1; }
 int curator_qa_world_failure(int stage) {
     cw_fault=stage;
     int ok=cw_save();
@@ -4979,7 +5003,7 @@ int curator_qa_world_failure(int stage) {
     return ok;
 }
 int curator_qa_world_external(int i) {
-    if (i<0 || i>=CW_GAMES || !cw.pack || !cw_host_play) return 0;
+    if (i<0 || i>=CW_TITLES || !cw.pack || !cw_host_play) return 0;
     int gi=cdb3_find_id(cw_string(cw.pack->games[i]));
     if (gi<0 || gi>=gm_count()) return 0;
     CwPosition before=cw.pos;
@@ -4987,11 +5011,68 @@ int curator_qa_world_external(int i) {
     cw_finish_reel(1);
     return !cw.card && !memcmp(&before,&cw.pos,sizeof(before));
 }
+/* Put the play panel of any catalog game on screen. Returns its console, or -1. */
+int curator_qa_world_card(const char *id) {
+    int gi=cw.pack ? cdb3_find_id(id) : -1;
+    if (gi<0 || gi>=gm_count()) return -1;
+    cw.active_node=cw.pos.node=cw.reel=cw.elapsed=0;
+    cw.card=gi+1;
+    return cw_reel_of(gi);
+}
 int curator_qa_world_offers(void) {
     return cw.social.count+(cw.social.count && cw.social.queue[0].ready ? 256 : 0);
 }
 int curator_qa_world_bag(void) { return cw.bag.credits | (cw_bag_count()<<8) | (cw.reserved_game<<16); }
 int curator_qa_world_reads(void) { return cw.frame_reads; }
+/* Where the hero and the window are. The last two say how far the land has moved since the last door. */
+int curator_qa_world_where(int *out) {
+    if (!cw.pack) return 0;
+    int row[14] = {cw.pos.room, cw.pos.x, cw.pos.y, cw.pos.dir, cw.moving, cw.step_max, cw.gait, cw.riding, cw.held_dir, cw.save_due,
+                   cw.view_x, cw.view_y, cw.seam_x, cw.seam_y};
+    memcpy(out, row, sizeof(row));
+    return 1;
+}
+/* The land alone: ground, props and lamps with the window anywhere, without people, cars, weather or signs. Returns how many streets it shows. */
+int curator_qa_world_bare(int ox, int oy, int frame, uint16_t *out) {
+    CwDrawItem items[9 * CW_OVERLAYS];
+    int seen = 0, now = cw.anim_frame, sky = cw.hist.weather_override;
+    for (int i = 0; i < 9; i++) {
+        if (cw.land[i].room < 0) continue;
+        if (!cw.land[i].whole && !cw_prove_all(&cw.land[i])) return -1;
+        seen += cw_in_sight(i, ox, oy);
+    }
+    cw.anim_frame = frame;
+    cw.hist.weather_override = 1;
+    cw_draw_land(ox, oy);
+    int n = cw_queue_props(items, 0, ox, oy);
+    cw_sort_items(items, n);
+    for (int i = 0; i < n; i++) cw_blit_overlay(&cw.land[items[i].x], items[i].idx, ox - cw_land_u(items[i].x), oy - cw_land_v(items[i].x));
+    cw_light(ox, oy);
+    cw.anim_frame = now;
+    cw.hist.weather_override = sky;
+    if (out) memcpy(out, g_fb, C_W * C_H * 2);
+    return seen;
+}
+/* This very moment drawn once more, or as it would be with no light in any window. Returns how many windows are lit. */
+int curator_qa_world_view(int dark, uint16_t *out) {
+    uint8_t kept[9][4];
+    for (int i = 0; i < 9; i++) {
+        memcpy(kept[i], cw.land[i].map.pn_bytes, 4);
+        if (dark) memset(cw.land[i].map.pn_bytes, 0, 4);
+    }
+    cw_draw(curator_active_palette());
+    for (int i = 0; i < 9; i++) memcpy(cw.land[i].map.pn_bytes, kept[i], 4);
+    if (out) memcpy(out, g_fb, C_W * C_H * 2);
+    return cw.panes;
+}
+/* Every car: on the move or not, floor x and y, direction, screen x, guest. */
+void curator_qa_world_cars(int *out) {
+    for (int i = 0; i < CW_TRAFFIC; i++) {
+        const CwCarState *c = &cw.traffic[i];
+        int row[6] = {c->active, c->x, c->y, c->dir, cw_px(c->x, c->y) - cw.view_x, c->guest};
+        memcpy(out + 6 * i, row, sizeof(row));
+    }
+}
 int curator_qa_tip(void) { return cw.tip | (cw.game_pov<<8); }
 int curator_qa_bond(int id) {
     if (id<0 || id>255) return -1;
@@ -5028,6 +5109,16 @@ int curator_qa_world_progress(void) {
 void curator_qa_world_restart(void) {
     cw.flags = 0;
     cw.day = 0;
+    cw.arrived = 0;
+    memset(&cw.errands,0,sizeof(cw.errands));
+    /* Nobody remembers earlier visits, so nobody has a tape on hold for them either. */
+    memset(&cw.social,0,sizeof(cw.social));
+    memset(&cw.life,0,sizeof(cw.life));
+    memset(cw.memory,0,sizeof(cw.memory));
+    memset(cw.chat,0,sizeof(cw.chat));
+    memset(cw.said,0,sizeof(cw.said));
+    memset(cw.recent,0,sizeof(cw.recent));
+    cw.here=cw.came=cw.wet=cw.raining=0;
     cw.active_node = cw.pos.node = cw.pos.stage = cw.pos.choice = cw.card = cw.reel = 0;
 }
 int curator_qa_world_grid(uint8_t *grid) {
@@ -5112,6 +5203,44 @@ int curator_qa_case(void) {
     return slot>=0 && slot<CW_CASES ? cw.districts.stage[slot] | (cw.game_pov<<8) : -1;
 }
 int curator_qa_letters(void) { return cw.hist.letters; }
+/* The remark used in the last conversation (index+1) | its score << 16, and the facts seen by one spot. */
+int curator_qa_line(void) { return cw.line | (cw.line_score<<16); }
+unsigned curator_qa_facts(int spot) { return cw_facts(&cw_map()->spots[spot]); }
+const char *curator_qa_text(void) { return cw_say(&cw.pack->nodes[cw.active_node].text); }
+int curator_qa_tape(int game,int minutes) { return cw.bag.due[game]=minutes ? cw_now()+minutes : 0; }
+int curator_qa_page(int page) {
+    if (page<0 || page>CW_PAGES) return 0;
+    cw.hist.letters=(cw.hist.letters&160)|page;
+    return 1;
+}
+/* Replace both letter decisions, given as bits 32 and 128. */
+int curator_qa_decide(int bits) { return cw.hist.letters=(cw.hist.letters&95)|(bits&160); }
+const char *curator_qa_ending(void) { return cw_letter_ending(0); }
+/* Steps done, answers, tracked slot and wallet for one side story. */
+int curator_qa_tale(int slot) {
+    if (slot<1 || slot>CW_TALES) return -1;
+    return cw.errands.step[slot-1] | (cw.errands.pick[slot-1]<<8) | (cw.errands.track<<16) | (cw.prog.reais<<24);
+}
+int curator_qa_tale_set(int slot,int step,int pick,int age) {
+    if (slot<1 || slot>CW_TALES || step<0 || step>cw.pack->tales[slot-1].count) return 0;
+    cw.errands.step[slot-1]=step;
+    cw.errands.pick[slot-1]=pick;
+    cw.errands.mark[slot-1]=(uint16_t)(cw_now()-age);
+    cw.errands.track=step ? slot : 0;
+    return 1;
+}
+/* Exit index | remaining rooms << 8 for the current goal. 255 means no exit is needed. */
+int curator_qa_guide(void) {
+    cw.way_key=0;
+    cw_guide_update();
+    return (cw.way_door&255) | (cw.way_hops<<8) | (int)((unsigned)cw_guide_goal()<<16);
+}
+int curator_qa_ride(int kind) { return cw.riding=kind; }
+int curator_qa_face(int dir) { return cw.pos.dir=dir&3; }
+int curator_qa_weekend(void) {
+    while (!cw_weekend()) cw.day++;
+    return cw.day;
+}
 int curator_qa_letter_pick(int spot) {
     if (spot<0 || spot>=CW_SPOTS || !cw_map()->spots[spot].w) return -1;
     cw_collect_letter(spot);
@@ -5124,6 +5253,176 @@ int curator_qa_world_scene(int room, int hour, int x, int y) {
     cw.tip=cw.recommended_by=0;
     cw.active_node = cw.rental = cw.reserved_game = cw.riding = cw.crossing = cw.moving = cw.book = cw.card = cw.reel = 0;
     return cw_read_room(room);
+}
+/* Use the power of one year of the chronicle with every relic in hand; returns the room one stands in afterwards. */
+int curator_qa_world_power(int era) {
+    if (!cw.pack || (unsigned)era >= CW_ERAS) return -1;
+    cw_hist_ensure_init();
+    cw.hist.relics_mask = (1u << CW_ERAS) - 1;
+    cw.hist_idx = era;
+    cw_hist_activate_selected();
+    return cw.pos.room;
+}
+/* Which plane one flies; one of them instead of -1 is taken for the next flight that curator_qa_world_fly starts. */
+int curator_qa_world_plane(int plane) {
+    if ((unsigned)plane < CW_PLANES) cw.fly.plane = plane;
+    return cw.fly.plane;
+}
+/* The plane in the air at x,y (floor pixels of the sea map), having left the airport port. */
+int curator_qa_world_fly(int port, float x, float y, float high, float turn, int minute) {
+    if (!cw.pack || (unsigned)port >= CW_AIRPORTS) return 0;
+    const CwAirport *p = &cw.pack->ports[port];
+    if (!curator_qa_world_scene(p->room, 0, p->tx, p->ty)) return 0;
+    cw_fly_start();
+    cw.minute = minute;
+    if (cw.fly.stage && high > 0) {
+        cw.fly.stage = CW_FLY_AIR;
+        cw.fly.x = x; cw.fly.y = y; cw.fly.high = high; cw.fly.turn = turn;
+        cw.fly.speed = 2.4f; cw.fly.flown = 2000;
+    }
+    return cw.fly.stage;
+}
+/* The transit board as if someone had asked for it here; returns how many stops it lists. */
+int curator_qa_world_stops(void) {
+    uint8_t stops[CW_BUS_STOPS];
+    if (!cw.pack) return 0;
+    cw.bus_menu = 1;
+    cw.bus_idx = 0;
+    return cw_bus_list(stops);
+}
+int curator_qa_world_flight(float *out) {
+    float row[10] = {cw.fly.stage, cw.fly.x, cw.fly.y, cw.fly.high, cw.fly.turn, cw.fly.speed, cw.fly.from, cw.fly.to, cw.fly.flown, cw.minute + 1440.f * cw.day};
+    memcpy(out, row, sizeof(row));
+    return cw.pack ? cw.pack->ports[cw.fly.from].room : 0;
+}
+/* Turn the player and return the title of the cabinet there, as a catalogue index + 1. */
+int curator_qa_world_cabinet(int dir) {
+    if (!cw.pack || dir < 0 || dir > 3) return 0;
+    cw.pos.dir = dir;
+    return cw_cabinet() + 1;
+}
+/* Move inside the borrowed home the player already entered. */
+int curator_qa_enter_home(int x, int y, int dir) {
+    if (!cw_household() || !cw_floor_static(cw.pos.room, x, y)) return 0;
+    cw.pos.x = x;
+    cw.pos.y = y;
+    cw.pos.dir = dir;
+    return 1;
+}
+/* Weekday 0 is Monday. Returns how many passers-by are out. */
+int curator_qa_crowd(int room, int weekday, int hour) {
+    if (!cw.pack || (unsigned)room >= cw.pack->room_count) return -1;
+    while (cw_weekday() != weekday) cw.day++;
+    cw.pos = (CwPosition){room, 0, 0, 1, 0, 0, 0, 0};
+    cw.minute = hour * 60;
+    if (!cw_read_room(room)) return -1;
+    int n = 0;
+    for (int i = 0; i < CW_SPOTS; i++) n += cw.passer[i] != 0;
+    return n;
+}
+/* Who stands in a spot now: tile, facing, kind (1 passer-by, 2 resident, 3 animal), identity, talk group, who or petted, step, screen x and y. */
+int curator_qa_person(int i, int *out) {
+    if (!cw.pack || (unsigned)i >= CW_SPOTS) return 0;
+    const CwSpot *s = &cw_map()->spots[i];
+    if (!s->sprite_base || !cw_spot_active_now(s)) return 0;
+    const CwPasser *p = cw.passer[i] ? &cw.folk->crowd[cw.passer[i] - 1] : NULL;
+    const CwNpcState *n = &cw.npc[i];
+    int part = n->step ? 32 * (n->step_max - n->step) / n->step_max : 32;
+    int mx = n->prev_x * 32 + 16 + (n->x - n->prev_x) * part, my = n->prev_y * 32 + 30 + (n->y - n->prev_y) * part;
+    int row[10] = {cw.npc[i].x, cw.npc[i].y, cw.npc[i].dir, p ? 1 : cw_animal(s) ? 3 : 2, s->identity,
+                  p && p->talk ? cw.passer[i] - p->order : 0, p ? cw.look[i].who : cw.say.pet && cw.say.petted == i, cw.npc[i].step,
+                   cw_px(mx, my) - cw.view_x, cw_py(mx, my) - cw.view_y};
+    memcpy(out, row, sizeof(row));
+    return 1;
+}
+/* Who a passer-by is: number, home, role, age, sex and generation, then where their day puts them now and what for. */
+int curator_qa_citizen(int i, int *out) {
+    CwCitizen c;
+    if (!cw.pack || (unsigned)i >= CW_SPOTS || !cw.passer[i] || !cw_citizen(cw.citizen[i], &c)) return 0;
+    CwWhere w = cw_whereabouts(cw.citizen[i], cw.day, cw.minute / 60 % 24);
+    int row[8] = {cw.citizen[i], cw_town()->home[c.home].room, c.role, c.age, c.who, w.room, w.doing, c.member};
+    memcpy(out, row, sizeof(row));
+    return 1;
+}
+/* The box made up for a passer-by: speaker, words and both answers. Empty while no such box is open. */
+const char *curator_qa_box(int part) {
+    if (!cw.pack || cw.active_node != CW_ASK) return "";
+    CwNode *n = &cw.pack->nodes[CW_ASK];
+    return cw_label(part == 0 ? &n->speaker : part == 1 ? &n->text : &n->choice[part - 2].label);
+}
+/* The game whose card is open in the world, or nothing. */
+const char *curator_qa_open_game(void) { return cw.pack && cw.card ? gm_title(cw.card - 1) : ""; }
+/* A page of the story of a person: their number, or 0xFF00 and the identity of somebody of the cast. */
+const char *curator_qa_story(int id, int part) {
+    static char out[640];
+    int i = cw.pack ? cw_story_of(id) : -1;
+    if (i < 0) return "";
+    if (part == CW_GOSSIP) {
+        CwCitizen c;
+        unsigned kin = cw_story_kin(id);
+        if (!cw_citizen(kin, &c)) return "";
+        cw_tell(cw_label((CwLabel *)&cw.folk->story[i].part[part]), &c, id, out, sizeof(out));
+    } else cw_story_tell(id, i, part, out, sizeof(out));
+    return out;
+}
+/* What somebody says about a relative who is still making up their mind, or nothing. */
+const char *curator_qa_gossip(int id) {
+    static char out[256];
+    CwCitizen c;
+    return cw.pack && cw_citizen(id, &c) && cw_story_gossip(id, &c, out, sizeof(out)) ? out : "";
+}
+/* Which story somebody has: its number, -1 without one, -2 when there is no such person. */
+int curator_qa_story_of(int id) {
+    CwCitizen c;
+    return !cw.pack || (id < CW_HEROES && !cw_citizen(id, &c)) ? -2 : cw_story_of(id);
+}
+/* What a passer-by remembers of the player, in the words they will use. */
+const char *curator_qa_memory(int i) {
+    static char out[256];
+    if (!cw.pack || (unsigned)i >= CW_SPOTS || !cw.passer[i]) return "";
+    CwCitizen c;
+    cw_citizen(cw.citizen[i], &c);
+    const char *t = cw_saying_memory(cw.citizen[i]);
+    int due = cw_story_due(cw.citizen[i]);
+    if (due >= 0) cw_story_tell(cw.citizen[i], due, CW_END_YES + (cw_met(cw.citizen[i], 0)->answer - 1), out, sizeof(out));
+    if (due >= 0) return out;
+    if (!t) return "";
+    cw_tell(t, &c, cw_pick_kin(cw.citizen[i], CW_KIN_ANY), out, sizeof(out));
+    return out;
+}
+/* Walk up to a front door and knock: returns 1 when somebody answers. */
+int curator_qa_knock(int home, int hour) {
+    if (!cw.pack || home >= cw_town()->doors) return -1;
+    const CwHome *h = &cw_town()->home[home];
+    cw.pos = (CwPosition){h->room, h->x, h->y + 1, 1, 0, 0, 0, 0};
+    cw.minute = hour * 60;
+    if (!cw_read_room(h->room)) return -1;
+    cw.say.time = 0;
+    return cw_knock(h->x, h->y);
+}
+/* A car in the street: place, way (1 is left), speed, whether it is giving way, half its length. */
+int curator_qa_car(int i, int *out) {
+    if (!cw.pack || (unsigned)i >= CW_TRAFFIC || !cw.traffic[i].active) return 0;
+    const CwCarState *c = &cw.traffic[i];
+    int row[6] = {c->x, c->y, c->dir, c->speed, c->stopped, cw.pack->cars[c->car_id][0].w / 2};
+    memcpy(out, row, sizeof(row));
+    return 1;
+}
+const char *curator_qa_said(int *slot, int *asked) {
+    *slot = cw.say.slot;
+    *asked = cw.say.asked;
+    return cw.say.time ? cw.say.text : "";
+}
+/* A sheet for review, drawn by the same code as the game: the hero, then fifty-nine generated people. */
+void curator_qa_folk_sheet(uint16_t *out, int seed, int pose, int dress, int region) {
+    fill_rect(g_fb, 0, 0, C_W, C_H, RGB565(206, 176, 148));
+    cw_character(1, 28, 88, 0, 0);
+    for (int i = 1; i < 60; i++) {
+        CwLook look;
+        cw_folk_look(&look, (seed + i) * 7 % 13 % 6, dress, region, cw_mix(seed + i));
+        cw_folk_draw(&look, pose < 0 ? i * 5 % 9 : pose, 28 + i % 12 * 53, 88 + i / 12 * 95, 0);
+    }
+    memcpy(out, g_fb, C_W * C_H * 2);
 }
 int curator_qa_world_tick(int ticks) {
     if (!cw.pack) return -1;
@@ -5139,7 +5438,7 @@ int curator_qa_world_tick(int ticks) {
             if (n->step) {
                 if ((cw_map()->floor[n->y][n->x]&3) == 2) return -1;
                 if (abs(n->prev_x-n->x)+abs(n->prev_y-n->y) != 1) return -1;
-                moved |= 1 << i;
+                if (i < 31) moved |= 1 << i;
             }
         }
     }
@@ -5280,11 +5579,13 @@ int curator_qa_mem_report(char *out, int out_sz) {
     size_t synth_b = sound_museum_mem_bytes();
     size_t discovery_b = sizeof(vault_items) + sizeof(vault_seen) + sizeof(vault_positions)
                        + sizeof(rec_history) + sizeof(rec_previous);
-    size_t state_b = sizeof(cw) + sizeof(cw_fields) + discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
+    size_t state_b = sizeof(cw) + sizeof(cw_fields) + sizeof(cw_air_ground) + sizeof(cw_air_dye) + sizeof(cw_air_sky) + sizeof(cw_air_cabin) + discovery_b + sizeof(g_res) + sizeof(g_cdb3) + sizeof(g_home_rows) + sizeof(g_series_list) + sizeof(g_hits) + sizeof(g_jplay_list) + model_b + synth_b + v6_b + disc_b;
     size_t own_tot = idx_b + dos_b + cov_b + hero_b + lb_b + fb_b + state_b
-                   + (cw.pack ? sizeof(CwPack) + CW_BG_CAP : 0)
+                   + (cw.shots ? CW_REEL_BYTES : 0) /* The pack is mapped from the card, not held in memory. */
                    + (cw.spr_cache ? CW_RES_SPRITES * sizeof(CwSprite4) : 0)
-                   + (cw.port_cache ? sizeof(CwPortrait) : 0);
+                   + (cw.port_cache ? sizeof(CwPortrait) : 0)
+                   + (cw.glass ? CW_GLASS * sizeof(*cw.glass) : 0)
+                   + (cw.folk ? c3_rd32(cw.pack->folk_len) : 0);
     uint64_t avg_us = g_ft_frames ? (g_ft_sum_us / g_ft_frames) : 0;
 
     return snprintf(out, (size_t)out_sz,

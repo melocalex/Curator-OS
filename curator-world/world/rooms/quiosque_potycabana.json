@@ -1,7 +1,7 @@
 {
   "key": "quiosque_potycabana",
-  "pt": "Quiosque da Potycabana · Cajuína",
-  "en": "Potycabana Kiosk · Cold Cajuína",
+  "pt": "Sorveteria da Potycabana · Cajuína",
+  "en": "Potycabana Ice Cream · Cold Cajuína",
   "w": 640,
   "h": 480,
   "indoor": 1,
@@ -24,15 +24,15 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        8,
+        14,
+        4,
         1
       ],
       "to": "parque_potycabana",
       "arrival": [
-        14,
-        9,
+        11,
+        7,
         0
       ]
     }
@@ -40,56 +40,51 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "vitrine",
-      "x": 6,
-      "y": 7
-    },
-    {
       "prop_id": "bebidas",
       "x": 1,
       "y": 6,
       "interaction": {
-        "label": "Freezer de Buriti / Buriti Freezer",
+        "label": "Geladeira da Cajuína / Cajuína Fridge",
         "nodes": [
-          "quiosque_poty_buriti"
+          "quiosque_poty_cajuina"
         ]
       }
     },
     {
-      "prop_id": "mesa",
-      "x": 2,
+      "prop_id": "cafe",
+      "x": 3,
       "y": 11
     },
     {
-      "prop_id": "mesa",
-      "x": 14,
-      "y": 11
-    },
-    {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
+      "prop_id": "cafe",
+      "x": 13,
       "y": 11
     }
   ],
   "spots": [
     {
-      "x": 9,
-      "y": 6,
+      "x": 6,
+      "y": 7,
       "actor": "zeca",
       "motion": "idle",
       "facing": 0,
-      "label": "Zeca do Quiosque / Zeca",
+      "label": "Zeca da Sorveteria / Zeca",
       "nodes": [
         "quiosque_poty_zeca"
       ],
       "hours": [
         8,
         15
+      ]
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "w": 5,
+      "h": 1,
+      "label": "Freezer de Buriti / Buriti Freezer",
+      "nodes": [
+        "quiosque_poty_buriti"
       ]
     }
   ]

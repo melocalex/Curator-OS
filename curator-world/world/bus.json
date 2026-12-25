@@ -31,7 +31,7 @@
     "room": "saci",
     "arrival": [
       18,
-      14,
+      15,
       0
     ],
     "mins": 8,
@@ -87,7 +87,7 @@
     "room": "albertao",
     "arrival": [
       18,
-      14,
+      15,
       0
     ],
     "mins": 8,
@@ -129,7 +129,7 @@
     "room": "teatro_4_setembro",
     "arrival": [
       18,
-      14,
+      15,
       0
     ],
     "mins": 12,
@@ -164,8 +164,8 @@
     "line": 6,
     "pt": "Beira-Rio Poty · Raul Lopes",
     "en": "Poty Riverfront · Raul Lopes",
-    "desc_pt": "Orla do Rio Poty, Parque da Cidade e Quiosque",
-    "desc_en": "Poty Riverfront, City Park & Coconut Kiosk"
+    "desc_pt": "Orla do Rio Poty, Parque da Cidade e Lanchonete",
+    "desc_en": "Poty Riverfront, City Park & Snack Bar"
   },
   {
     "room": "parque_potycabana",
@@ -212,8 +212,8 @@
   {
     "room": "encontro_rios",
     "arrival": [
-      18,
-      14,
+      21,
+      19,
       0
     ],
     "mins": 15,
@@ -338,16 +338,16 @@
   {
     "room": "akihabara",
     "arrival": [
-      19,
-      18,
-      1
+      28,
+      9,
+      0
     ],
     "mins": 45,
-    "line": 250,
-    "pt": "VOO JAPÃO · Tóquio Akihabara",
-    "en": "FLIGHT JAPAN · Tokyo Akihabara",
-    "desc_pt": "Super Potato 1989, Taito Arcade & Shibuya 1997",
-    "desc_en": "Super Potato 1989, Taito Arcade & Shibuya 1997"
+    "line": 210,
+    "pt": "Tóquio · Estação Akihabara",
+    "en": "Tokyo · Akihabara Station",
+    "desc_pt": "Eletrônicos, fliperamas e lojas de usados",
+    "desc_en": "Electronics, arcades and second-hand shops"
   },
   {
     "room": "kyoto_santuario",
@@ -357,11 +357,11 @@
       1
     ],
     "mins": 50,
-    "line": 250,
-    "pt": "VOO JAPÃO · Kyoto Hanafuda",
-    "en": "FLIGHT JAPAN · Kyoto Hanafuda",
-    "desc_pt": "Santuário 1990 & Estúdio Kyoto (Mario/Chrono)",
-    "desc_en": "1990 Shrine & Kyoto Studio (Mario/Chrono)"
+    "line": 210,
+    "pt": "Kyoto · Santuário",
+    "en": "Kyoto · Shrine",
+    "desc_pt": "Trem-bala, santuário e casa de hanafuda",
+    "desc_en": "Bullet train, shrine and hanafuda house"
   },
   {
     "room": "chicago_ave",
@@ -371,24 +371,24 @@
       1
     ],
     "mins": 40,
-    "line": 250,
-    "pt": "VOO EUA · Chicago Arcade 92",
-    "en": "FLIGHT USA · Chicago Arcade 92",
-    "desc_pt": "Midway Lab (Mortal Kombat 92 & DOOM 93)",
-    "desc_en": "Midway Lab (Mortal Kombat 92 & DOOM 93)"
+    "line": 66,
+    "pt": "Chicago · Arcade Boulevard",
+    "en": "Chicago · Arcade Boulevard",
+    "desc_pt": "Fliperamas, lago e trem elevado",
+    "desc_en": "Arcades, lakefront and the elevated train"
   },
   {
     "room": "la_e3_plaza",
     "arrival": [
-      11,
+      14,
       18,
       1
     ],
     "mins": 45,
-    "line": 250,
-    "pt": "VOO EUA · Los Angeles E3",
-    "en": "FLIGHT USA · Los Angeles E3",
-    "desc_pt": "E3 Show Floor, Píer 1999 & Seattle Studio",
-    "desc_en": "E3 Show Floor, 1999 Pier & Seattle Studio"
+    "line": 66,
+    "pt": "Los Angeles · Centro de Convenções",
+    "en": "Los Angeles · Convention Center",
+    "desc_pt": "Feira de jogos, praia e píer",
+    "desc_en": "Game show, beach and pier"
   }
 ]

@@ -24,38 +24,21 @@
   "doors": [
     {
       "area": [
-        9,
+        8,
         13,
-        2,
+        4,
         1
       ],
       "to": "center_gai",
       "arrival": [
-        10,
-        10,
+        9,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "mesa",
-      "x": 12,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "tokyo_mix_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "fan",
-      "x": 17,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_tokyo_mix",
@@ -70,6 +53,17 @@
         11,
         2
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 14,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "tokyo_mix_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

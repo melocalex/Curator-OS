@@ -25,23 +25,23 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "museu_anexo",
       "arrival": [
-        3,
-        10,
-        0
+        2,
+        15,
+        2
       ]
     }
   ],
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 12,
+      "prop_id": "tapes",
+      "x": 16,
       "y": 9,
       "interaction": {
         "label": "Pista / Clue",
@@ -51,9 +51,24 @@
       }
     },
     {
-      "prop_id": "fan",
-      "x": 17,
+      "prop_id": "tapes",
+      "x": 1,
       "y": 12
+    },
+    {
+      "prop_id": "tapes",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "video",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "fan",
+      "x": 1,
+      "y": 7
     }
   ],
   "spots": [

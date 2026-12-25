@@ -39,21 +39,21 @@
       0,
       13,
       40,
-      4
+      5
     ],
     [
       "cross",
       9,
       13,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
       13,
       2,
-      4
+      5
     ]
   ],
   "objects": [
@@ -68,8 +68,8 @@
       "y": 8,
       "link": [
         "quintal_tio",
-        9,
-        12,
+        11,
+        25,
         1
       ]
     },
@@ -104,44 +104,39 @@
       "y": 12
     },
     {
-      "prop_id": "varanda",
-      "x": 2,
-      "y": 23
-    },
-    {
-      "prop_id": "sobrado",
-      "x": 14,
-      "y": 23
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 27,
-      "y": 23
-    },
-    {
       "prop_id": "corsa_96",
-      "x": 25,
-      "y": 11,
+      "x": 21,
+      "y": 12,
       "interaction": {
         "label": "Corsa 96 do Tio / Uncle's 96 Corsa",
         "nodes": [
-          "corsa"
+          "corsa_tio"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 15,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 31,
+      "y": 18
     }
   ],
   "doors": [
     {
       "area": [
         0,
-        9,
+        10,
         1,
-        8
+        11
       ],
       "to": "bela_vista",
       "arrival": [
-        37,
-        11,
+        38,
+        7,
         3
       ]
     },
@@ -150,12 +145,12 @@
         39,
         9,
         1,
-        8
+        10
       ],
       "to": "praca_csu",
       "arrival": [
-        2,
-        11,
+        1,
+        20,
         2
       ]
     }
@@ -179,13 +174,13 @@
   ],
   "lanes": [
     {
-      "y": 478,
+      "y": 458,
       "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 536,
+      "y": 534,
       "direction": "right",
       "speed": 4,
       "cars": 15

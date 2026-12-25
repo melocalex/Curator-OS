@@ -1,0 +1,4654 @@
+{
+"padaria": {
+"at": [
+13,
+201
+],
+"wide": 288,
+"size": [
+365,
+234
+],
+"kind": "building",
+"door": 128
+},
+"comercial": {
+"at": [
+4,
+254
+],
+"wide": 352,
+"size": [
+400,
+284
+],
+"kind": "building",
+"door": 160
+},
+"eletronica": {
+"at": [
+4,
+204
+],
+"wide": 160,
+"size": [
+212,
+227
+],
+"kind": "building",
+"door": 96
+},
+"farmacia": {
+"at": [
+11,
+245
+],
+"wide": 192,
+"size": [
+266,
+270
+],
+"kind": "building",
+"door": 128
+},
+"grandma_house": {
+"at": [
+16,
+202
+],
+"wide": 320,
+"size": [
+400,
+241
+],
+"kind": "building",
+"door": 288
+},
+"mega_video": {
+"at": [
+6,
+210
+],
+"wide": 224,
+"size": [
+284,
+243
+],
+"kind": "building",
+"door": 96
+},
+"locadora_building": {
+"at": [
+8,
+195
+],
+"wide": 224,
+"size": [
+293,
+222
+],
+"kind": "building",
+"door": 96
+},
+"player_house": {
+"at": [
+12,
+198
+],
+"wide": 160,
+"size": [
+244,
+216
+],
+"kind": "building",
+"door": 128
+},
+"casa_a": {
+"at": [
+10,
+186
+],
+"wide": 192,
+"size": [
+263,
+210
+],
+"kind": "building",
+"door": 96
+},
+"casa_a2": {
+"at": [
+13,
+185
+],
+"wide": 192,
+"size": [
+256,
+209
+],
+"kind": "building",
+"door": 96
+},
+"casa_b": {
+"at": [
+2,
+203
+],
+"wide": 256,
+"size": [
+321,
+238
+],
+"kind": "building",
+"door": 96
+},
+"casa_b2": {
+"at": [
+2,
+205
+],
+"wide": 256,
+"size": [
+320,
+236
+],
+"kind": "building",
+"door": 96
+},
+"casa_c": {
+"at": [
+1,
+190
+],
+"wide": 192,
+"size": [
+235,
+215
+],
+"kind": "building",
+"door": 144
+},
+"casa_c2": {
+"at": [
+1,
+197
+],
+"wide": 192,
+"size": [
+243,
+223
+],
+"kind": "building",
+"door": 144
+},
+"casa_d": {
+"at": [
+11,
+271
+],
+"wide": 192,
+"size": [
+261,
+295
+],
+"kind": "building",
+"door": 56
+},
+"casa_d2": {
+"at": [
+13,
+291
+],
+"wide": 192,
+"size": [
+267,
+313
+],
+"kind": "building",
+"door": 56
+},
+"casa_e": {
+"at": [
+10,
+214
+],
+"wide": 224,
+"size": [
+300,
+238
+],
+"kind": "building",
+"door": 112
+},
+"casa_e2": {
+"at": [
+12,
+197
+],
+"wide": 224,
+"size": [
+295,
+223
+],
+"kind": "building",
+"door": 112
+},
+"casa_h": {
+"at": [
+14,
+208
+],
+"wide": 160,
+"size": [
+233,
+227
+],
+"kind": "building",
+"door": 128
+},
+"jp_potato_2f": {
+"at": [
+2,
+272
+],
+"wide": 224,
+"size": [
+281,
+300
+],
+"kind": "building",
+"door": 96
+},
+"jp_electric_norte": {
+"at": [
+27,
+264
+],
+"wide": 224,
+"size": [
+305,
+291
+],
+"kind": "building",
+"door": 96
+},
+"jp_radio_kaikan": {
+"at": [
+1,
+259
+],
+"wide": 224,
+"size": [
+276,
+288
+],
+"kind": "building",
+"door": 96
+},
+"jp_pecas_akiba": {
+"at": [
+4,
+224
+],
+"wide": 224,
+"size": [
+275,
+251
+],
+"kind": "building",
+"door": 96
+},
+"mangueira": {
+"at": [
+57,
+116
+],
+"wide": 116,
+"size": [
+116,
+118
+],
+"kind": "tree"
+},
+"carnauba": {
+"at": [
+50,
+178
+],
+"wide": 104,
+"size": [
+104,
+180
+],
+"kind": "tree"
+},
+"cajueiro": {
+"at": [
+47,
+104
+],
+"wide": 132,
+"size": [
+132,
+106
+],
+"kind": "tree"
+},
+"flamboyant": {
+"at": [
+74,
+109
+],
+"wide": 156,
+"size": [
+156,
+111
+],
+"kind": "tree"
+},
+"bananeira": {
+"at": [
+59,
+137
+],
+"wide": 128,
+"size": [
+128,
+139
+],
+"kind": "tree"
+},
+"poste_ferro": {
+"at": [
+12,
+110
+],
+"wide": 25,
+"size": [
+25,
+112
+],
+"kind": "upright"
+},
+"poste_luz": {
+"at": [
+21,
+163
+],
+"wide": 41,
+"size": [
+41,
+165
+],
+"kind": "upright"
+},
+"banco": {
+"at": [
+30,
+51
+],
+"wide": 74,
+"size": [
+74,
+57
+],
+"kind": "upright"
+},
+"lixeira": {
+"at": [
+12,
+36
+],
+"wide": 27,
+"size": [
+27,
+38
+],
+"kind": "upright"
+},
+"parada": {
+"at": [
+10,
+77
+],
+"wide": 39,
+"size": [
+39,
+79
+],
+"kind": "upright"
+},
+"orelhao": {
+"at": [
+23,
+68
+],
+"wide": 40,
+"size": [
+40,
+70
+],
+"kind": "upright"
+},
+"correio": {
+"at": [
+13,
+49
+],
+"wide": 31,
+"size": [
+31,
+51
+],
+"kind": "upright"
+},
+"cone": {
+"at": [
+11,
+29
+],
+"wide": 26,
+"size": [
+26,
+31
+],
+"kind": "upright"
+},
+"lousa": {
+"at": [
+12,
+39
+],
+"wide": 37,
+"size": [
+37,
+41
+],
+"kind": "upright"
+},
+"oiti": {
+"at": [
+49,
+113
+],
+"wide": 95,
+"size": [
+95,
+115
+],
+"kind": "tree"
+},
+"ipe_rosa": {
+"at": [
+41,
+118
+],
+"wide": 85,
+"size": [
+85,
+120
+],
+"kind": "tree"
+},
+"ipe_amarelo": {
+"at": [
+50,
+119
+],
+"wide": 101,
+"size": [
+101,
+121
+],
+"kind": "tree"
+},
+"coqueiro": {
+"at": [
+47,
+124
+],
+"wide": 95,
+"size": [
+95,
+126
+],
+"kind": "tree"
+},
+"ipe_roxo": {
+"at": [
+41,
+118
+],
+"wide": 85,
+"size": [
+85,
+120
+],
+"kind": "tree"
+},
+"ipe_branco": {
+"at": [
+41,
+118
+],
+"wide": 85,
+"size": [
+85,
+120
+],
+"kind": "tree"
+},
+"arbusto": {
+"at": [
+25,
+32
+],
+"wide": 55,
+"size": [
+55,
+34
+],
+"kind": "plant"
+},
+"arbusto_amarelo": {
+"at": [
+24,
+37
+],
+"wide": 49,
+"size": [
+49,
+39
+],
+"kind": "plant"
+},
+"hibisco": {
+"at": [
+23,
+34
+],
+"wide": 48,
+"size": [
+48,
+36
+],
+"kind": "plant"
+},
+"canteiro": {
+"at": [
+34,
+38
+],
+"wide": 69,
+"size": [
+69,
+43
+],
+"kind": "plant"
+},
+"arbusto_misto": {
+"at": [
+27,
+35
+],
+"wide": 49,
+"size": [
+49,
+37
+],
+"kind": "plant"
+},
+"hibisco_vermelho": {
+"at": [
+23,
+34
+],
+"wide": 48,
+"size": [
+48,
+36
+],
+"kind": "plant"
+},
+"hibisco_roxo": {
+"at": [
+23,
+34
+],
+"wide": 48,
+"size": [
+48,
+36
+],
+"kind": "plant"
+},
+"acougue": {
+"at": [
+0,
+188
+],
+"wide": 352,
+"size": [
+374,
+231
+],
+"kind": "building",
+"old": 1
+},
+"aeroporto_teresina": {
+"at": [
+1,
+206
+],
+"wide": 320,
+"size": [
+370,
+249
+],
+"kind": "building",
+"door": 160.0
+},
+"armazem_paraiba": {
+"at": [
+0,
+221
+],
+"wide": 320,
+"size": [
+333,
+259
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"banca_booth": {
+"at": [
+9,
+183
+],
+"wide": 160,
+"size": [
+232,
+201
+],
+"kind": "building",
+"door": 64.0
+},
+"barbearia": {
+"at": [
+0,
+230
+],
+"wide": 224,
+"size": [
+244,
+257
+],
+"kind": "building",
+"old": 1
+},
+"caixa_dagua_pp": {
+"at": [
+0,
+274
+],
+"wide": 224,
+"size": [
+224,
+300
+],
+"kind": "building",
+"old": 1
+},
+"casa_tio": {
+"at": [
+-4,
+222
+],
+"wide": 288,
+"size": [
+318,
+257
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"ceramica_poti_velho": {
+"at": [
+0,
+234
+],
+"wide": 288,
+"size": [
+298,
+268
+],
+"kind": "building",
+"old": 1,
+"door": 144.0
+},
+"clube_100_facade": {
+"at": [
+0,
+220
+],
+"wide": 384,
+"size": [
+402,
+267
+],
+"kind": "building",
+"old": 1
+},
+"clube_100_piscina": {
+"at": [
+229,
+226
+],
+"wide": 448,
+"size": [
+448,
+262
+],
+"kind": "upright",
+"old": 1
+},
+"clube_dos_diarios": {
+"at": [
+0,
+223
+],
+"wide": 320,
+"size": [
+321,
+262
+],
+"kind": "building",
+"old": 1
+},
+"csu_parque": {
+"at": [
+0,
+199
+],
+"wide": 320,
+"size": [
+320,
+227
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"drogaria": {
+"at": [
+0,
+194
+],
+"wide": 256,
+"size": [
+280,
+225
+],
+"kind": "building",
+"old": 1
+},
+"escola": {
+"at": [
+0,
+178
+],
+"wide": 320,
+"size": [
+356,
+216
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"escola_estadual": {
+"at": [
+12,
+221
+],
+"wide": 288,
+"size": [
+360,
+257
+],
+"kind": "building",
+"door": 144
+},
+"estacao_ferroviaria": {
+"at": [
+12,
+194
+],
+"wide": 320,
+"size": [
+391,
+235
+],
+"kind": "building",
+"door": 160.0
+},
+"estadio_albertao": {
+"at": [
+0,
+193
+],
+"wide": 352,
+"size": [
+352,
+235
+],
+"kind": "building",
+"old": 1,
+"door": 176.0
+},
+"hall": {
+"at": [
+0,
+222
+],
+"wide": 384,
+"size": [
+410,
+269
+],
+"kind": "building",
+"old": 1,
+"door": 192.0
+},
+"hospital_ter": {
+"at": [
+0,
+247
+],
+"wide": 384,
+"size": [
+384,
+284
+],
+"kind": "building",
+"old": 1,
+"door": 192.0
+},
+"igreja_sao_benedito": {
+"at": [
+13,
+221
+],
+"wide": 256,
+"size": [
+330,
+262
+],
+"kind": "building",
+"door": 128.0
+},
+"lanches": {
+"at": [
+0,
+265
+],
+"wide": 288,
+"size": [
+312,
+300
+],
+"kind": "building",
+"old": 1,
+"door": 224.0
+},
+"mercado_central": {
+"at": [
+0,
+219
+],
+"wide": 352,
+"size": [
+383,
+262
+],
+"kind": "building",
+"old": 1,
+"door": 176.0
+},
+"mirante_rio": {
+"at": [
+0,
+199
+],
+"wide": 256,
+"size": [
+256,
+221
+],
+"kind": "building",
+"old": 1
+},
+"museu_piaui": {
+"at": [
+0,
+256
+],
+"wide": 320,
+"size": [
+356,
+294
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"oficina": {
+"at": [
+0,
+177
+],
+"wide": 224,
+"size": [
+245,
+204
+],
+"kind": "building",
+"old": 1,
+"door": 128.0
+},
+"palacio_karnak": {
+"at": [
+8,
+236
+],
+"wide": 320,
+"size": [
+382,
+282
+],
+"kind": "building",
+"door": 160.0
+},
+"palco_show": {
+"at": [
+0,
+195
+],
+"wide": 320,
+"size": [
+320,
+234
+],
+"kind": "building",
+"old": 1
+},
+"paroquia_parque_piaui": {
+"at": [
+0,
+239
+],
+"wide": 288,
+"size": [
+288,
+266
+],
+"kind": "building",
+"old": 1,
+"door": 144.0
+},
+"parque_potycabana": {
+"at": [
+0,
+194
+],
+"wide": 320,
+"size": [
+320,
+228
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"pizzaria_parque": {
+"at": [
+0,
+189
+],
+"wide": 224,
+"size": [
+224,
+215
+],
+"kind": "building",
+"old": 1,
+"door": 64.0
+},
+"quitanda_esquina": {
+"at": [
+0,
+227
+],
+"wide": 224,
+"size": [
+232,
+253
+],
+"kind": "building",
+"old": 1
+},
+"rodoviaria_teresina": {
+"at": [
+24,
+198
+],
+"wide": 384,
+"size": [
+467,
+244
+],
+"kind": "building",
+"door": 192.0
+},
+"sacolao": {
+"at": [
+0,
+216
+],
+"wide": 256,
+"size": [
+285,
+245
+],
+"kind": "building",
+"old": 1
+},
+"sorveteria_bairro": {
+"at": [
+0,
+207
+],
+"wide": 224,
+"size": [
+233,
+233
+],
+"kind": "building",
+"old": 1
+},
+"teresina_shopping": {
+"at": [
+4,
+232
+],
+"wide": 352,
+"size": [
+405,
+282
+],
+"kind": "building",
+"door": 176.0
+},
+"theatro_4_setembro": {
+"at": [
+39,
+238
+],
+"wide": 288,
+"size": [
+401,
+301
+],
+"kind": "building",
+"door": 144.0
+},
+"troca_troca_stall": {
+"at": [
+0,
+201
+],
+"wide": 320,
+"size": [
+320,
+240
+],
+"kind": "building",
+"old": 1
+},
+"ufpi_ininga": {
+"at": [
+0,
+293
+],
+"wide": 320,
+"size": [
+342,
+332
+],
+"kind": "building",
+"old": 1,
+"door": 160.0
+},
+"venda": {
+"at": [
+0,
+176
+],
+"wide": 224,
+"size": [
+254,
+202
+],
+"kind": "building",
+"old": 1,
+"door": 128.0
+},
+"casa_m1": {
+"at": [
+13,
+197
+],
+"wide": 192,
+"size": [
+261,
+222
+],
+"kind": "building",
+"door": 144
+},
+"casa_m2": {
+"at": [
+1,
+183
+],
+"wide": 192,
+"size": [
+246,
+208
+],
+"kind": "building",
+"door": 96
+},
+"casa_m3": {
+"at": [
+5,
+260
+],
+"wide": 192,
+"size": [
+251,
+285
+],
+"kind": "building",
+"door": 56
+},
+"casa_m4": {
+"at": [
+11,
+287
+],
+"wide": 192,
+"size": [
+263,
+312
+],
+"kind": "building",
+"door": 144
+},
+"casa_m5": {
+"at": [
+3,
+267
+],
+"wide": 192,
+"size": [
+248,
+292
+],
+"kind": "building",
+"door": 96
+},
+"casa_m6": {
+"at": [
+10,
+183
+],
+"wide": 192,
+"size": [
+255,
+208
+],
+"kind": "building",
+"door": 56
+},
+"casa_m7": {
+"at": [
+3,
+196
+],
+"wide": 192,
+"size": [
+249,
+221
+],
+"kind": "building",
+"door": 56
+},
+"casa_m8": {
+"at": [
+3,
+282
+],
+"wide": 192,
+"size": [
+249,
+307
+],
+"kind": "building",
+"door": 144
+},
+"casa_m9": {
+"at": [
+4,
+180
+],
+"wide": 160,
+"size": [
+217,
+201
+],
+"kind": "building",
+"door": 128
+},
+"casa_m10": {
+"at": [
+13,
+272
+],
+"wide": 192,
+"size": [
+262,
+297
+],
+"kind": "building",
+"door": 96
+},
+"casa_m11": {
+"at": [
+10,
+198
+],
+"wide": 192,
+"size": [
+255,
+223
+],
+"kind": "building",
+"door": 144
+},
+"casa_m12": {
+"at": [
+1,
+185
+],
+"wide": 192,
+"size": [
+247,
+210
+],
+"kind": "building",
+"door": 96
+},
+"carro_gol_o": {
+"at": [
+56,
+52
+],
+"wide": 112,
+"size": [
+112,
+64
+],
+"kind": "car"
+},
+"carro_gol_l": {
+"at": [
+56,
+54
+],
+"wide": 112,
+"size": [
+112,
+65
+],
+"kind": "car"
+},
+"carro_kombi_o": {
+"at": [
+60,
+62
+],
+"wide": 119,
+"size": [
+119,
+73
+],
+"kind": "car"
+},
+"carro_kombi_l": {
+"at": [
+60,
+64
+],
+"wide": 119,
+"size": [
+119,
+76
+],
+"kind": "car"
+},
+"carro_uno_o": {
+"at": [
+54,
+44
+],
+"wide": 101,
+"size": [
+101,
+55
+],
+"kind": "car"
+},
+"carro_uno_l": {
+"at": [
+52,
+46
+],
+"wide": 100,
+"size": [
+100,
+57
+],
+"kind": "car"
+},
+"carro_corsa_o": {
+"at": [
+58,
+51
+],
+"wide": 111,
+"size": [
+111,
+63
+],
+"kind": "car"
+},
+"carro_corsa_l": {
+"at": [
+58,
+54
+],
+"wide": 107,
+"size": [
+107,
+66
+],
+"kind": "car"
+},
+"carro_ambulancia_l": {
+"at": [
+72,
+84
+],
+"wide": 144,
+"size": [
+144,
+96
+],
+"kind": "car"
+},
+"carro_caminhao_l": {
+"at": [
+96,
+110
+],
+"wide": 192,
+"size": [
+192,
+124
+],
+"kind": "car"
+},
+"carro_onibus_l": {
+"at": [
+92,
+90
+],
+"wide": 184,
+"size": [
+184,
+104
+],
+"kind": "car"
+},
+"carro_kei_o": {
+"at": [
+58,
+56
+],
+"wide": 115,
+"size": [
+115,
+68
+],
+"kind": "car"
+},
+"carro_kei_l": {
+"at": [
+56,
+58
+],
+"wide": 115,
+"size": [
+115,
+70
+],
+"kind": "car"
+},
+"carro_taxi_jp_o": {
+"at": [
+63,
+54
+],
+"wide": 138,
+"size": [
+138,
+66
+],
+"kind": "car"
+},
+"carro_taxi_jp_l": {
+"at": [
+69,
+56
+],
+"wide": 138,
+"size": [
+138,
+68
+],
+"kind": "car"
+},
+"carro_carga_jp_o": {
+"at": [
+54,
+58
+],
+"wide": 112,
+"size": [
+112,
+69
+],
+"kind": "car"
+},
+"carro_carga_jp_l": {
+"at": [
+54,
+56
+],
+"wide": 112,
+"size": [
+112,
+67
+],
+"kind": "car"
+},
+"carro_onibus_jp_o": {
+"at": [
+77,
+77
+],
+"wide": 162,
+"size": [
+162,
+90
+],
+"kind": "car"
+},
+"carro_onibus_jp_l": {
+"at": [
+76,
+78
+],
+"wide": 163,
+"size": [
+163,
+91
+],
+"kind": "car"
+},
+"carro_taxi_us_o": {
+"at": [
+68,
+48
+],
+"wide": 145,
+"size": [
+145,
+61
+],
+"kind": "car"
+},
+"carro_taxi_us_l": {
+"at": [
+68,
+49
+],
+"wide": 143,
+"size": [
+143,
+62
+],
+"kind": "car"
+},
+"carro_policia_us_o": {
+"at": [
+68,
+51
+],
+"wide": 144,
+"size": [
+144,
+64
+],
+"kind": "car"
+},
+"carro_policia_us_l": {
+"at": [
+68,
+51
+],
+"wide": 143,
+"size": [
+143,
+64
+],
+"kind": "car"
+},
+"carro_van_us_o": {
+"at": [
+64,
+54
+],
+"wide": 132,
+"size": [
+132,
+68
+],
+"kind": "car"
+},
+"carro_van_us_l": {
+"at": [
+66,
+59
+],
+"wide": 132,
+"size": [
+132,
+72
+],
+"kind": "car"
+},
+"carro_picape_us_o": {
+"at": [
+65,
+52
+],
+"wide": 139,
+"size": [
+139,
+65
+],
+"kind": "car"
+},
+"carro_picape_us_l": {
+"at": [
+72,
+52
+],
+"wide": 138,
+"size": [
+138,
+65
+],
+"kind": "car"
+},
+"jp_torii": {
+"at": [
+89,
+155
+],
+"wide": 180,
+"size": [
+180,
+164
+],
+"kind": "upright"
+},
+"jp_lanterna": {
+"at": [
+12,
+60
+],
+"wide": 28,
+"size": [
+28,
+62
+],
+"kind": "upright"
+},
+"jp_bebidas": {
+"at": [
+16,
+60
+],
+"wide": 38,
+"size": [
+38,
+62
+],
+"kind": "upright"
+},
+"jp_correio": {
+"at": [
+9,
+44
+],
+"wide": 19,
+"size": [
+19,
+46
+],
+"kind": "upright"
+},
+"jp_poste": {
+"at": [
+23,
+163
+],
+"wide": 68,
+"size": [
+68,
+165
+],
+"kind": "upright"
+},
+"sakura": {
+"at": [
+58,
+120
+],
+"wide": 127,
+"size": [
+127,
+122
+],
+"kind": "tree"
+},
+"pinheiro_jp": {
+"at": [
+38,
+96
+],
+"wide": 89,
+"size": [
+89,
+98
+],
+"kind": "tree"
+},
+"bambu": {
+"at": [
+42,
+116
+],
+"wide": 82,
+"size": [
+82,
+118
+],
+"kind": "tree"
+},
+"jp_guarda_chuvas": {
+"at": [
+14,
+34
+],
+"wide": 29,
+"size": [
+29,
+36
+],
+"kind": "upright"
+},
+"jp_raposas": {
+"at": [
+6,
+19
+],
+"wide": 14,
+"size": [
+14,
+21
+],
+"kind": "upright"
+},
+"jp_chochin": {
+"at": [
+24,
+80
+],
+"wide": 32,
+"size": [
+32,
+82
+],
+"kind": "upright"
+},
+"jp_raposa": {
+"at": [
+10,
+30
+],
+"wide": 21,
+"size": [
+21,
+32
+],
+"kind": "upright"
+},
+"jp_akihabara_loja": {
+"at": [
+10,
+216
+],
+"wide": 224,
+"size": [
+283,
+257
+],
+"kind": "building",
+"door": 96
+},
+"jp_arcade": {
+"at": [
+2,
+242
+],
+"wide": 224,
+"size": [
+276,
+284
+],
+"kind": "building",
+"door": 96
+},
+"jp_bambu": {
+"at": [
+15,
+184
+],
+"wide": 224,
+"size": [
+299,
+222
+],
+"kind": "building",
+"door": 96
+},
+"jp_banho": {
+"at": [
+17,
+202
+],
+"wide": 224,
+"size": [
+300,
+231
+],
+"kind": "building",
+"door": 112
+},
+"jp_cafe_retro": {
+"at": [
+15,
+190
+],
+"wide": 224,
+"size": [
+298,
+224
+],
+"kind": "building",
+"door": 96
+},
+"jp_casa_a": {
+"at": [
+14,
+191
+],
+"wide": 192,
+"size": [
+266,
+221
+],
+"kind": "building",
+"door": 136
+},
+"jp_casa_b": {
+"at": [
+14,
+184
+],
+"wide": 160,
+"size": [
+234,
+213
+],
+"kind": "building",
+"door": 48
+},
+"jp_casa_c": {
+"at": [
+5,
+338
+],
+"wide": 160,
+"size": [
+251,
+363
+],
+"kind": "building",
+"door": 56
+},
+"jp_cha": {
+"at": [
+16,
+181
+],
+"wide": 224,
+"size": [
+299,
+211
+],
+"kind": "building",
+"door": 96
+},
+"jp_estudio": {
+"at": [
+4,
+212
+],
+"wide": 224,
+"size": [
+280,
+256
+],
+"kind": "building",
+"door": 96
+},
+"jp_hanafuda": {
+"at": [
+15,
+186
+],
+"wide": 224,
+"size": [
+298,
+215
+],
+"kind": "building",
+"door": 96
+},
+"jp_harajuku": {
+"at": [
+1,
+222
+],
+"wide": 224,
+"size": [
+275,
+257
+],
+"kind": "building",
+"door": 96
+},
+"jp_hi_tech": {
+"at": [
+3,
+224
+],
+"wide": 224,
+"size": [
+276,
+253
+],
+"kind": "building",
+"door": 96
+},
+"jp_konbini": {
+"at": [
+4,
+184
+],
+"wide": 224,
+"size": [
+277,
+219
+],
+"kind": "building",
+"door": 112
+},
+"jp_lock": {
+"at": [
+13,
+183
+],
+"wide": 224,
+"size": [
+297,
+216
+],
+"kind": "building",
+"door": 96
+},
+"jp_mix": {
+"at": [
+3,
+226
+],
+"wide": 224,
+"size": [
+281,
+263
+],
+"kind": "building",
+"door": 96
+},
+"jp_narita": {
+"at": [
+0,
+200
+],
+"wide": 224,
+"size": [
+273,
+238
+],
+"kind": "building",
+"door": 96
+},
+"jp_osaka_duelo": {
+"at": [
+6,
+218
+],
+"wide": 224,
+"size": [
+279,
+247
+],
+"kind": "building",
+"door": 96
+},
+"jp_press": {
+"at": [
+15,
+220
+],
+"wide": 224,
+"size": [
+291,
+264
+],
+"kind": "building",
+"door": 96
+},
+"jp_ramen": {
+"at": [
+14,
+181
+],
+"wide": 192,
+"size": [
+266,
+214
+],
+"kind": "building",
+"door": 48
+},
+"jp_santuario": {
+"at": [
+21,
+203
+],
+"wide": 224,
+"size": [
+310,
+250
+],
+"kind": "building",
+"door": 112
+},
+"jp_taito_2f": {
+"at": [
+4,
+234
+],
+"wide": 224,
+"size": [
+279,
+262
+],
+"kind": "building",
+"door": 96
+},
+"jp_tower": {
+"at": [
+9,
+246
+],
+"wide": 224,
+"size": [
+283,
+274
+],
+"kind": "building",
+"door": 96
+},
+"jp_trem": {
+"at": [
+15,
+191
+],
+"wide": 224,
+"size": [
+297,
+221
+],
+"kind": "building",
+"door": 96
+},
+"us_cafe": {
+"at": [
+12,
+185
+],
+"wide": 224,
+"size": [
+296,
+214
+],
+"kind": "building",
+"door": 96
+},
+"us_casa_a": {
+"at": [
+13,
+185
+],
+"wide": 224,
+"size": [
+297,
+221
+],
+"kind": "building",
+"door": 112
+},
+"us_casa_b": {
+"at": [
+4,
+287
+],
+"wide": 160,
+"size": [
+237,
+314
+],
+"kind": "building",
+"door": 120
+},
+"us_casa_c": {
+"at": [
+17,
+207
+],
+"wide": 192,
+"size": [
+271,
+246
+],
+"kind": "building",
+"door": 56
+},
+"us_casa_d": {
+"at": [
+1,
+200
+],
+"wide": 224,
+"size": [
+274,
+236
+],
+"kind": "building",
+"door": 168
+},
+"us_chicago_l": {
+"at": [
+2,
+216
+],
+"wide": 224,
+"size": [
+275,
+244
+],
+"kind": "building",
+"door": 96
+},
+"us_deep_dish": {
+"at": [
+2,
+208
+],
+"wide": 224,
+"size": [
+275,
+236
+],
+"kind": "building",
+"door": 96
+},
+"us_dev": {
+"at": [
+12,
+232
+],
+"wide": 224,
+"size": [
+289,
+281
+],
+"kind": "building",
+"door": 96
+},
+"us_e3_hall": {
+"at": [
+2,
+237
+],
+"wide": 224,
+"size": [
+275,
+271
+],
+"kind": "building",
+"door": 96
+},
+"us_flagship": {
+"at": [
+3,
+242
+],
+"wide": 224,
+"size": [
+276,
+271
+],
+"kind": "building",
+"door": 96
+},
+"us_garage": {
+"at": [
+13,
+187
+],
+"wide": 224,
+"size": [
+297,
+215
+],
+"kind": "building",
+"door": 96
+},
+"us_gas": {
+"at": [
+17,
+192
+],
+"wide": 224,
+"size": [
+290,
+229
+],
+"kind": "building",
+"door": 160
+},
+"us_la_press": {
+"at": [
+2,
+212
+],
+"wide": 224,
+"size": [
+275,
+244
+],
+"kind": "building",
+"door": 96
+},
+"us_mall": {
+"at": [
+9,
+219
+],
+"wide": 224,
+"size": [
+281,
+256
+],
+"kind": "building",
+"door": 96
+},
+"us_midway": {
+"at": [
+2,
+216
+],
+"wide": 224,
+"size": [
+275,
+253
+],
+"kind": "building",
+"door": 96
+},
+"us_mocap": {
+"at": [
+1,
+214
+],
+"wide": 224,
+"size": [
+275,
+246
+],
+"kind": "building",
+"door": 96
+},
+"us_pier": {
+"at": [
+1,
+204
+],
+"wide": 224,
+"size": [
+274,
+232
+],
+"kind": "building",
+"door": 96
+},
+"us_porch_lan": {
+"at": [
+12,
+203
+],
+"wide": 224,
+"size": [
+296,
+251
+],
+"kind": "building",
+"door": 96
+},
+"us_retro": {
+"at": [
+5,
+199
+],
+"wide": 224,
+"size": [
+282,
+235
+],
+"kind": "building",
+"door": 96
+},
+"us_south_hall": {
+"at": [
+3,
+226
+],
+"wide": 224,
+"size": [
+276,
+256
+],
+"kind": "building",
+"door": 96
+},
+"us_studio": {
+"at": [
+3,
+224
+],
+"wide": 224,
+"size": [
+276,
+259
+],
+"kind": "building",
+"door": 96
+},
+"us_terminal": {
+"at": [
+0,
+196
+],
+"wide": 224,
+"size": [
+272,
+224
+],
+"kind": "building",
+"door": 96
+},
+"us_times": {
+"at": [
+4,
+246
+],
+"wide": 224,
+"size": [
+276,
+275
+],
+"kind": "building",
+"door": 96
+},
+"us_venice": {
+"at": [
+13,
+177
+],
+"wide": 224,
+"size": [
+296,
+206
+],
+"kind": "building",
+"door": 96
+},
+"us_west_hall": {
+"at": [
+2,
+226
+],
+"wide": 224,
+"size": [
+275,
+264
+],
+"kind": "building",
+"door": 96
+},
+"us_poste": {
+"at": [
+7,
+126
+],
+"wide": 42,
+"size": [
+42,
+128
+],
+"kind": "upright"
+},
+"us_hidrante": {
+"at": [
+7,
+28
+],
+"wide": 17,
+"size": [
+17,
+30
+],
+"kind": "upright"
+},
+"us_correio": {
+"at": [
+10,
+44
+],
+"wide": 31,
+"size": [
+31,
+46
+],
+"kind": "upright"
+},
+"us_parquimetro": {
+"at": [
+5,
+44
+],
+"wide": 12,
+"size": [
+12,
+46
+],
+"kind": "upright"
+},
+"us_sinal": {
+"at": [
+9,
+128
+],
+"wide": 34,
+"size": [
+34,
+130
+],
+"kind": "upright"
+},
+"us_placa": {
+"at": [
+16,
+96
+],
+"wide": 34,
+"size": [
+34,
+98
+],
+"kind": "upright"
+},
+"palmeira_us": {
+"at": [
+40,
+189
+],
+"wide": 85,
+"size": [
+85,
+191
+],
+"kind": "tree"
+},
+"abeto": {
+"at": [
+47,
+166
+],
+"wide": 97,
+"size": [
+97,
+168
+],
+"kind": "tree"
+},
+"bordo": {
+"at": [
+46,
+122
+],
+"wide": 93,
+"size": [
+93,
+124
+],
+"kind": "tree"
+},
+"us_jornais": {
+"at": [
+11,
+40
+],
+"wide": 24,
+"size": [
+24,
+42
+],
+"kind": "upright"
+},
+"us_banco": {
+"at": [
+29,
+44
+],
+"wide": 70,
+"size": [
+70,
+50
+],
+"kind": "upright"
+},
+"us_lixeira": {
+"at": [
+12,
+36
+],
+"wide": 26,
+"size": [
+26,
+38
+],
+"kind": "upright"
+},
+"us_diner": {
+"at": [
+2,
+180
+],
+"wide": 256,
+"size": [
+307,
+212
+],
+"kind": "building",
+"door": 128
+},
+"us_night": {
+"at": [
+9,
+236
+],
+"wide": 224,
+"size": [
+287,
+265
+],
+"kind": "building",
+"door": 96
+},
+"jp_casa_d": {
+"at": [
+11,
+191
+],
+"wide": 160,
+"size": [
+231,
+216
+],
+"kind": "building",
+"door": 112
+},
+"jp_casa_e": {
+"at": [
+9,
+194
+],
+"wide": 192,
+"size": [
+258,
+224
+],
+"kind": "building",
+"door": 48
+},
+"jp_casa_f": {
+"at": [
+16,
+273
+],
+"wide": 160,
+"size": [
+228,
+294
+],
+"kind": "building",
+"door": 48
+},
+"jp_casa_g": {
+"at": [
+13,
+181
+],
+"wide": 224,
+"size": [
+296,
+215
+],
+"kind": "building",
+"door": 112
+},
+"jp_casa_i": {
+"at": [
+14,
+194
+],
+"wide": 192,
+"size": [
+268,
+226
+],
+"kind": "building",
+"door": 64
+},
+"us_casa_e": {
+"at": [
+14,
+185
+],
+"wide": 160,
+"size": [
+232,
+217
+],
+"kind": "building",
+"door": 112
+},
+"us_casa_f": {
+"at": [
+1,
+246
+],
+"wide": 192,
+"size": [
+242,
+275
+],
+"kind": "building",
+"door": 136
+},
+"us_casa_g": {
+"at": [
+20,
+196
+],
+"wide": 192,
+"size": [
+261,
+224
+],
+"kind": "building",
+"door": 56
+},
+"us_casa_h": {
+"at": [
+12,
+199
+],
+"wide": 224,
+"size": [
+292,
+234
+],
+"kind": "building",
+"door": 96
+},
+"us_casa_i": {
+"at": [
+12,
+205
+],
+"wide": 192,
+"size": [
+263,
+242
+],
+"kind": "building",
+"door": 96
+},
+"us_oak_broad": {
+"at": [
+93,
+156
+],
+"wide": 181,
+"size": [
+181,
+158
+],
+"kind": "tree"
+},
+"us_oak_gnarled": {
+"at": [
+62,
+140
+],
+"wide": 129,
+"size": [
+129,
+142
+],
+"kind": "tree"
+},
+"us_oak_young": {
+"at": [
+40,
+118
+],
+"wide": 79,
+"size": [
+79,
+120
+],
+"kind": "tree"
+},
+"us_cottonwood_tall": {
+"at": [
+64,
+170
+],
+"wide": 128,
+"size": [
+128,
+172
+],
+"kind": "tree"
+},
+"us_cottonwood_lean": {
+"at": [
+42,
+150
+],
+"wide": 137,
+"size": [
+137,
+152
+],
+"kind": "tree"
+},
+"us_cottonwood_double": {
+"at": [
+57,
+145
+],
+"wide": 118,
+"size": [
+118,
+147
+],
+"kind": "tree"
+},
+"us_maple_full": {
+"at": [
+53,
+146
+],
+"wide": 108,
+"size": [
+108,
+148
+],
+"kind": "tree"
+},
+"us_maple_split": {
+"at": [
+64,
+132
+],
+"wide": 124,
+"size": [
+124,
+134
+],
+"kind": "tree"
+},
+"babacu_tall": {
+"at": [
+74,
+194
+],
+"wide": 148,
+"size": [
+148,
+196
+],
+"kind": "tree"
+},
+"babacu_lean": {
+"at": [
+34,
+173
+],
+"wide": 128,
+"size": [
+128,
+175
+],
+"kind": "tree"
+},
+"babacu_young": {
+"at": [
+70,
+129
+],
+"wide": 142,
+"size": [
+142,
+131
+],
+"kind": "tree"
+},
+"carnauba_tall": {
+"at": [
+50,
+174
+],
+"wide": 103,
+"size": [
+103,
+176
+],
+"kind": "tree"
+},
+"carnauba_curved": {
+"at": [
+43,
+164
+],
+"wide": 106,
+"size": [
+106,
+166
+],
+"kind": "tree"
+},
+"carnauba_short": {
+"at": [
+56,
+132
+],
+"wide": 113,
+"size": [
+113,
+134
+],
+"kind": "tree"
+},
+"mangueira_dome": {
+"at": [
+74,
+147
+],
+"wide": 144,
+"size": [
+144,
+149
+],
+"kind": "tree"
+},
+"mangueira_forked": {
+"at": [
+62,
+136
+],
+"wide": 144,
+"size": [
+144,
+138
+],
+"kind": "tree"
+},
+"sugi_tall": {
+"at": [
+41,
+185
+],
+"wide": 85,
+"size": [
+85,
+187
+],
+"kind": "tree"
+},
+"sugi_forked": {
+"at": [
+52,
+166
+],
+"wide": 112,
+"size": [
+112,
+168
+],
+"kind": "tree"
+},
+"sugi_young": {
+"at": [
+40,
+128
+],
+"wide": 83,
+"size": [
+83,
+130
+],
+"kind": "tree"
+},
+"matsu_swept": {
+"at": [
+88,
+125
+],
+"wide": 130,
+"size": [
+130,
+127
+],
+"kind": "tree"
+},
+"matsu_tall": {
+"at": [
+62,
+162
+],
+"wide": 150,
+"size": [
+150,
+164
+],
+"kind": "tree"
+},
+"matsu_gnarled": {
+"at": [
+47,
+107
+],
+"wide": 154,
+"size": [
+154,
+109
+],
+"kind": "tree"
+},
+"momiji_crimson": {
+"at": [
+73,
+130
+],
+"wide": 139,
+"size": [
+139,
+132
+],
+"kind": "tree"
+},
+"momiji_leaning": {
+"at": [
+43,
+120
+],
+"wide": 149,
+"size": [
+149,
+122
+],
+"kind": "tree"
+},
+"espuma_larga": {
+"at": [
+32,
+22
+],
+"wide": 66,
+"size": [
+66,
+24
+],
+"kind": "plant"
+},
+"espuma_media": {
+"at": [
+22,
+20
+],
+"wide": 45,
+"size": [
+45,
+22
+],
+"kind": "plant"
+},
+"espuma_pequena": {
+"at": [
+11,
+17
+],
+"wide": 24,
+"size": [
+24,
+19
+],
+"kind": "plant"
+},
+"pedra_molhada": {
+"at": [
+19,
+32
+],
+"wide": 41,
+"size": [
+41,
+34
+],
+"kind": "plant"
+},
+"pedra_molhada_baixa": {
+"at": [
+16,
+18
+],
+"wide": 35,
+"size": [
+35,
+20
+],
+"kind": "plant"
+},
+"arroz_novo_1": {
+"at": [
+6,
+20
+],
+"wide": 12,
+"size": [
+12,
+22
+],
+"kind": "plant"
+},
+"arroz_novo_2": {
+"at": [
+9,
+20
+],
+"wide": 19,
+"size": [
+19,
+22
+],
+"kind": "plant"
+},
+"arroz_novo_3": {
+"at": [
+9,
+21
+],
+"wide": 20,
+"size": [
+20,
+23
+],
+"kind": "plant"
+},
+"arroz_novo_4": {
+"at": [
+8,
+19
+],
+"wide": 17,
+"size": [
+17,
+21
+],
+"kind": "plant"
+},
+"arroz_novo_5": {
+"at": [
+6,
+19
+],
+"wide": 14,
+"size": [
+14,
+21
+],
+"kind": "plant"
+},
+"arroz_maduro_1": {
+"at": [
+12,
+24
+],
+"wide": 22,
+"size": [
+22,
+26
+],
+"kind": "plant"
+},
+"arroz_maduro_2": {
+"at": [
+10,
+23
+],
+"wide": 22,
+"size": [
+22,
+25
+],
+"kind": "plant"
+},
+"arroz_maduro_3": {
+"at": [
+10,
+24
+],
+"wide": 23,
+"size": [
+23,
+26
+],
+"kind": "plant"
+},
+"arroz_feixe": {
+"at": [
+13,
+42
+],
+"wide": 27,
+"size": [
+27,
+44
+],
+"kind": "plant"
+},
+"garca": {
+"at": [
+8,
+26
+],
+"wide": 18,
+"size": [
+18,
+28
+],
+"kind": "plant"
+},
+"jp_fuji": {
+"at": [
+372,
+348
+],
+"wide": 735,
+"size": [
+735,
+350
+],
+"kind": "rock"
+},
+"mangueira_ancient": {
+"at": [
+75,
+149
+],
+"wide": 154,
+"size": [
+154,
+151
+],
+"kind": "tree"
+},
+"cajueiro_sprawl": {
+"at": [
+44,
+115
+],
+"wide": 149,
+"size": [
+149,
+117
+],
+"kind": "tree"
+},
+"cajueiro_twin": {
+"at": [
+87,
+119
+],
+"wide": 175,
+"size": [
+175,
+121
+],
+"kind": "tree"
+},
+"cajueiro_scrub": {
+"at": [
+54,
+97
+],
+"wide": 113,
+"size": [
+113,
+99
+],
+"kind": "tree"
+},
+"ipe_amarelo_vase": {
+"at": [
+64,
+152
+],
+"wide": 129,
+"size": [
+129,
+154
+],
+"kind": "tree"
+},
+"ipe_amarelo_fork": {
+"at": [
+72,
+137
+],
+"wide": 145,
+"size": [
+145,
+139
+],
+"kind": "tree"
+},
+"ipe_amarelo_sparse": {
+"at": [
+46,
+120
+],
+"wide": 132,
+"size": [
+132,
+122
+],
+"kind": "tree"
+},
+"mandacaru_giant": {
+"at": [
+60,
+159
+],
+"wide": 118,
+"size": [
+118,
+161
+],
+"kind": "tree"
+},
+"us_maple_windswept": {
+"at": [
+46,
+135
+],
+"wide": 118,
+"size": [
+118,
+137
+],
+"kind": "tree"
+},
+"us_pine_tall": {
+"at": [
+56,
+190
+],
+"wide": 113,
+"size": [
+113,
+192
+],
+"kind": "tree"
+},
+"us_pine_snag": {
+"at": [
+48,
+167
+],
+"wide": 110,
+"size": [
+110,
+169
+],
+"kind": "tree"
+},
+"us_pine_young": {
+"at": [
+42,
+132
+],
+"wide": 86,
+"size": [
+86,
+134
+],
+"kind": "tree"
+},
+"us_saguaro_classic": {
+"at": [
+32,
+157
+],
+"wide": 65,
+"size": [
+65,
+159
+],
+"kind": "tree"
+},
+"us_saguaro_multi": {
+"at": [
+38,
+168
+],
+"wide": 77,
+"size": [
+77,
+170
+],
+"kind": "tree"
+},
+"us_saguaro_spear": {
+"at": [
+11,
+124
+],
+"wide": 36,
+"size": [
+36,
+126
+],
+"kind": "tree"
+},
+"us_joshua_tree": {
+"at": [
+52,
+125
+],
+"wide": 106,
+"size": [
+106,
+127
+],
+"kind": "tree"
+},
+"momiji_gold_orange": {
+"at": [
+63,
+130
+],
+"wide": 128,
+"size": [
+128,
+132
+],
+"kind": "tree"
+},
+"take_tall_grove": {
+"at": [
+64,
+181
+],
+"wide": 136,
+"size": [
+136,
+183
+],
+"kind": "tree"
+},
+"take_leaning": {
+"at": [
+20,
+156
+],
+"wide": 131,
+"size": [
+131,
+158
+],
+"kind": "tree"
+},
+"take_young_cluster": {
+"at": [
+47,
+134
+],
+"wide": 100,
+"size": [
+100,
+136
+],
+"kind": "tree"
+},
+"sakura_broad": {
+"at": [
+82,
+136
+],
+"wide": 168,
+"size": [
+168,
+138
+],
+"kind": "tree"
+},
+"sakura_leaning": {
+"at": [
+40,
+124
+],
+"wide": 155,
+"size": [
+155,
+126
+],
+"kind": "tree"
+},
+"sakura_old": {
+"at": [
+80,
+145
+],
+"wide": 170,
+"size": [
+170,
+147
+],
+"kind": "tree"
+},
+"keyaki_broom": {
+"at": [
+68,
+148
+],
+"wide": 135,
+"size": [
+135,
+150
+],
+"kind": "tree"
+},
+"pico_gemeo": {
+"at": [
+168,
+318
+],
+"wide": 313,
+"size": [
+313,
+320
+],
+"kind": "rock"
+},
+"pico_torto": {
+"at": [
+148,
+248
+],
+"wide": 281,
+"size": [
+281,
+250
+],
+"kind": "rock"
+},
+"pico_baixo": {
+"at": [
+132,
+163
+],
+"wide": 284,
+"size": [
+284,
+165
+],
+"kind": "rock"
+},
+"br_samambaia": {
+"at": [
+26,
+38
+],
+"wide": 52,
+"size": [
+52,
+40
+],
+"kind": "plant"
+},
+"br_bromelia": {
+"at": [
+24,
+32
+],
+"wide": 44,
+"size": [
+44,
+34
+],
+"kind": "plant"
+},
+"br_mandacaru_young": {
+"at": [
+12,
+52
+],
+"wide": 31,
+"size": [
+31,
+54
+],
+"kind": "plant"
+},
+"br_xiquexique": {
+"at": [
+14,
+35
+],
+"wide": 51,
+"size": [
+51,
+37
+],
+"kind": "plant"
+},
+"br_sapling_babacu": {
+"at": [
+27,
+50
+],
+"wide": 56,
+"size": [
+56,
+52
+],
+"kind": "plant"
+},
+"br_stump_mossy": {
+"at": [
+24,
+40
+],
+"wide": 47,
+"size": [
+47,
+42
+],
+"kind": "plant"
+},
+"br_rock_red_large": {
+"at": [
+24,
+49
+],
+"wide": 51,
+"size": [
+51,
+51
+],
+"kind": "rock"
+},
+"br_rock_red_cluster": {
+"at": [
+23,
+32
+],
+"wide": 45,
+"size": [
+45,
+34
+],
+"kind": "rock"
+},
+"jp_fern_warabi": {
+"at": [
+22,
+39
+],
+"wide": 49,
+"size": [
+49,
+41
+],
+"kind": "plant"
+},
+"jp_azalea_bush": {
+"at": [
+26,
+43
+],
+"wide": 50,
+"size": [
+50,
+45
+],
+"kind": "plant"
+},
+"jp_bamboo_shoots": {
+"at": [
+18,
+50
+],
+"wide": 36,
+"size": [
+36,
+52
+],
+"kind": "plant"
+},
+"jp_sapling_cedar": {
+"at": [
+20,
+64
+],
+"wide": 42,
+"size": [
+42,
+66
+],
+"kind": "plant"
+},
+"jp_stump_mossy": {
+"at": [
+24,
+40
+],
+"wide": 48,
+"size": [
+48,
+42
+],
+"kind": "plant"
+},
+"jp_fallen_log": {
+"at": [
+46,
+38
+],
+"wide": 59,
+"size": [
+59,
+40
+],
+"kind": "plant"
+},
+"jp_rock_moss_large": {
+"at": [
+28,
+52
+],
+"wide": 57,
+"size": [
+57,
+54
+],
+"kind": "rock"
+},
+"jp_rock_grey_cluster": {
+"at": [
+22,
+31
+],
+"wide": 46,
+"size": [
+46,
+33
+],
+"kind": "rock"
+},
+"us_fern_woodland": {
+"at": [
+27,
+41
+],
+"wide": 58,
+"size": [
+58,
+43
+],
+"kind": "plant"
+},
+"us_sagebrush": {
+"at": [
+28,
+50
+],
+"wide": 61,
+"size": [
+61,
+52
+],
+"kind": "plant"
+},
+"us_prickly_pear": {
+"at": [
+28,
+35
+],
+"wide": 59,
+"size": [
+59,
+37
+],
+"kind": "plant"
+},
+"us_sapling_oak": {
+"at": [
+24,
+63
+],
+"wide": 52,
+"size": [
+52,
+65
+],
+"kind": "plant"
+},
+"us_stump_cut": {
+"at": [
+28,
+38
+],
+"wide": 55,
+"size": [
+55,
+40
+],
+"kind": "plant"
+},
+"us_fallen_log": {
+"at": [
+49,
+37
+],
+"wide": 63,
+"size": [
+63,
+39
+],
+"kind": "plant"
+},
+"us_rock_ochre_boulder": {
+"at": [
+27,
+43
+],
+"wide": 56,
+"size": [
+56,
+45
+],
+"kind": "rock"
+},
+"us_rock_grey_stones": {
+"at": [
+23,
+30
+],
+"wide": 43,
+"size": [
+43,
+32
+],
+"kind": "rock"
+},
+"us_butte": {
+"at": [
+129,
+294
+],
+"wide": 251,
+"size": [
+251,
+296
+],
+"kind": "rock"
+},
+"us_agulhas": {
+"at": [
+75,
+263
+],
+"wide": 153,
+"size": [
+153,
+265
+],
+"kind": "rock"
+},
+"us_arco": {
+"at": [
+165,
+151
+],
+"wide": 223,
+"size": [
+223,
+153
+],
+"kind": "rock"
+},
+"us_hoodoos": {
+"at": [
+94,
+183
+],
+"wide": 191,
+"size": [
+191,
+185
+],
+"kind": "rock"
+},
+"br_pedra_furada": {
+"at": [
+104,
+234
+],
+"wide": 248,
+"size": [
+248,
+236
+],
+"kind": "rock"
+},
+"br_domo": {
+"at": [
+128,
+149
+],
+"wide": 236,
+"size": [
+236,
+151
+],
+"kind": "rock"
+},
+"br_cogumelo": {
+"at": [
+76,
+166
+],
+"wide": 147,
+"size": [
+147,
+168
+],
+"kind": "rock"
+},
+"br_toca": {
+"at": [
+112,
+152
+],
+"wide": 203,
+"size": [
+203,
+154
+],
+"kind": "rock"
+},
+"tunel_sul": {
+"at": [
+106,
+145
+],
+"wide": 166,
+"size": [
+166,
+147
+],
+"kind": "plant"
+},
+"tunel_leste": {
+"at": [
+62,
+145
+],
+"wide": 153,
+"size": [
+153,
+147
+],
+"kind": "plant"
+},
+"tunel_atras": {
+"at": [
+72,
+127
+],
+"wide": 146,
+"size": [
+146,
+129
+],
+"kind": "plant"
+},
+"para_choque": {
+"at": [
+24,
+28
+],
+"wide": 37,
+"size": [
+37,
+30
+],
+"kind": "plant"
+},
+"caverna_boca": {
+"at": [
+88,
+109
+],
+"wide": 152,
+"size": [
+152,
+111
+],
+"kind": "plant"
+},
+"buriti_tall": {
+"at": [
+53,
+165
+],
+"wide": 106,
+"size": [
+106,
+167
+],
+"kind": "tree"
+},
+"buriti_young": {
+"at": [
+44,
+122
+],
+"wide": 91,
+"size": [
+91,
+124
+],
+"kind": "tree"
+},
+"mangue_arches": {
+"at": [
+48,
+124
+],
+"wide": 108,
+"size": [
+108,
+126
+],
+"kind": "tree"
+},
+"mangue_low": {
+"at": [
+58,
+86
+],
+"wide": 120,
+"size": [
+120,
+88
+],
+"kind": "tree"
+},
+"juazeiro_dome": {
+"at": [
+70,
+133
+],
+"wide": 138,
+"size": [
+138,
+135
+],
+"kind": "tree"
+},
+"umbuzeiro_umbrella": {
+"at": [
+80,
+109
+],
+"wide": 155,
+"size": [
+155,
+111
+],
+"kind": "tree"
+},
+"jurema_bare": {
+"at": [
+55,
+108
+],
+"wide": 108,
+"size": [
+108,
+110
+],
+"kind": "tree"
+},
+"angico_tall": {
+"at": [
+67,
+160
+],
+"wide": 136,
+"size": [
+136,
+162
+],
+"kind": "tree"
+},
+"us_cypress_big": {
+"at": [
+74,
+173
+],
+"wide": 147,
+"size": [
+147,
+175
+],
+"kind": "tree"
+},
+"us_cypress_young": {
+"at": [
+36,
+128
+],
+"wide": 74,
+"size": [
+74,
+130
+],
+"kind": "tree"
+},
+"us_palmetto": {
+"at": [
+58,
+92
+],
+"wide": 114,
+"size": [
+114,
+94
+],
+"kind": "tree"
+},
+"us_sabal_palm": {
+"at": [
+30,
+143
+],
+"wide": 91,
+"size": [
+91,
+145
+],
+"kind": "tree"
+},
+"us_birch_group": {
+"at": [
+52,
+154
+],
+"wide": 105,
+"size": [
+105,
+156
+],
+"kind": "tree"
+},
+"us_birch_lean": {
+"at": [
+23,
+143
+],
+"wide": 88,
+"size": [
+88,
+145
+],
+"kind": "tree"
+},
+"us_juniper_twisted": {
+"at": [
+38,
+112
+],
+"wide": 113,
+"size": [
+113,
+114
+],
+"kind": "tree"
+},
+"us_ocotillo": {
+"at": [
+54,
+116
+],
+"wide": 109,
+"size": [
+109,
+118
+],
+"kind": "tree"
+},
+"jp_farol": {
+"at": [
+126,
+263
+],
+"wide": 255,
+"size": [
+255,
+265
+],
+"kind": "mark"
+},
+"jp_templo": {
+"at": [
+167,
+233
+],
+"wide": 337,
+"size": [
+337,
+235
+],
+"kind": "mark"
+},
+"jp_capelinha": {
+"at": [
+106,
+198
+],
+"wide": 224,
+"size": [
+224,
+200
+],
+"kind": "mark"
+},
+"jp_torii_mar": {
+"at": [
+124,
+203
+],
+"wide": 226,
+"size": [
+226,
+205
+],
+"kind": "mark"
+},
+"jp_casa_cha": {
+"at": [
+140,
+187
+],
+"wide": 276,
+"size": [
+276,
+189
+],
+"kind": "mark"
+},
+"jp_moinho": {
+"at": [
+145,
+213
+],
+"wide": 272,
+"size": [
+272,
+215
+],
+"kind": "mark"
+},
+"jp_buda": {
+"at": [
+105,
+223
+],
+"wide": 214,
+"size": [
+214,
+225
+],
+"kind": "mark"
+},
+"jp_cabana": {
+"at": [
+108,
+163
+],
+"wide": 230,
+"size": [
+230,
+165
+],
+"kind": "mark"
+},
+"jp_onsen": {
+"at": [
+96,
+120
+],
+"wide": 201,
+"size": [
+201,
+122
+],
+"kind": "mark"
+},
+"jp_jizo": {
+"at": [
+25,
+60
+],
+"wide": 99,
+"size": [
+99,
+62
+],
+"kind": "mark"
+},
+"jp_mirante": {
+"at": [
+100,
+163
+],
+"wide": 211,
+"size": [
+211,
+165
+],
+"kind": "mark"
+},
+"jp_naufragio": {
+"at": [
+76,
+128
+],
+"wide": 198,
+"size": [
+198,
+130
+],
+"kind": "mark"
+},
+"us_farol": {
+"at": [
+107,
+268
+],
+"wide": 272,
+"size": [
+272,
+270
+],
+"kind": "mark"
+},
+"us_celeiro": {
+"at": [
+164,
+258
+],
+"wide": 332,
+"size": [
+332,
+260
+],
+"kind": "mark"
+},
+"us_caixa": {
+"at": [
+106,
+268
+],
+"wide": 213,
+"size": [
+213,
+270
+],
+"kind": "mark"
+},
+"us_moinho": {
+"at": [
+96,
+233
+],
+"wide": 201,
+"size": [
+201,
+235
+],
+"kind": "mark"
+},
+"us_cabana": {
+"at": [
+142,
+203
+],
+"wide": 282,
+"size": [
+282,
+205
+],
+"kind": "mark"
+},
+"us_mina": {
+"at": [
+114,
+168
+],
+"wide": 228,
+"size": [
+228,
+170
+],
+"kind": "mark"
+},
+"us_totem": {
+"at": [
+103,
+207
+],
+"wide": 205,
+"size": [
+205,
+209
+],
+"kind": "mark"
+},
+"us_geiser": {
+"at": [
+124,
+228
+],
+"wide": 250,
+"size": [
+250,
+230
+],
+"kind": "mark"
+},
+"us_torre_fogo": {
+"at": [
+120,
+268
+],
+"wide": 243,
+"size": [
+243,
+270
+],
+"kind": "mark"
+},
+"us_saloon": {
+"at": [
+144,
+208
+],
+"wide": 285,
+"size": [
+285,
+210
+],
+"kind": "mark"
+},
+"us_fossil": {
+"at": [
+116,
+128
+],
+"wide": 230,
+"size": [
+230,
+130
+],
+"kind": "mark"
+},
+"us_foguete": {
+"at": [
+132,
+298
+],
+"wide": 264,
+"size": [
+264,
+300
+],
+"kind": "mark"
+},
+"br_farol": {
+"at": [
+124,
+249
+],
+"wide": 264,
+"size": [
+264,
+251
+],
+"kind": "mark"
+},
+"br_capela": {
+"at": [
+116,
+203
+],
+"wide": 257,
+"size": [
+257,
+205
+],
+"kind": "mark"
+},
+"br_farinha": {
+"at": [
+117,
+183
+],
+"wide": 241,
+"size": [
+241,
+185
+],
+"kind": "mark"
+},
+"br_catavento": {
+"at": [
+100,
+233
+],
+"wide": 205,
+"size": [
+205,
+235
+],
+"kind": "mark"
+},
+"br_mirante": {
+"at": [
+95,
+203
+],
+"wide": 198,
+"size": [
+198,
+205
+],
+"kind": "mark"
+},
+"br_curral": {
+"at": [
+104,
+128
+],
+"wide": 212,
+"size": [
+212,
+130
+],
+"kind": "mark"
+},
+"br_ruina": {
+"at": [
+114,
+198
+],
+"wide": 228,
+"size": [
+228,
+200
+],
+"kind": "mark"
+},
+"br_cruzeiro": {
+"at": [
+64,
+148
+],
+"wide": 131,
+"size": [
+131,
+150
+],
+"kind": "mark"
+},
+"br_jangada": {
+"at": [
+100,
+188
+],
+"wide": 203,
+"size": [
+203,
+190
+],
+"kind": "mark"
+},
+"br_olho": {
+"at": [
+82,
+93
+],
+"wide": 169,
+"size": [
+169,
+95
+],
+"kind": "mark"
+},
+"br_circulo": {
+"at": [
+98,
+118
+],
+"wide": 198,
+"size": [
+198,
+120
+],
+"kind": "mark"
+},
+"br_curral_peixe": {
+"at": [
+96,
+108
+],
+"wide": 172,
+"size": [
+172,
+110
+],
+"kind": "mark"
+},
+"poco": {
+"at": [
+47,
+103
+],
+"wide": 96,
+"size": [
+96,
+105
+],
+"kind": "mark"
+},
+"espantalho": {
+"at": [
+32,
+82
+],
+"wide": 62,
+"size": [
+62,
+84
+],
+"kind": "mark"
+},
+"acampamento": {
+"at": [
+67,
+114
+],
+"wide": 177,
+"size": [
+177,
+116
+],
+"kind": "mark"
+},
+"marco_pedra": {
+"at": [
+34,
+55
+],
+"wide": 69,
+"size": [
+69,
+57
+],
+"kind": "mark"
+},
+"canoa": {
+"at": [
+46,
+70
+],
+"wide": 117,
+"size": [
+117,
+72
+],
+"kind": "mark"
+},
+"placa_trilha": {
+"at": [
+26,
+72
+],
+"wide": 57,
+"size": [
+57,
+74
+],
+"kind": "mark"
+}
+}

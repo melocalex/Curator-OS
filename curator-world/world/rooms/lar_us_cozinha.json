@@ -1,0 +1,45 @@
+{
+  "key": "lar_us_cozinha",
+  "pt": "Casa",
+  "en": "House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "home",
+  "region": "us",
+  "bounds": [
+    0,
+    0,
+    20,
+    15
+  ],
+  "ground": [
+    [
+      "floor_lar_us_cozinha",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        14,
+        4,
+        1
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [],
+  "spots": [],
+  "lanes": []
+}

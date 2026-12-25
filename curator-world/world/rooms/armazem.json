@@ -25,7 +25,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -40,8 +40,8 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "caixa_video",
-      "x": 6,
+      "prop_id": "loja_counter",
+      "x": 7,
       "y": 7,
       "interaction": {
         "label": "Crediário & TVs / Electronics Desk",
@@ -51,9 +51,9 @@
       }
     },
     {
-      "prop_id": "video",
-      "x": 1,
-      "y": 6,
+      "prop_id": "tv_stand_lia",
+      "x": 2,
+      "y": 12,
       "interaction": {
         "label": "TV em Demonstração / Demo TV",
         "nodes": [
@@ -62,29 +62,25 @@
       }
     },
     {
-      "prop_id": "tapes",
-      "x": 15,
-      "y": 6
+      "prop_id": "tv_32x",
+      "x": 13,
+      "y": 12,
+      "interaction": {
+        "label": "Sega 32X",
+        "nodes": [
+          "armazem_32x"
+        ]
+      }
     },
     {
-      "prop_id": "ilha",
-      "x": 2,
-      "y": 10
+      "prop_id": "sofa",
+      "x": 1,
+      "y": 8
     },
     {
-      "prop_id": "ilha",
-      "x": 14,
-      "y": 10
-    },
-    {
-      "prop_id": "fan",
-      "x": 18,
-      "y": 6
-    },
-    {
-      "prop_id": "runner",
-      "x": 8,
-      "y": 11
+      "prop_id": "oferta",
+      "x": 13,
+      "y": 7
     }
   ],
   "spots": []

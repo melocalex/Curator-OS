@@ -9,9 +9,9 @@
   "doors": [
     {
       "area": [
-        9,
-        13,
-        2,
+        7,
+        14,
+        6,
         1
       ],
       "to": "vila",
@@ -47,13 +47,13 @@
       ]
     },
     {
-      "x": 4,
-      "y": 8,
-      "w": 1,
+      "x": 1,
+      "y": 9,
+      "w": 2,
       "h": 1,
-      "label": "Vitrine 1989 · Game Boy / 1989 Game Boy Case",
+      "label": "Corredor SNES · Lançamentos / SNES New Releases",
       "nodes": [
-        "chronicle_gb_89"
+        "rent_desk"
       ]
     }
   ],
@@ -64,13 +64,13 @@
       "y": 8
     },
     {
-      "prop_id": "locadora_gondola_96",
-      "x": 3,
-      "y": 11,
+      "prop_id": "tv_gb",
+      "x": 2,
+      "y": 12,
       "interaction": {
-        "label": "Corredor SNES · Lançamentos / SNES New Releases",
+        "label": "Game Boy de 1989 / 1989 Game Boy",
         "nodes": [
-          "rent_desk"
+          "chronicle_gb_89"
         ]
       }
     },

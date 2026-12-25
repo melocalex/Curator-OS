@@ -1,0 +1,17 @@
+{
+  "actor": "expedito_vigia",
+  "label": "Seu Expedito · Vigia / Night Watchman",
+  "room": "armazem",
+  "x": 5,
+  "y": 8,
+  "hours": [
+    20,
+    5
+  ],
+  "pt": "Eu tomo conta da loja e a loja toma conta de mim. Ninguém dorme direito no meio de quarenta televisões.",
+  "en": "I watch the shop and the shop watches me. Nobody sleeps well among forty TVs.",
+  "profile": {
+    "style": "neighbor",
+    "contact": "gilson_armazem"
+  }
+}

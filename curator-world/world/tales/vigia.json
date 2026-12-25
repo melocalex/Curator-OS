@@ -1,0 +1,45 @@
+{
+  "slot": 7,
+  "pt": "A TV das duas da manhã",
+  "en": "The 2 AM television",
+  "reais": 8,
+  "friend": ["expedito_vigia", 15],
+  "steps": [
+    {
+      "room": "armazem", "at": "expedito_vigia",
+      "hint": {"pt": "Fale com o vigia do Armazém depois das 20h.", "en": "Talk to the Armazém night watchman after 8 PM."},
+      "say": [
+        [null, "Eu vigio quarenta televisões desligadas. Só que toda noite, às duas, aquela do canto liga sozinha. Ninguém encosta. Eu rezo um pai-nosso e às três ela desliga.",
+               "I guard forty TVs, all switched off. But every night at two, the one in the corner turns on by itself. Nobody touches it. I pray, and at three it goes off."],
+        [null, "Passa aqui nessa hora? Um velho com medo é triste. Dois já é companhia.",
+               "Would you come by around then? One scared old man is sad. Two is company."]
+      ]
+    },
+    {
+      "room": "armazem", "at": "TV em Demonstração", "hours": [2, 3],
+      "hint": {"pt": "Examine a TV do Armazém às duas da manhã.", "en": "Check the TV at the Armazém at two in the morning."},
+      "say": [["TV das duas / The 2 AM TV", "Atrás dela tem um timer de tomada, daqueles de chocadeira, marcado pras duas. E um videogame com um jogo salvo. O nome do arquivo é EXPEDITO.",
+               "Behind it there's a plug timer, the kind used for hatching chicks, set for two. And a console with one saved game. The file is named EXPEDITO."]]
+    },
+    {
+      "room": "armazem", "at": "gilson_armazem",
+      "hint": {"pt": "Quem mexe nas TVs? Volte ao Armazém de dia.", "en": "Who handles the TVs? Come back in the daytime."},
+      "say": [[null, "Fala baixo. Ele perdeu a mulher em março e pediu pra trabalhar toda noite. Eu ligo a TV pra ele ter com quem ficar. Só não pensei que ia ter medo.",
+                     "Keep it down. He lost his wife in March and asked to work every night. I set the TV so he'd have some company. I never thought it would scare him."]],
+      "answers": [
+        {"pt": "Conta a verdade pra ele", "en": "Tell him the truth",
+         "reply": [[null, "Conta tu, que eu não tenho jeito. Mas conta que o jogo é dos bons.", "You tell him, I'm no good at it. But tell him it's one of the good games."]]},
+        {"pt": "Deixa um bilhete na TV", "en": "Leave a note on the TV",
+         "reply": [[null, "Boa. “Aperte Start.” Sem assinatura. Se ele perguntar, eu vendo geladeira.", "Good idea. “Press Start.” Unsigned. If he asks, I sell refrigerators."]]}
+      ]
+    },
+    {
+      "room": "armazem", "at": "expedito_vigia", "hours": [2, 4], "fork": 3, "game": "mundo",
+      "hint": {"pt": "Faça companhia ao vigia, das 2h às 4h.", "en": "Keep the watchman company, 2 to 4 AM."},
+      "say": [[null, "O Gilson? O menino que erra meu nome todo dia? Pois amanhã eu trago bolo pra ele. Senta aqui. Qual é o botão que pula?",
+                     "Gilson? The boy who gets my name wrong every day? Well, tomorrow I'm bringing him cake. Sit down. Which button jumps?"]],
+      "otherwise": [[null, "Hoje ela ligou com um bilhete e eu não rezei. Apertei. Passei da primeira fase, menino! Com quem será que eu tô jogando? Senta aqui e me ajuda.",
+                           "Tonight it came on with a note and I didn't pray. I pressed it. I beat the first level! Who do you think I'm playing with? Sit down and help me."]]
+    }
+  ]
+}

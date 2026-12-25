@@ -17,39 +17,39 @@
         0,
         7,
         1,
-        7
+        13
       ],
       "to": "av_juarez",
       "arrival": [
         38,
-        12,
-        3
-      ]
-    },
-    {
-      "area": [
-        0,
-        17,
-        1,
-        3
-      ],
-      "to": "q30",
-      "arrival": [
-        37,
         11,
         3
       ]
     },
     {
       "area": [
+        0,
+        20,
+        1,
+        10
+      ],
+      "to": "q30",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
         39,
-        10,
+        8,
         1,
         10
       ],
       "to": "q27",
       "arrival": [
-        2,
+        1,
         11,
         2
       ]
@@ -58,26 +58,26 @@
       "area": [
         35,
         7,
-        5,
+        4,
         1
       ],
       "to": "av_celso",
       "arrival": [
         30,
-        21,
+        19,
         1
       ]
     },
     {
       "area": [
-        18,
+        19,
         29,
-        6,
+        4,
         1
       ],
       "to": "rua_sul",
       "arrival": [
-        20,
+        19,
         10,
         0
       ]
@@ -85,13 +85,13 @@
   ],
   "lanes": [
     {
-      "y": 440,
-      "direction": "right",
+      "y": 362,
+      "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 846,
+      "y": 438,
       "direction": "right",
       "speed": 4,
       "cars": 15
@@ -255,7 +255,7 @@
     },
     {
       "x": 21,
-      "y": 14,
+      "y": 15,
       "w": 1,
       "h": 1,
       "actor": "lucia",
@@ -264,11 +264,11 @@
       "route": [
         [
           21,
-          14
+          15
         ],
         [
           18,
-          14
+          15
         ],
         [
           18,
@@ -422,7 +422,7 @@
       ]
     },
     {
-      "x": 34,
+      "x": 15,
       "y": 21,
       "actor": "vendedor_hotdog",
       "motion": "idle",
@@ -469,7 +469,7 @@
   "objects": [
     {
       "prop_id": "utility_pole",
-      "x": 33,
+      "x": 17,
       "y": 9
     },
     {
@@ -486,7 +486,7 @@
     {
       "prop_id": "corsa_96",
       "x": 24,
-      "y": 11,
+      "y": 9,
       "interaction": {
         "label": "Corsa 96 / Parked Car",
         "nodes": [
@@ -542,36 +542,6 @@
     {
       "prop_id": "azulejos",
       "x": 0,
-      "y": 29
-    },
-    {
-      "prop_id": "rosa",
-      "x": 6,
-      "y": 29
-    },
-    {
-      "prop_id": "varanda",
-      "x": 11,
-      "y": 29
-    },
-    {
-      "prop_id": "rosa",
-      "x": 24,
-      "y": 29
-    },
-    {
-      "prop_id": "vizinho",
-      "x": 29,
-      "y": 29
-    },
-    {
-      "prop_id": "player_house",
-      "x": 35,
-      "y": 29
-    },
-    {
-      "prop_id": "azulejos",
-      "x": 0,
       "y": 6
     },
     {
@@ -586,7 +556,7 @@
       "link": [
         "casa",
         9,
-        12,
+        25,
         1
       ]
     },
@@ -608,7 +578,7 @@
       "link": [
         "lia",
         9,
-        12,
+        25,
         1
       ]
     },
@@ -623,25 +593,30 @@
       "y": 23
     },
     {
-      "prop_id": "banana",
-      "x": 10,
+      "prop_id": "shrubs",
+      "x": 7,
       "y": 7
     },
     {
       "prop_id": "shrubs",
-      "x": 2,
+      "x": 4,
       "y": 7
     },
     {
       "prop_id": "carrinho_hotdog",
-      "x": 35,
-      "y": 21,
+      "x": 14,
+      "y": 20,
       "interaction": {
         "label": "Cachorro-Quente · Domingo / Sunday Hotdog",
         "nodes": [
           "hotdog_praca"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 9
     }
   ],
   "ground": [
@@ -664,42 +639,49 @@
       0,
       10,
       40,
-      4
+      5
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
     ],
     [
       "cross",
       6,
       10,
       2,
-      4
+      5
     ],
     [
       "road",
       0,
       24,
-      40,
-      3
+      38,
+      5
     ],
     [
       "cross",
       6,
       24,
       2,
-      3
+      5
     ],
     [
       "cross",
-      32,
+      31,
       24,
       2,
-      3
+      5
     ],
     [
       "plaza",
       6,
-      14,
+      15,
       28,
-      10
+      9
     ],
     [
       "garden",
@@ -734,32 +716,25 @@
       21,
       10,
       2,
-      4
+      5
     ],
     [
       "cross",
-      1,
-      17,
-      4,
-      3
-    ],
-    [
-      "cross",
-      35,
+      34,
       17,
       4,
       3
     ],
     [
       "road",
-      35,
+      34,
       7,
       4,
       4
     ],
     [
       "cross",
-      35,
+      34,
       9,
       4,
       1
@@ -767,14 +742,14 @@
     [
       "road",
       19,
-      26,
+      28,
       4,
-      4
+      2
     ],
     [
       "cross",
       19,
-      27,
+      29,
       4,
       1
     ]

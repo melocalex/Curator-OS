@@ -10,7 +10,7 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
@@ -23,16 +23,16 @@
     },
     {
       "area": [
-        18,
+        19,
         9,
         1,
         3
       ],
       "to": "mercado_corredor",
       "arrival": [
-        2,
-        13,
-        2
+        9,
+        12,
+        0
       ]
     }
   ],
@@ -47,7 +47,7 @@
       "motion": "idle",
       "facing": 0,
       "route": [],
-      "label": "Lanchonete do Mercado",
+      "label": "Lanchonete do Mercado / Market Snack Bar",
       "nodes": [
         "socorro_final"
       ],
@@ -61,28 +61,34 @@
   "objects": [
     {
       "prop_id": "carne",
-      "x": 1,
-      "y": 7
+      "x": 4,
+      "y": 7,
+      "interaction": {
+        "label": "Açougue do Mercado / Market Butcher",
+        "nodes": [
+          "mercado_acougue"
+        ]
+      }
     },
     {
       "prop_id": "fan",
-      "x": 17,
+      "x": 3,
       "y": 6
     },
     {
       "prop_id": "balanca",
       "x": 1,
-      "y": 11
+      "y": 12
     },
     {
       "prop_id": "oferta",
       "x": 4,
-      "y": 11
+      "y": 12
     },
     {
       "prop_id": "graos",
-      "x": 6,
-      "y": 11
+      "x": 5,
+      "y": 12
     },
     {
       "prop_id": "cajuina",
@@ -91,7 +97,7 @@
     },
     {
       "prop_id": "pastel",
-      "x": 6,
+      "x": 8,
       "y": 7
     },
     {
@@ -99,7 +105,7 @@
       "x": 1,
       "y": 9,
       "interaction": {
-        "label": "Hortifrúti & Temperos",
+        "label": "Hortifrúti & Temperos / Produce & Spices",
         "nodes": [
           "hortifruti"
         ]
@@ -110,11 +116,26 @@
       "x": 14,
       "y": 10,
       "interaction": {
-        "label": "Box de Troca de Fitas",
+        "label": "Box de Troca de Fitas / Cartridge Swap Stall",
         "nodes": [
           "box_volta"
         ]
       }
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "capacho",
+      "x": 18,
+      "y": 10
+    },
+    {
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 14
     }
   ],
   "ground": [

@@ -14,7 +14,7 @@
   ],
   "ground": [
     [
-      "floor_lanchonete",
+      "floor_cafe_retro",
       0,
       0,
       20,
@@ -31,8 +31,8 @@
       ],
       "to": "osaka_den",
       "arrival": [
-        24,
-        10,
+        23,
+        9,
         0
       ]
     }
@@ -40,20 +40,24 @@
   "lanes": [],
   "objects": [
     {
-      "prop_id": "banca_desk_radio",
-      "x": 12,
-      "y": 9,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "cafe_retro_pista"
-        ]
-      }
+      "prop_id": "fliperama_gabinete_96",
+      "x": 1,
+      "y": 6
     },
     {
-      "prop_id": "fan",
+      "prop_id": "fliperama_gabinete_96",
       "x": 17,
-      "y": 12
+      "y": 6
+    },
+    {
+      "prop_id": "cafe",
+      "x": 3,
+      "y": 11
+    },
+    {
+      "prop_id": "cafe",
+      "x": 13,
+      "y": 11
     }
   ],
   "spots": [
@@ -70,6 +74,17 @@
         11,
         2
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 13,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "cafe_retro_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

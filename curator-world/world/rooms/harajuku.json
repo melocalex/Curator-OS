@@ -25,37 +25,20 @@
     {
       "area": [
         9,
-        13,
+        14,
         2,
         1
       ],
       "to": "center_gai",
       "arrival": [
-        3,
-        10,
+        2,
+        9,
         0
       ]
     }
   ],
   "lanes": [],
-  "objects": [
-    {
-      "prop_id": "tv_lia",
-      "x": 2,
-      "y": 10,
-      "interaction": {
-        "label": "Pista / Clue",
-        "nodes": [
-          "harajuku_pista"
-        ]
-      }
-    },
-    {
-      "prop_id": "farmacia_planta_vaso",
-      "x": 2,
-      "y": 12
-    }
-  ],
+  "objects": [],
   "spots": [
     {
       "actor": "decoy_harajuku",
@@ -70,6 +53,17 @@
         8,
         22
       ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 6,
+      "y": 6,
+      "w": 6,
+      "h": 1,
+      "nodes": [
+        "harajuku_pista"
+      ]
     }
-  ]
+  ],
+  "region": "jp"
 }

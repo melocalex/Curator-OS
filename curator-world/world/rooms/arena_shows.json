@@ -39,13 +39,34 @@
       0,
       10,
       6,
-      4
+      5
+    ],
+    [
+      "estacionamento",
+      6,
+      9,
+      7,
+      7
     ],
     [
       "river_poti",
       0,
       24,
-      40,
+      32,
+      6
+    ],
+    [
+      "bridge_rail",
+      0,
+      24,
+      32,
+      1
+    ],
+    [
+      "garden",
+      32,
+      24,
+      8,
       6
     ]
   ],
@@ -98,13 +119,13 @@
       "interaction": {
         "label": "Lanche do Show / Concert Hotdog",
         "nodes": [
-          "hotdog_praca"
+          "hotdog_show"
         ]
       }
     },
     {
       "prop_id": "streetlamp",
-      "x": 10,
+      "x": 14,
       "y": 14
     },
     {
@@ -117,21 +138,21 @@
     {
       "area": [
         0,
-        10,
+        7,
         1,
-        8
+        17
       ],
       "to": "parque_potycabana",
       "arrival": [
-        37,
-        11,
+        38,
+        7,
         3
       ]
     },
     {
       "area": [
-        19,
-        10,
+        18,
+        6,
         2,
         1
       ],
@@ -145,22 +166,22 @@
     {
       "area": [
         39,
-        10,
+        7,
         1,
-        6
+        17
       ],
       "to": "feira_troca",
       "arrival": [
-        2,
-        12,
+        1,
+        7,
         2
       ]
     }
   ],
   "spots": [
     {
-      "x": 18,
-      "y": 10,
+      "x": 21,
+      "y": 7,
       "actor": "sanfoneiro",
       "motion": "idle",
       "facing": 0,

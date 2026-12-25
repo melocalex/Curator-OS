@@ -37,15 +37,15 @@
     [
       "plaza",
       0,
-      10,
+      11,
       40,
-      10
+      9
     ],
     [
       "dirt",
       6,
       13,
-      28,
+      7,
       5
     ],
     [
@@ -75,34 +75,55 @@
       24,
       20,
       6
+    ],
+    [
+      "road",
+      20,
+      13,
+      20,
+      5
+    ],
+    [
+      "cross",
+      25,
+      13,
+      2,
+      5
+    ],
+    [
+      "estacionamento",
+      13,
+      12,
+      7,
+      7
     ]
   ],
   "doors": [
     {
       "area": [
         0,
-        11,
+        9,
         1,
-        8
+        15
       ],
       "to": "mirante",
       "arrival": [
-        37,
-        14,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        10,
+        9,
         1,
-        6
+        12
       ],
       "to": "mercado_mafua",
       "arrival": [
-        2,
-        14,
+        1,
+        9,
         2
       ]
     }
@@ -155,9 +176,9 @@
       "x": 6,
       "y": 11,
       "interaction": {
-        "label": "Cerâmica do Poti Velho / Poti Pottery",
+        "label": "Banca de Tecidos / Cloth Stall",
         "nodes": [
-          "poti_ceramica"
+          "poti_redes"
         ]
       }
     },
@@ -178,8 +199,8 @@
     },
     {
       "prop_id": "bus_stop",
-      "x": 19,
-      "y": 14
+      "x": 22,
+      "y": 18
     },
     {
       "prop_id": "streetlamp",
@@ -204,8 +225,8 @@
   ],
   "spots": [
     {
-      "x": 19,
-      "y": 14,
+      "x": 22,
+      "y": 18,
       "w": 1,
       "h": 1,
       "actor": "",
@@ -242,8 +263,8 @@
       ]
     },
     {
-      "x": 16,
-      "y": 15,
+      "x": 18,
+      "y": 23,
       "actor": "pescador_raimundo",
       "motion": "idle",
       "facing": 0,
@@ -254,6 +275,16 @@
       "label": "Seu Raimundo Pescador / River Fisherman",
       "nodes": [
         "pescador_raimundo_fala"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "label": "Cerâmica do Poti Velho / Poti Pottery",
+      "nodes": [
+        "poti_ceramica"
       ]
     }
   ]

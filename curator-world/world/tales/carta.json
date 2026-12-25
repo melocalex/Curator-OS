@@ -1,0 +1,51 @@
+{
+  "slot": 3,
+  "pt": "Para Clara, onde ela estiver",
+  "en": "To Clara, wherever she is",
+  "reais": 7,
+  "friend": ["clara", 12],
+  "steps": [
+    {
+      "room": "frei_serafim", "at": "carteiro_valdir",
+      "hint": {"pt": "Fale com o carteiro na Frei Serafim.", "en": "Talk to the mailman on Frei Serafim."},
+      "say": [
+        [null, "Olha este envelope. “Para Clara, onde ela estiver.” Sem rua, sem número, sem juízo. A norma manda devolver. Mas devolver pra quem?",
+               "Look at this envelope. “To Clara, wherever she is.” No street, no number, no sense. The rules say return it. Return it to whom?"],
+        [null, "Tu que anda a cidade toda, acha essa menina pra mim? De manhã ela pega ônibus. Isso eu sei porque ela já furou a fila na minha frente.",
+               "You're all over town. Will you find her for me? She takes the bus in the mornings. I know because she once cut in line in front of me."]
+      ]
+    },
+    {
+      "room": "ponto_onibus", "at": "motorista_706_pp",
+      "hint": {"pt": "Pergunte ao motorista do 706 na parada, até as 15h.", "en": "Ask the 706 driver at the bus stop before 3 PM."},
+      "say": [
+        [null, "A Clara? Espera o 706 até uma da tarde, depois vai pra sombra do Potycabana. Escureceu, só anda onde tem caixa de som. Leva a sombrinha dela, que ficou no meu banco de trás.",
+               "Clara? She waits for the 706 until one, then finds shade at Potycabana Park. After dark she's wherever the speakers are. Take her umbrella, she left it on my back seat."]
+      ]
+    },
+    {
+      "who": "clara",
+      "hint": {"pt": "Ache a Clara. Ela muda de lugar com a hora.", "en": "Find Clara. Where she is depends on the time."},
+      "say": [
+        [null, "Minha sombrinha! E isto... Eu conheço esse garrancho. É do meu irmão. Foi pra São Paulo em 94 e nunca mandou nem cartão de Natal.",
+               "My umbrella! And this... I know that awful handwriting. It's my brother's. He left for São Paulo in 94 and never even sent a Christmas card."]
+      ],
+      "answers": [
+        {"pt": "Abre logo!", "en": "Open it!",
+         "reply": [[null, "“Clara, aqui tem uma loja só de fita usada. Lembrei de nós dois brigando pelo controle bom.” Não pede desculpa. Mas mandou o telefone.",
+                          "“Clara, there's a shop here with nothing but used tapes. I thought of us fighting over the good controller.” He doesn't say sorry. But he sent his number."]]},
+        {"pt": "Quer ficar sozinha?", "en": "Want to be alone?",
+         "reply": [[null, "Quero. Não, fica. Segura a sombrinha, que se eu chorar eu digo que foi o sol.",
+                          "Yes. No, stay. Hold the umbrella. If I cry I'll blame the sun."]]}
+      ]
+    },
+    {
+      "who": "carteiro_valdir", "fork": 3,
+      "hint": {"pt": "Avise o carteiro. De tarde ele está na estação.", "en": "Tell the mailman. In the afternoon he's at the station."},
+      "say": [[null, "Ela ligou do orelhão aqui do lado. Gastou vinte fichas e nas cinco primeiras não disse nada. Foi a melhor carta sem endereço que eu já entreguei.",
+                     "She called from the pay phone right here. She used twenty tokens and didn't say a word for the first five. Best letter with no address I ever delivered."]],
+      "otherwise": [[null, "Ela já mandou a resposta. “Para Marcos, onde ele tiver coragem.” Também sem rua e sem número. Agora São Paulo que se vire.",
+                           "She already sent a reply. “To Marcos, wherever he finds the nerve.” No street, no number. Let São Paulo figure it out."]]
+    }
+  ]
+}

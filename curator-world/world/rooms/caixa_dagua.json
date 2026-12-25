@@ -29,10 +29,10 @@
     ],
     [
       "plaza",
-      4,
       7,
-      32,
-      16
+      9,
+      29,
+      12
     ],
     [
       "grass",
@@ -44,23 +44,44 @@
     [
       "road",
       0,
-      22,
+      11,
+      6,
+      5
+    ],
+    [
+      "road",
+      2,
+      15,
+      4,
+      7
+    ],
+    [
+      "road",
+      0,
+      21,
       40,
-      4
+      5
     ],
     [
       "cross",
       10,
-      22,
+      21,
       2,
-      4
+      5
     ],
     [
       "cross",
       28,
-      22,
+      21,
       2,
-      4
+      5
+    ],
+    [
+      "cross",
+      2,
+      17,
+      4,
+      2
     ]
   ],
   "objects": [
@@ -71,17 +92,17 @@
     },
     {
       "prop_id": "sobrado",
-      "x": 6,
+      "x": 8,
       "y": 6
     },
     {
       "prop_id": "muro_flor",
-      "x": 27,
+      "x": 25,
       "y": 6
     },
     {
       "prop_id": "turquesa",
-      "x": 33,
+      "x": 34,
       "y": 6
     },
     {
@@ -118,66 +139,90 @@
     {
       "prop_id": "streetlamp",
       "x": 12,
-      "y": 21
+      "y": 20
     },
     {
       "prop_id": "streetlamp",
       "x": 26,
-      "y": 21
+      "y": 20
     },
     {
       "prop_id": "corsa_96",
       "x": 18,
-      "y": 24,
+      "y": 27,
       "interaction": {
         "label": "Corsa 96 · Caixa d'Água / Drive 96 Corsa",
         "nodes": [
-          "corsa"
+          "corsa_rua"
         ]
       }
+    },
+    {
+      "prop_id": "uno",
+      "x": 3,
+      "y": 26
+    },
+    {
+      "prop_id": "uno",
+      "x": 20,
+      "y": 20
     }
   ],
   "doors": [
     {
       "area": [
         0,
-        21,
+        19,
         1,
-        6
+        8
       ],
       "to": "praca_sul",
       "arrival": [
-        37,
-        12,
+        38,
+        9,
         3
       ]
     },
     {
       "area": [
         39,
-        21,
+        18,
         1,
-        6
+        9
       ],
       "to": "bela_vista",
       "arrival": [
-        2,
-        12,
+        1,
+        7,
         2
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        12
+      ],
+      "to": "rua_sul",
+      "arrival": [
+        38,
+        9,
+        3
       ]
     }
   ],
   "lanes": [
     {
-      "y": 744,
-      "direction": "right",
+      "y": 714,
+      "direction": "left",
       "speed": 4,
-      "cars": 15
+      "cars": 7
     },
     {
-      "y": 798,
-      "direction": "left",
-      "speed": 5,
+      "y": 790,
+      "direction": "right",
+      "speed": 4,
       "cars": 31
     }
   ],
