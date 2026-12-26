@@ -1,0 +1,114 @@
+{
+  "day": {
+    "title": "Pipa no fio",
+    "about": "Baião de sol alto. D com a sétima menor e a quarta aumentada das sanfonas daqui.",
+    "bpm": 104, "steps_per_beat": 4, "swing": 0,
+    "scale": "D E F# G G# A B C",
+    "voices": ["reed", "reed", "viola", "bass"],
+    "bass": "1..5....", "chord": "..x...x.",
+    "zabumba": "x..x....", "stick": "......x.", "triangle": "ccocccoc",
+    "order": "a b a b c d a b",
+    "phrases": {
+      "a": {"chords": "D D C D", "lead": ["A4 . A4 B4 - A4 F#4 -", "A4 . A4 B4 - C5 A4 -", "G4 . G4 A4 - G4 E4 -", "F#4 - - D4 - - . ."]},
+      "b": {"chords": "D D C D", "lead": ["A4 . A4 B4 - A4 F#4 -", "D5 - C5 A4 - B4 C5 -", "C5 - G4 E4 - G4 A4 -", "A4 - F#4 D4 - - . ."]},
+      "c": {"chords": "D D7 E7 Am", "lead": ["D5 . D5 C5 - D5 A4 -", "C5 - A4 G#4 A4 - F#4 -", "G#4 . G#4 A4 B4 - G#4 -", "A4 - - - - E4 A4 -"]},
+      "d": {"chords": "G D C D", "lead": ["B4 - D5 B4 - A4 G4 -", "A4 - F#4 D4 - F#4 A4 -", "G4 - A4 G4 - E4 C4 -", "D4 - - - . . G4 G#4"]}
+    }
+  },
+  "night": {
+    "title": "Janela acesa",
+    "about": "Rua vazia, viola dedilhada devagar e uma flauta que deixa espaço para os grilos.",
+    "bpm": 66, "steps_per_beat": 2, "swing": 0,
+    "scale": "E F# G A B C D",
+    "voices": ["flute", "viola", "viola", "bass"],
+    "bass": "1.......", "chord": ".1232432",
+    "order": "a b c d a d",
+    "phrases": {
+      "a": {"chords": "Em C G D", "lead": ["B4 - - - G4 - A4 -", "G4 - - - E4 - - -", "D4 - G4 - B4 - A4 -", "A4 - - - - - . ."]},
+      "b": {"chords": "Em C Am D", "lead": ["B4 - - - D5 - B4 -", "C5 - - B4 G4 - - -", "A4 - C5 - A4 - B4 -", "F#4 - - - A4 - . ."]},
+      "c": {"chords": "C G Am D", "lead": ["E5 - - - C5 - D5 -", "B4 - - - G4 - - -", "A4 - B4 - C5 - E5 -", "D5 - - - A4 - . ."]},
+      "d": {"chords": "C D Am G", "lead": ["E4 - G4 - C5 - B4 -", "A4 - - G4 F#4 - D4 -", "E4 - A4 - C5 - B4 -", "G4 - - - - - . ."]}
+    }
+  },
+  "indoor": {
+    "title": "Balcão da Rebobina",
+    "about": "Xote de balcão com voz de videogame, como se a locadora tivesse gravado o próprio forró.",
+    "bpm": 78, "steps_per_beat": 4, "swing": 14,
+    "scale": "C D E F G A B",
+    "voices": ["chip", "chip", "reed", "bass"],
+    "bass": "1...5.5.", "chord": "..xx..x.",
+    "zabumba": "x...x...", "stick": "..x...x.", "triangle": "c.o.c.o.",
+    "order": "a b a b c d a b",
+    "phrases": {
+      "a": {"chords": "C F G7 C", "lead": ["E4 - G4 - C5 - - G4", "A4 - - G4 F4 - - -", "D4 - F4 - B4 - - F4", "G4 - - E4 C4 - . ."]},
+      "b": {"chords": "C F G7 C", "lead": ["E4 - G4 - C5 - - D5", "C5 - - A4 F4 - A4 -", "B4 - - A4 G4 - F4 -", "E4 - - - - - . ."]},
+      "c": {"chords": "Am Em F G", "lead": ["C5 - - B4 A4 - E4 -", "G4 - - - E4 - . .", "A4 - - G4 F4 - A4 -", "G4 - - - - - B4 -"]},
+      "d": {"chords": "Am D7 F G7", "lead": ["C5 - E5 - C5 - A4 -", "A4 - - - F#4 - D4 -", "C5 - A4 - F4 - A4 -", "G4 - F4 - D4 - . ."]}
+    }
+  },
+  "rain": {
+    "title": "Chuva de caju",
+    "about": "Toada em Ré dórico. A sanfona segura a nota enquanto a viola pinga.",
+    "bpm": 76, "steps_per_beat": 2, "swing": 0,
+    "scale": "D E F G A B C",
+    "voices": ["reed", "flute", "viola", "bass"],
+    "bass": "1...5...", "chord": ".2.3.4.3",
+    "triangle": "....c...",
+    "order": "a b c d a b",
+    "phrases": {
+      "a": {"chords": "Dm G C Dm", "lead": ["A4 - - D5 - - C5 -", "B4 - - - G4 - - -", "G4 - - C5 - - B4 -", "A4 - - - - - . ."]},
+      "b": {"chords": "Dm F C Dm", "lead": ["A4 - - D5 - - E5 -", "F5 - - C5 A4 - - -", "G4 - - A4 G4 - E4 -", "D4 - - - - - . ."]},
+      "c": {"chords": "F C G Am", "lead": ["C5 - A4 - F4 - A4 -", "G4 - - - E4 - . .", "B4 - D5 - B4 - G4 -", "A4 - - - - - C5 -"]},
+      "d": {"chords": "F C G Dm", "lead": ["C5 - - A4 C5 - D5 -", "E5 - - - C5 - . .", "D5 - B4 - G4 - B4 -", "A4 - F4 - D4 - . ."]}
+    }
+  },
+  "japan": {
+    "title": "Placa de neon",
+    "about": "Escala pentatônica, quintas vazias e corda pinçada, com silêncio no fim de cada frase.",
+    "bpm": 88, "steps_per_beat": 4, "swing": 0,
+    "scale": "D E G A B",
+    "voices": ["koto", "koto", "chip", "bass"],
+    "bass": "1.....5.", "chord": "..1.2.4.",
+    "stick": "....x...",
+    "order": "a b a b c d a b",
+    "phrases": {
+      "a": {"chords": "D5 G5 E5 D5", "lead": ["A4 - B4 - D5 - - -", "B4 - A4 - G4 - - -", "E4 - G4 - B4 - A4 -", "A4 - - - . . D4 E4"]},
+      "b": {"chords": "D5 G5 A5 D5", "lead": ["A4 - B4 - D5 - E5 -", "D5 - B4 - G4 - - -", "A4 - G4 - E4 - G4 -", "D4 - - - - - . ."]},
+      "c": {"chords": "G5 D5 E5 A5", "lead": ["G5 - - E5 D5 - - -", "A4 - B4 D5 - - . .", "B4 - - A4 B4 - G4 -", "E4 - G4 A4 - - . ."]},
+      "d": {"chords": "G5 E5 A5 D5", "lead": ["D5 - E5 D5 G4 - B4 -", "B4 - A4 G4 E4 - - -", "E4 - G4 - A4 - B4 -", "D5 - - - - - . ."]}
+    }
+  },
+  "usa": {
+    "title": "Posto na beira da estrada",
+    "about": "Balanço de estrada em Lá, órgão e baixo caminhando, com a terça menor passando de raspão.",
+    "bpm": 92, "steps_per_beat": 4, "swing": 28,
+    "scale": "A B C C# D E F# G",
+    "voices": ["organ", "organ", "viola", "bass"],
+    "bass": "1.1.5.8.", "chord": "..x...x.",
+    "zabumba": "x.......", "stick": "....x...", "triangle": "c.c.c.c.",
+    "order": "a b c d a b",
+    "phrases": {
+      "a": {"chords": "A7 A7 D7 A7", "lead": ["E4 - A4 - C#5 - B4 A4", "G4 - E4 - G4 - A4 -", "F#4 - A4 - C5 - A4 -", "E4 - - - . . E4 G4"]},
+      "b": {"chords": "A D7 E7 A", "lead": ["A4 - C#5 - E5 - C#5 -", "D5 - C5 - A4 - F#4 -", "E4 - G#4 - B4 - D5 -", "C#5 - - B4 A4 - . ."]},
+      "c": {"chords": "D7 D7 A A7", "lead": ["D5 - F#5 - D5 - C5 -", "A4 - C5 - A4 - F#4 -", "E4 - A4 - C#5 - A4 -", "G4 - A4 - E4 - . ."]},
+      "d": {"chords": "E7 D7 A E7", "lead": ["B4 - D5 - E5 - D5 -", "C5 - A4 - F#4 - A4 -", "A4 - C5 C#5 - - A4 -", "E4 - G#4 - B4 - . ."]}
+    }
+  },
+  "forro": {
+    "title": "O lá da praça",
+    "about": "Pé de serra em Lá menor. Toca no rádio 99.5 e ao vivo, depois que o Mestre conserta a sanfona.",
+    "live": {"who": "sanfoneiro", "after": "sanfona"},
+    "bpm": 122, "steps_per_beat": 4, "swing": 0,
+    "scale": "A B C D E F# G",
+    "voices": ["reed", "reed", "reed", "bass"],
+    "bass": "1..5..5.", "chord": "..x...x.",
+    "zabumba": "x..x..x.", "stick": "..x..x..", "triangle": "ccocccoc",
+    "order": "a b a b c d c d a b",
+    "phrases": {
+      "a": {"chords": "Am D G Am", "lead": ["E5 - C5 A4 - C5 E5 -", "D5 - A4 D5 - F#5 D5 -", "B4 - G4 B4 - D5 B4 -", "C5 - B4 A4 - - . ."]},
+      "b": {"chords": "Am D7 E7 Am", "lead": ["E5 - C5 A4 - C5 E5 -", "F#5 - E5 D5 - C5 A4 -", "B4 - G#4 B4 - E5 D5 -", "C5 - A4 A4 - - . ."]},
+      "c": {"chords": "G D7 G Am", "lead": ["D5 . D5 D5 - E5 D5 -", "A4 . A4 D5 - C5 A4 -", "B4 . B4 D5 - B4 G4 -", "A4 - C5 E5 - - . ."]},
+      "d": {"chords": "G D7 E7 Am", "lead": ["G5 - E5 D5 - B4 D5 -", "F#5 - D5 C5 - A4 C5 -", "B4 - D5 B4 - G#4 E4 -", "A4 - - - . B4 C5 D5"]}
+    }
+  }
+}

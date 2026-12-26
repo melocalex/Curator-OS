@@ -1,0 +1,133 @@
+{
+  "key": "casa",
+  "pt": "Minha Casa",
+  "en": "My House",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        26,
+        2,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        15,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "label": "TV & Console",
+      "x": 25,
+      "y": 13,
+      "w": 4,
+      "h": 1,
+      "nodes": [
+        "tele",
+        "replay",
+        "replay",
+        "replay"
+      ]
+    },
+    {
+      "label": "Estante & Rádio / Bookshelf",
+      "x": 4,
+      "y": 20,
+      "w": 5,
+      "h": 1,
+      "nodes": [
+        "rent_home"
+      ]
+    },
+    {
+      "label": "Mural / Pinboard",
+      "x": 24,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "mural",
+        "mural",
+        "foto",
+        "privada"
+      ]
+    }
+  ],
+  "slip": [
+    3,
+    806,
+    316
+  ],
+  "objects": [
+    {
+      "prop_id": "soccer_ball",
+      "x": 23,
+      "y": 7,
+      "interaction": {
+        "label": "Bola / Soccer Ball",
+        "nodes": [
+          "bola_quarto"
+        ]
+      }
+    },
+    {
+      "prop_id": "chest",
+      "x": 29,
+      "y": 13,
+      "interaction": {
+        "label": "Baú / Toy Chest",
+        "nodes": [
+          "bau"
+        ]
+      }
+    },
+    {
+      "prop_id": "mural_quarto",
+      "x": 24,
+      "y": 10
+    },
+    {
+      "prop_id": "frente_casa_mangueira",
+      "x": 3,
+      "y": 6
+    },
+    {
+      "prop_id": "frente_casa_mesa_sala",
+      "x": 17,
+      "y": 23
+    },
+    {
+      "prop_id": "frente_casa_varal",
+      "x": 22,
+      "y": 5
+    },
+    {
+      "prop_id": "frente_casa_mesa_cozinha",
+      "x": 5,
+      "y": 15
+    }
+  ],
+  "ground": [
+    [
+      "floor_casa_quintal",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ]
+}

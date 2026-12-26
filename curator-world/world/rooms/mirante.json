@@ -1,0 +1,263 @@
+{
+  "key": "mirante",
+  "pt": "Parque da Cidade · Mirante",
+  "en": "City Park · Overlook",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    15
+  ],
+  "ground": [
+    [
+      "grass",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "cement",
+      0,
+      9,
+      4,
+      12
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "cement",
+      0,
+      8,
+      40,
+      3
+    ],
+    [
+      "plaza",
+      4,
+      11,
+      36,
+      9
+    ],
+    [
+      "dirt",
+      25,
+      13,
+      7,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      23,
+      5
+    ],
+    [
+      "road",
+      19,
+      17,
+      4,
+      7
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      19,
+      18,
+      4,
+      2
+    ],
+    [
+      "river_parnaiba",
+      25,
+      24,
+      15,
+      6
+    ],
+    [
+      "bridge_rail",
+      25,
+      24,
+      15,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        23,
+        6,
+        1
+      ],
+      "to": "beira_rio",
+      "arrival": [
+        18,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        15
+      ],
+      "to": "encontro_rios",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "aeroporto",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "cobogo",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 21
+    },
+    {
+      "prop_id": "frutas",
+      "x": 5,
+      "y": 11,
+      "interaction": {
+        "label": "Banca de Frutas / Fruit Stall",
+        "nodes": [
+          "coco_mirante"
+        ]
+      }
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 33,
+      "y": 21
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 28,
+      "y": 15,
+      "interaction": {
+        "label": "Bola do Parque / Park Ball",
+        "nodes": [
+          "parque_bola"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 22
+    },
+    {
+      "prop_id": "lanches",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "quiosque",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 21
+    }
+  ],
+  "spots": [
+    {
+      "x": 30,
+      "y": 23,
+      "w": 6,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Mirante do Parnaíba / Parnaíba Overlook",
+      "nodes": [
+        "mirante_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ],
+  "land": "br"
+}

@@ -1,0 +1,268 @@
+{
+  "key": "center_gai",
+  "pt": "Shibuya · Center Gai",
+  "en": "Shibuya · Center Gai",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "tokyo",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "shibuya_97",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "shibuya_97",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "jp_harajuku",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "harajuku",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_mix",
+      "x": 7,
+      "y": 8,
+      "link": [
+        "tokyo_mix",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_press",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "tokyo_press",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_trem",
+      "x": 21,
+      "y": 8,
+      "link": [
+        "tokyo_lock",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_ramen",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 27,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 33,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 18,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_guarda_chuvas",
+      "x": 13,
+      "y": 9
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_center_gai",
+      "x": 18,
+      "y": 10,
+      "label": "Hiro",
+      "nodes": [
+        "center_gai_caso",
+        "center_gai_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 14,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "center_gai_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

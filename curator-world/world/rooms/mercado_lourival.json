@@ -1,0 +1,105 @@
+{
+  "key": "mercado_lourival",
+  "pt": "Feira Coberta · Lourival",
+  "en": "Lourival Covered Market",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_mercado_in",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "lourival_parente",
+      "arrival": [
+        17,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 9,
+      "y": 8,
+      "interaction": {
+        "label": "Feira do Lourival / Market Stall",
+        "nodes": [
+          "lourival_feira"
+        ]
+      }
+    },
+    {
+      "prop_id": "horta",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "graos",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "pastel",
+      "x": 3,
+      "y": 8,
+      "interaction": {
+        "label": "Bolo de Goma / Tapioca Cakes",
+        "nodes": [
+          "lourival_iara"
+        ]
+      }
+    },
+    {
+      "prop_id": "sol_feira",
+      "x": 12,
+      "y": 8
+    },
+    {
+      "prop_id": "caixas",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 14
+    }
+  ],
+  "spots": [
+    {
+      "x": 5,
+      "y": 7,
+      "actor": "iara_tapioca",
+      "label": "Iara · Bolo de Goma / Iara · Tapioca Cakes",
+      "nodes": [
+        "lourival_iara"
+      ],
+      "hours": [
+        6,
+        12
+      ]
+    }
+  ]
+}

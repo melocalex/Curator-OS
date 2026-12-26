@@ -1,0 +1,258 @@
+{
+  "key": "osaka_canal",
+  "pt": "Osaka · Beira do Canal",
+  "en": "Osaka · Canal Side",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "jp",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ],
+    [
+      "river_poti",
+      0,
+      21,
+      40,
+      3
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_ramen",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_banho",
+      "x": 12,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 19,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_konbini",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 31,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 15,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 24,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 36,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 11,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 18,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 26,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 34,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 20,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 26,
+      "y": 19,
+      "interaction": {
+        "label": "Banco do canal / Canal Bench",
+        "nodes": [
+          "canal_banco"
+        ]
+      }
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 37,
+      "y": 9
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "label": "Balcão do lámen / Ramen Counter",
+      "x": 8,
+      "y": 8,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "canal_lamen"
+      ]
+    },
+    {
+      "label": "Canal / Canal",
+      "x": 16,
+      "y": 21,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "canal_agua"
+      ]
+    }
+  ],
+  "region": "jp"
+}

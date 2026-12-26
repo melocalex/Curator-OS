@@ -1,0 +1,182 @@
+{
+  "key": "santa_monica_deque",
+  "pt": "Santa Monica · Píer",
+  "en": "Santa Monica · Pier",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "california",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "areia",
+      0,
+      0,
+      40,
+      2
+    ],
+    [
+      "river_mar",
+      0,
+      2,
+      40,
+      28
+    ],
+    [
+      "deck",
+      12,
+      0,
+      6,
+      20
+    ],
+    [
+      "deck",
+      5,
+      16,
+      29,
+      9
+    ],
+    [
+      "deck",
+      28,
+      24,
+      6,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        12,
+        9,
+        6,
+        1
+      ],
+      "to": "california_pier",
+      "arrival": [
+        12,
+        28,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_pier",
+      "x": 20,
+      "y": 18,
+      "link": [
+        "santa_monica",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 17,
+      "y": 14
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 6,
+      "y": 17
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 19,
+      "y": 19
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 28,
+      "y": 19
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 5,
+      "y": 24
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 18,
+      "y": 24
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 33,
+      "y": 28
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 7,
+      "y": 20
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 7,
+      "y": 23
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 13,
+      "y": 24
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 23,
+      "y": 24
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 9,
+      "y": 17
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 27,
+      "y": 24
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 30,
+      "y": 28,
+      "interaction": {
+        "label": "Ponta do píer / End of the pier",
+        "nodes": [
+          "us_pier_vista"
+        ]
+      }
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 15,
+      "y": 17
+    },
+    {
+      "prop_id": "bike",
+      "x": 30,
+      "y": 18
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

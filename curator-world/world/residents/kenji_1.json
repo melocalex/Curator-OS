@@ -1,0 +1,29 @@
+{
+  "actor": "kenji",
+  "label": "Kenji",
+  "room": "taito_2f",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "A moeda em cima da máquina é minha. Pode terminar a partida, eu espero.",
+  "en": "That coin on the cabinet is mine. Finish your match, I’ll wait.",
+  "game": "torneio"
+}

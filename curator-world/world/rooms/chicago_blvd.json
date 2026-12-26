@@ -1,0 +1,392 @@
+{
+  "key": "chicago_blvd",
+  "pt": "Chicago · Praça da estação",
+  "en": "Chicago · Station Square",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "us",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      26,
+      12,
+      14,
+      5
+    ],
+    [
+      "road",
+      26,
+      16,
+      4,
+      14
+    ],
+    [
+      "cross",
+      33,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      26,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      26,
+      28,
+      4,
+      1
+    ],
+    [
+      "bloco",
+      0,
+      11,
+      24,
+      9
+    ],
+    [
+      "garden",
+      2,
+      12,
+      5,
+      2
+    ],
+    [
+      "garden",
+      2,
+      17,
+      5,
+      2
+    ],
+    [
+      "garden",
+      17,
+      12,
+      5,
+      2
+    ],
+    [
+      "garden",
+      17,
+      17,
+      5,
+      2
+    ],
+    [
+      "lajeado",
+      0,
+      24,
+      25,
+      5
+    ],
+    [
+      "grass",
+      32,
+      18,
+      8,
+      3
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_beco",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        25,
+        29,
+        6,
+        1
+      ],
+      "to": "chicago_parque",
+      "arrival": [
+        25,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_deep_dish",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "deep_dish",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_chicago_l",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "chicago_l",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_porch_lan",
+      "x": 16,
+      "y": 8,
+      "link": [
+        "porch_lan",
+        14,
+        25,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_mocap",
+      "x": 25,
+      "y": 8,
+      "link": [
+        "mocap",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 2,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_c",
+      "x": 9,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 17,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 32,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 16,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 24,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 24,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 20,
+      "y": 27
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 2,
+      "y": 13
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 2,
+      "y": 18
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 17,
+      "y": 13
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 17,
+      "y": 18
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 8,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 2,
+      "y": 15
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 15,
+      "y": 10
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 24,
+      "y": 9
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 35,
+      "y": 11
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 25,
+      "y": 17
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 17
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 5,
+      "y": 25,
+      "interaction": {
+        "label": "Jornal grátis / Free paper",
+        "nodes": [
+          "us_blvd_jornal"
+        ]
+      }
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 8,
+      "y": 24
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 27
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 11,
+      "y": 26
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 28
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 22,
+      "y": 23
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_chicago_blvd",
+      "x": 22,
+      "y": 10,
+      "label": "Jo",
+      "nodes": [
+        "chicago_blvd_caso",
+        "chicago_blvd_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 5,
+      "y": 8,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "chicago_blvd_pista"
+      ]
+    }
+  ],
+  "region": "us"
+}

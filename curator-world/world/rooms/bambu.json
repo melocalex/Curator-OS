@@ -1,0 +1,223 @@
+{
+  "key": "bambu",
+  "pt": "Caminho dos bambus",
+  "en": "Bamboo Path",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "grass",
+      0,
+      9,
+      40,
+      12
+    ],
+    [
+      "lajeado",
+      2,
+      12,
+      36,
+      3
+    ],
+    [
+      "lajeado",
+      19,
+      14,
+      4,
+      10
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        19,
+        20,
+        4,
+        1
+      ],
+      "to": "kyoto_cartas",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "jp_bambu",
+      "x": 4,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_torii",
+      "x": 18,
+      "y": 17
+    },
+    {
+      "prop_id": "jp_torii",
+      "x": 18,
+      "y": 14
+    },
+    {
+      "prop_id": "jp_santuario",
+      "x": 17,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_raposa",
+      "x": 18,
+      "y": 10
+    },
+    {
+      "prop_id": "jp_raposa",
+      "x": 23,
+      "y": 10
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 24,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 16,
+      "y": 15
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 24,
+      "y": 15
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 6,
+      "y": 15
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 34,
+      "y": 15
+    },
+    {
+      "prop_id": "palm",
+      "x": 1,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 13,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 26,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 30,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 35,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 7,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 11,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 14,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 27,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 37,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 31,
+      "y": 11,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "bambu_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_bambu",
+      "x": 28,
+      "y": 13,
+      "label": "Miki",
+      "nodes": [
+        "bambu_caso",
+        "bambu_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    }
+  ],
+  "land": "bambuzal",
+  "region": "jp"
+}

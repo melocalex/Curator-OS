@@ -1,0 +1,261 @@
+{
+  "key": "caixa_dagua",
+  "pt": "Praça da Caixa d'Água · Parque Piauí",
+  "en": "Water Tower Square · Parque Piauí",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    7,
+    40,
+    20
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "plaza",
+      7,
+      9,
+      29,
+      12
+    ],
+    [
+      "grass",
+      14,
+      9,
+      12,
+      9
+    ],
+    [
+      "road",
+      0,
+      11,
+      6,
+      5
+    ],
+    [
+      "road",
+      2,
+      15,
+      4,
+      7
+    ],
+    [
+      "road",
+      0,
+      21,
+      40,
+      5
+    ],
+    [
+      "cross",
+      10,
+      21,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      21,
+      2,
+      5
+    ],
+    [
+      "cross",
+      2,
+      17,
+      4,
+      2
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 8,
+      "y": 6
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 25,
+      "y": 6
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 34,
+      "y": 6
+    },
+    {
+      "prop_id": "caixa_dagua_pp",
+      "x": 16,
+      "y": 15,
+      "interaction": {
+        "label": "Caixa d'Água · Parque Piauí / Water Tower",
+        "nodes": [
+          "caixa_dagua_marco"
+        ]
+      }
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 6,
+      "y": 16
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 29,
+      "y": 16
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 20
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 18,
+      "y": 27,
+      "interaction": {
+        "label": "Corsa 96 · Caixa d'Água / Drive 96 Corsa",
+        "nodes": [
+          "corsa_rua"
+        ]
+      }
+    },
+    {
+      "prop_id": "uno",
+      "x": 3,
+      "y": 26
+    },
+    {
+      "prop_id": "uno",
+      "x": 20,
+      "y": 20
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        19,
+        1,
+        8
+      ],
+      "to": "praca_sul",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        18,
+        1,
+        9
+      ],
+      "to": "bela_vista",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        12
+      ],
+      "to": "rua_sul",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 714,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 790,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "spots": [
+    {
+      "x": 12,
+      "y": 16,
+      "actor": "dona_feira_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        15,
+        22
+      ],
+      "label": "Dona Lúcia · Praça / Dona Lúcia",
+      "nodes": [
+        "dona_feira_fala"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 17,
+      "actor": "menina_pipa_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        19
+      ],
+      "label": "Bia da Pipa · Caixa d'Água / Bia",
+      "nodes": [
+        "menina_pipa_fala"
+      ]
+    }
+  ]
+}

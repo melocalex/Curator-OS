@@ -1,0 +1,90 @@
+{
+  "key": "arquivo_piaui",
+  "pt": "Arquivo de fitas",
+  "en": "Tape Archive",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_biblioteca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "museu_anexo",
+      "arrival": [
+        2,
+        15,
+        2
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "tapes",
+      "x": 16,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "arquivo_piaui_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "tapes",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "prop_id": "tapes",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "video",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "fan",
+      "x": 1,
+      "y": 7
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_arquivo_piaui",
+      "x": 4,
+      "y": 8,
+      "label": "Nina",
+      "nodes": [
+        "arquivo_piaui_caso",
+        "arquivo_piaui_fim"
+      ],
+      "hours": [
+        9,
+        21
+      ]
+    }
+  ]
+}

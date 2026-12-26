@@ -1,0 +1,81 @@
+{
+  "key": "santa_monica",
+  "pt": "Santa Monica · Cabine",
+  "en": "Santa Monica Booth",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_santa_monica",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        13,
+        4,
+        1
+      ],
+      "to": "santa_monica_deque",
+      "arrival": [
+        22,
+        19,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_santa_monica",
+      "x": 15,
+      "y": 10,
+      "label": "Max",
+      "nodes": [
+        "santa_monica_caso",
+        "santa_monica_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 3,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "santa_monica_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_outrun",
+    "sega_outrunners",
+    "sega_virtua_racing",
+    "sega_super_hang_on",
+    "snes_lethal_enforcers",
+    "snes_t2_the_arcade_game",
+    "nes_rad_racer",
+    "sega_marble_madness",
+    "snes_revolution_x",
+    "nes_operation_wolf"
+  ]
+}

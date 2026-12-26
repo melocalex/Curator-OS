@@ -1,0 +1,95 @@
+{
+  "key": "cha_kyoto",
+  "pt": "Casa de chá",
+  "en": "Tea House",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_casa_kyoto",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        16,
+        26,
+        3,
+        1
+      ],
+      "to": "kyoto_cartas",
+      "arrival": [
+        10,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "frente_machiya_bordo",
+      "x": 3,
+      "y": 14
+    },
+    {
+      "prop_id": "frente_machiya_mesa",
+      "x": 24,
+      "y": 24
+    },
+    {
+      "prop_id": "frente_machiya_balcao",
+      "x": 4,
+      "y": 22
+    },
+    {
+      "prop_id": "frente_machiya_lanterna",
+      "x": 12,
+      "y": 13
+    },
+    {
+      "prop_id": "frente_machiya_moita",
+      "x": 14,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_cha_kyoto",
+      "x": 10,
+      "y": 21,
+      "label": "Hina",
+      "nodes": [
+        "cha_kyoto_caso",
+        "cha_kyoto_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 28,
+      "y": 22,
+      "w": 2,
+      "h": 2,
+      "nodes": [
+        "cha_kyoto_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

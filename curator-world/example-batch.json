@@ -1,0 +1,8 @@
+{
+  "tuning": {"walk_frames": 7},
+  "rooms/vila": [
+    {"op":"routine","id":"nanda","set":{"pace":2}},
+    {"op":"lane","index":0,"set":{"speed":3}}
+  ],
+  "residents/mauro": {"hours":[8,16]}
+}

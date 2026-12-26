@@ -1,0 +1,317 @@
+{
+  "key": "saci",
+  "pt": "Bairro Saci · Praça do Saci",
+  "en": "Saci District · Saci Square",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    22
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      5
+    ],
+    [
+      "road",
+      2,
+      14,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
+    ],
+    [
+      "cross",
+      7,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      10,
+      2,
+      5
+    ],
+    [
+      "plaza",
+      6,
+      15,
+      28,
+      9
+    ],
+    [
+      "garden",
+      7,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      7,
+      21,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      21,
+      6,
+      2
+    ],
+    [
+      "road",
+      2,
+      24,
+      36,
+      3
+    ],
+    [
+      "cross",
+      7,
+      24,
+      2,
+      3
+    ],
+    [
+      "cross",
+      31,
+      24,
+      2,
+      3
+    ],
+    [
+      "road",
+      19,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      9,
+      4,
+      1
+    ],
+    [
+      "cross",
+      2,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      18,
+      4,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        7,
+        6,
+        1
+      ],
+      "to": "av_alcides",
+      "arrival": [
+        18,
+        19,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        11
+      ],
+      "to": "promorar",
+      "arrival": [
+        38,
+        10,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        7,
+        1,
+        11
+      ],
+      "to": "morada_nova",
+      "arrival": [
+        1,
+        10,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 362,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 438,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "padaria",
+      "x": 0,
+      "y": 6,
+      "link": [
+        "padaria_saci",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "farmacia",
+      "x": 9,
+      "y": 6
+    },
+    {
+      "prop_id": "varanda",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 31,
+      "y": 6
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 9
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada do Saci · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_saci"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "actor": "jo",
+  "label": "Jo",
+  "room": "west_hall",
+  "x": 9,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      9,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "Na fila da feira trocaram meu crachá por uma lista de códigos. Esse aqui abre uma fase inteira.",
+  "en": "Somebody traded me a sheet of codes for my badge. This one opens a whole stage.",
+  "game": "espaco",
+  "profile": {
+    "style": "collector",
+    "contact": "decoy_garage_valley"
+  }
+}

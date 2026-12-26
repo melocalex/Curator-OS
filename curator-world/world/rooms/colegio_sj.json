@@ -1,0 +1,106 @@
+{
+  "key": "colegio_sj",
+  "pt": "Colégio São José · Sala",
+  "en": "São José School · Classroom",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_escola",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "rua_rondon",
+      "arrival": [
+        28,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "prof",
+      "x": 7,
+      "y": 6,
+      "interaction": {
+        "label": "Avisos do Colégio / School Notices",
+        "nodes": [
+          "colegio_mural"
+        ]
+      }
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "fan",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 7,
+      "y": 5,
+      "w": 6,
+      "h": 1,
+      "label": "Hora da Aula · Quiz / School Class Quiz",
+      "nodes": [
+        "escola_aula_quiz"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "label": "Estante do Colégio / School Bookcase",
+      "nodes": [
+        "colegio_biblio"
+      ]
+    }
+  ]
+}

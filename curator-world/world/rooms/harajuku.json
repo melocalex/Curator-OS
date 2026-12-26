@@ -1,0 +1,69 @@
+{
+  "key": "harajuku",
+  "pt": "Harajuku · Costura",
+  "en": "Harajuku · Tailor",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_artesanato",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "center_gai",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_harajuku",
+      "x": 15,
+      "y": 9,
+      "label": "Rin",
+      "nodes": [
+        "harajuku_caso",
+        "harajuku_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 6,
+      "y": 6,
+      "w": 6,
+      "h": 1,
+      "nodes": [
+        "harajuku_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

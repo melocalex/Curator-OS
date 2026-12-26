@@ -1,0 +1,90 @@
+{
+  "key": "plataforma_trem",
+  "pt": "Plataforma do Metrô · Teresina",
+  "en": "Teresina Metro Platform",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_estacao_metro",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "estacao_ferroviaria",
+      "arrival": [
+        18,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "bench_blue",
+      "x": 2,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 11,
+      "y": 8,
+      "actor": "cobrador_chicao",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        14,
+        22
+      ],
+      "label": "Maquinista Chicão / Metro Driver Chicão",
+      "nodes": [
+        "metro_chicao_fala"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "label": "Bilheteria do Metrô / Ticket Booth",
+      "nodes": [
+        "metro_bilheteria"
+      ]
+    }
+  ]
+}

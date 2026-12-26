@@ -1,0 +1,115 @@
+{
+  "key": "artesanato",
+  "pt": "Casa de Artesanato · Poti Velho",
+  "en": "Poti Velho Pottery Craft House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_artesanato",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "encontro_rios",
+      "arrival": [
+        18,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "wicker_chair",
+      "x": 3,
+      "y": 7
+    },
+    {
+      "prop_id": "farmacia_planta_vaso",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "prop_id": "tv_sms",
+      "x": 13,
+      "y": 10,
+      "interaction": {
+        "label": "Master System",
+        "nodes": [
+          "artesanato_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "palm",
+      "x": 1,
+      "y": 7
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 10
+    },
+    {
+      "prop_id": "runner",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 11,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "actor": "iracema",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Dona Iracema",
+      "nodes": [
+        "artesanato_balcao"
+      ],
+      "pace": 0,
+      "hours": [
+        13,
+        22
+      ]
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "actor": "artesa_poti_pp",
+      "motion": "idle",
+      "facing": 3,
+      "hours": [
+        8,
+        20
+      ],
+      "label": "Mestra Rosa · Cerâmica / Master Rosa",
+      "nodes": [
+        "artesa_poti_fala"
+      ]
+    }
+  ]
+}

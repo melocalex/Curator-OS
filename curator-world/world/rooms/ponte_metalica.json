@@ -1,0 +1,147 @@
+{
+  "key": "ponte_metalica",
+  "pt": "Ponte Metálica · Rio Parnaíba",
+  "en": "Steel Railway Bridge · Parnaíba River",
+  "indoor": 0,
+  "w": 1280,
+  "h": 768,
+  "bounds": [
+    0,
+    10,
+    40,
+    9
+  ],
+  "ground": [
+    [
+      "river_parnaiba",
+      12,
+      0,
+      28,
+      9
+    ],
+    [
+      "bridge_rail",
+      12,
+      9,
+      28,
+      1
+    ],
+    [
+      "cement",
+      0,
+      10,
+      40,
+      8
+    ],
+    [
+      "road",
+      8,
+      12,
+      32,
+      5
+    ],
+    [
+      "estacionamento",
+      3,
+      11,
+      6,
+      7
+    ],
+    [
+      "cross",
+      18,
+      12,
+      2,
+      5
+    ],
+    [
+      "river_parnaiba",
+      12,
+      19,
+      28,
+      5
+    ],
+    [
+      "bridge_rail",
+      12,
+      19,
+      28,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "streetlamp",
+      "x": 13,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 10
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        9
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        1,
+        8,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 10,
+      "w": 4,
+      "h": 1,
+      "label": "Mirante do Rio Parnaíba / Parnaíba River View",
+      "nodes": [
+        "ponte_metalica_vista"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 11,
+      "actor": "tiago",
+      "motion": "idle",
+      "facing": 2,
+      "pace": 2,
+      "label": "Ciclista / Cyclist",
+      "nodes": [
+        "ponte_metalica_ciclista"
+      ],
+      "hours": [
+        6,
+        10
+      ]
+    },
+    {
+      "x": 9,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Timon · Maranhão",
+      "nodes": [
+        "timon_chegada"
+      ]
+    }
+  ],
+  "lanes": [],
+  "weather": "street",
+  "wind": 3,
+  "land": "br"
+}

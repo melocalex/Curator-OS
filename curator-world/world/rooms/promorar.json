@@ -1,0 +1,215 @@
+{
+  "key": "promorar",
+  "pt": "Promorar · Av. Principal",
+  "en": "Promorar · Main Avenue",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      7,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      20,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        11
+      ],
+      "to": "saci",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "fabrica_brahma",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "acougue",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "mega_video",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "locadora_promorar",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "comercial",
+      "x": 20,
+      "y": 8
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "frutas",
+      "x": 11,
+      "y": 19,
+      "interaction": {
+        "label": "Feira do Promorar / Promorar Market",
+        "nodes": [
+          "promorar_feira"
+        ]
+      }
+    },
+    {
+      "prop_id": "azul_feira",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 17,
+      "y": 19
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Terminal Promorar · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_promorar"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

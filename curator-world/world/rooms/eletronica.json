@@ -1,0 +1,93 @@
+{
+  "key": "eletronica",
+  "pt": "Eletrônica",
+  "en": "Electronics",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_eletronica",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        17,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "loja_counter",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "fan",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "prop_id": "tapes",
+      "x": 16,
+      "y": 10
+    },
+    {
+      "prop_id": "blue_stool",
+      "x": 6,
+      "y": 8
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "eletronica_atendente",
+      "label": "Beto",
+      "nodes": [
+        "eletronica"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "actor": "echo_spy",
+      "label": "Eco 1998 · Espião / 1998 Echo · Stealth Spy",
+      "nodes": [
+        "echo_spy_98"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "label": "TV de teste / Test TV",
+      "nodes": [
+        "veloz"
+      ]
+    }
+  ]
+}

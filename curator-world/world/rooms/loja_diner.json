@@ -1,0 +1,61 @@
+{
+  "key": "loja_diner",
+  "pt": "Diner",
+  "en": "Diner",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "shared": "shop",
+  "region": "us",
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_loja_diner",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        16,
+        26,
+        3,
+        1
+      ],
+      "to": "chicago_ave",
+      "arrival": [
+        19,
+        18,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "frente_diner_cesta",
+      "x": 27,
+      "y": 6
+    },
+    {
+      "prop_id": "frente_diner_balcao",
+      "x": 4,
+      "y": 14
+    },
+    {
+      "prop_id": "frente_diner_bancada",
+      "x": 5,
+      "y": 7
+    }
+  ],
+  "spots": [],
+  "lanes": []
+}

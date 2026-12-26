@@ -313,12 +313,13 @@ static int pick_spotlight_game(const int *used, int used_cnt, int offset) {
 
 /* Horizontal input pins the feature until START asks for a new set. */
 enum HomeDestination {
-    HOME_MYSTERY, HOME_VAULT, HOME_MUSEUM, HOME_COPILOT, HOME_PASSPORT, HOME_TROPHIES, HOME_LOCADORA,
+    HOME_MYSTERY, HOME_VAULT, HOME_MUSEUM, HOME_COPILOT, HOME_PASSPORT, HOME_TROPHIES, HOME_LOCADORA, HOME_WORLD,
     HOME_DESTINATIONS
 };
 
 #define HOME_PICK_COUNT 3
 #define HOME_HERO_ROTATE_FRAMES 480 /* 8.0s per classic spotlight at 60 FPS */
+static int g_world_available;
 static int g_home_pick_radar[HOME_PICK_COUNT];
 static int g_home_personal_pick;
 static unsigned g_home_pick_seed;
@@ -489,7 +490,7 @@ static void build_home_feed(void) {
         HomeRow r = {0};
         r.kind = HROW_VAULT_PORTALS;
         r.height = 94;
-        r.count = HOME_DESTINATIONS;
+        r.count = HOME_DESTINATIONS - !g_world_available;
         int pt = g_prefs.language == LANG_PT;
         int vault_total = 0;
         for (int i = 0; i < v6_disc_radar_count(); i++) {
@@ -941,9 +942,15 @@ static void home_draw_sprite(const CuratorPalette *P, int index, int x, int y, i
             " +#+##++++##+#+ ", " +#+########+#+ ", " +#+##++++##+#+ ", " +#+########+#+ ",
             " +#**********#+ ", " +############+ ", " +##+######+##+ ", " +##+######+##+ ",
             "  **++++++++**  ", "   **********   "
+        },
+        [HOME_WORLD] = {
+            "       ++       ", "      +##+ **   ", "     +####+**   ", "    +######+*   ",
+            "   +########+   ", "  +##########+  ", " +************+ ", "  ++++++++++++  ",
+            "  +###+**+###+  ", "  +###+**+###+  ", "  +###+**+###+  ", "  +###+**+###+  ",
+            "  ++++****++++  ", " ************** "
         }
     };
-    const uint16_t hues[] = {P->accent, P->warning, P->text2, P->positive, P->error, P->focus, P->warning};
+    const uint16_t hues[] = {P->accent, P->warning, P->text2, P->positive, P->error, P->focus, P->warning, P->positive};
     uint16_t mid = P->is_hc ? P->text : hues[index];
     uint16_t shade = P->is_hc ? P->accent : blend565(mid, P->canvas, 95);
     for (int r = 0; r < 14; r++) {
@@ -964,7 +971,7 @@ static void home_draw_destinations(const CuratorPalette *P, const HomeRow *row,
         pool ? (pt ? "Obra-prima" : "Masterpiece") : (pt ? "Mistério" : "Mystery"),
         pt ? "Baú" : "Vault", pt ? "Museu" : "Museum", pt ? "Copiloto" : "Co-Pilot",
         pt ? "Passaporte" : "Passport", pt ? "Conquistas" : "Trophies",
-        pt ? "Locadora" : "Rental"
+        pt ? "Locadora" : "Rental", pt ? "Mundo" : "World"
     };
     const char *notes[] = {
         pool ? (pt ? "Revelar uma obra-prima esquecida" : "Reveal a forgotten masterpiece")
@@ -973,11 +980,19 @@ static void home_draw_destinations(const CuratorPalette *P, const HomeRow *row,
         pt ? "Combinar estilos e descobrir jogos parecidos" : "Mix styles and find similar games",
         pt ? "Ver carimbos, missões e progresso" : "View stamps, missions and progress",
         pt ? "Encontrar jogos com conquistas" : "Browse games with achievements",
-        pt ? "Escolher fitas na prateleira anos 90 com comentários" : "Browse 90s rental shelves with 3D cases & notes"
+        pt ? "Escolher fitas na prateleira anos 90 com comentários" : "Browse 90s rental shelves with 3D cases & notes",
+        pt ? "Curator World · Um sábado na Vila da Linha" : "Curator World · Saturday in Vila da Linha"
     };
-    int cell = (C_W - 28) / HOME_DESTINATIONS;
+    int total = 0, x = 14;
+    if (g_world_available) {
+        for (int k = 0; k < row->count; k++) total += typo_measure(TYPE_BADGE, labels[k]);
+    }
     for (int k = 0; k < row->count; k++) {
-        int x = 14 + cell * k, active = focused && column == k;
+        int cell = (C_W - 28) / row->count, active = focused && column == k;
+        if (g_world_available) {
+            cell = typo_measure(TYPE_BADGE, labels[k]) + (C_W - 28 - total) / row->count;
+            if (k == row->count-1) cell = C_W - 14 - x;
+        }
         if (active) fill_rect(g_fb, x, y, cell, 65, P->raised);
         home_draw_sprite(P, k, x + cell / 2 - 16, y + 7, 2);
         TypoRole role = typo_measure(TYPE_ACTION, labels[k]) <= cell - 4 ? TYPE_ACTION : TYPE_BADGE;
@@ -986,6 +1001,7 @@ static void home_draw_destinations(const CuratorPalette *P, const HomeRow *row,
                        active ? P->focus : P->text, role);
         if (active) fill_rect(g_fb, x + 8, y + 62, cell - 16, 3, P->focus);
         hit_add(x, y, cell, 66, HIT_HOME_SHELF_ITEM, ri, k);
+        x += cell;
     }
     if (focused) {
         int tw = typo_measure(TYPE_META, notes[column]);

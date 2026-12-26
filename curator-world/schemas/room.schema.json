@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["key","pt","en","w","h","bounds","indoor","wind","ground","objects"],
+  "$defs": {
+    "id":{"type":"string","pattern":"^[a-z][a-z0-9_]*$"},
+    "coords":{"type":"array","items":{"type":"integer","minimum":0},"minItems":2,"maxItems":2},
+    "area":{"type":"array","items":{"type":"integer","minimum":0},"minItems":4,"maxItems":4},
+    "nodes":{"type":"array","items":{"$ref":"#/$defs/id"},"minItems":1,"maxItems":4}
+  },
+  "properties": {
+    "key":{"$ref":"#/$defs/id"},
+    "pt":{"type":"string","minLength":1},"en":{"type":"string","minLength":1},
+    "w":{"type":"integer","minimum":640,"maximum":1280,"multipleOf":32},
+    "h":{"type":"integer","minimum":480,"maximum":960,"multipleOf":32},
+    "bounds":{"$ref":"#/$defs/area"},
+    "indoor":{"enum":[0,1]},"wind":{"type":"integer","minimum":0,"maximum":255},
+    "ground":{"type":"array","items":{"type":"array","minItems":5,"maxItems":5,"prefixItems":[{"type":"string"}],"items":{"type":"integer","minimum":0}}},
+    "objects":{"type":"array","items":{"type":"object","required":["prop_id","x","y"],"properties":{
+      "prop_id":{"$ref":"#/$defs/id"},"x":{"type":"integer"},"y":{"type":"integer"},
+      "link":{"type":"array","minItems":4,"maxItems":4,"prefixItems":[{"$ref":"#/$defs/id"}],"items":{"type":"integer"}},
+      "interaction":{"type":"object","required":["label","nodes"],"properties":{"label":{"type":"string"},"nodes":{"$ref":"#/$defs/nodes"}}}
+    }}},
+    "doors":{"type":"array","maxItems":16,"items":{"type":"object","required":["area","to","arrival"],"properties":{
+      "area":{"$ref":"#/$defs/area"},"to":{"$ref":"#/$defs/id"},"arrival":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer"}}
+    }}},
+    "near":{"type":"object","additionalProperties":false,"properties":{"N":{"$ref":"#/$defs/id"},"S":{"$ref":"#/$defs/id"},"W":{"$ref":"#/$defs/id"},"E":{"$ref":"#/$defs/id"}}},
+    "lanes":{"type":"array","maxItems":4,"items":{"type":"object","required":["direction","speed","y"],"properties":{"direction":{"enum":["left","right"]},"speed":{"type":"integer","minimum":1,"maximum":12},"y":{"type":"integer"}}}},
+    "spots":{"type":"array","maxItems":40,"items":{"type":"object","required":["x","y","label","nodes"],"properties":{
+      "x":{"type":"integer"},"y":{"type":"integer"},"actor":{"type":"string"},"label":{"type":"string"},
+      "motion":{"enum":["idle","sweep","wave","walk","commute"]},"hours":{"$ref":"#/$defs/coords"},
+      "route":{"type":"array","items":{"$ref":"#/$defs/coords"},"maxItems":6},"nodes":{"$ref":"#/$defs/nodes"}
+    }}}
+  }
+}

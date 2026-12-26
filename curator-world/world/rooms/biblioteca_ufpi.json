@@ -1,0 +1,100 @@
+{
+  "key": "biblioteca_ufpi",
+  "pt": "Biblioteca Central · UFPI",
+  "en": "UFPI Central Library",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_biblioteca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "ufpi",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "prof",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 2,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "prop_id": "carteiras",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 6
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "actor": "tiago",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Monitor de Informática / Lab Tutor",
+      "nodes": [
+        "ufpi_lab"
+      ],
+      "hours": [
+        10,
+        16
+      ]
+    },
+    {
+      "x": 13,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "label": "Arquivo de Teresina / Teresina Archives",
+      "nodes": [
+        "ufpi_arquivo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "socorro": {
+    "rain_stop": true,
+    "invite": {"game": "kart", "visits": 2, "hours": 12, "speaker": "socorro"},
+    "cooldown": 25
+  },
+  "mauro": {
+    "days": [0, 1, 2, 3, 4, 5],
+    "invite": {"game": "megaman", "visits": 2, "hours": 12, "speaker": "npc_mauro"},
+    "cooldown": 25
+  },
+  "juninho": {
+    "invite": {"game":"coop","visits":2,"hours":12,"speaker":"juninho"},
+    "repeat": [
+      "juninho_placar",
+      "gol",
+      "explosao"
+    ],
+    "reunion": "juninho_encontro",
+    "rain": "juninho_chuva",
+    "cooldown": 20
+  },
+  "pedrinho": {
+    "invite": {"game":"bomba","visits":2,"hours":12,"speaker":"pedrinho"},
+    "repeat": [
+      "pedrinho_dupla",
+      "explosao",
+      "gol"
+    ],
+    "cooldown": 30
+  },
+  "lucia": {
+    "invite": {"game":"voo","visits":2,"hours":12,"speaker":"lucia"},
+    "repeat": [
+      "lucia_vento",
+      "piloto",
+      "veloz"
+    ],
+    "rain": "lucia_chuva",
+    "cooldown": 20
+  },
+  "antonio": {
+    "invite": {"game":"fzero","visits":2,"hours":12,"speaker":"antonio"},
+    "repeat": [
+      "veloz",
+      "piloto",
+      "gol"
+    ],
+    "cooldown": 15
+  },
+  "nanda": {
+    "invite": {"game": "mundo", "visits": 2, "hours": 12, "speaker": "nanda"},
+    "reunion": "nanda_rua",
+    "cooldown": 10
+  },
+  "raimundo": {
+    "invite": {"game": "faroeste", "visits": 2, "hours": 12, "speaker": "raimundo"},
+    "cooldown": 30
+  },
+  "fatima": {
+    "invite": {"game": "selva", "visits": 2, "hours": 12, "speaker": "fatima"},
+    "cooldown": 25
+  },
+  "kaua": {
+    "invite": {"game": "luta", "visits": 2, "hours": 12, "speaker": "kaua"},
+    "cooldown": 20
+  },
+  "clara": {
+    "invite": {"game": "espada", "visits": 2, "hours": 12, "speaker": "clara_parada"},
+    "cooldown": 25
+  },
+  "lia": {
+    "aliases": [
+      "lia_cook",
+      "lia_play",
+      "lia_chair",
+      "lia_fora",
+      "lia_cafe",
+      "lia_croche",
+      "lia_planta",
+      "lia_novela",
+      "lia_missa"
+    ]
+  },
+  "fuba": {
+    "aliases": [
+      "fuba_deita"
+    ]
+  }
+}

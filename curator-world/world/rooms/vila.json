@@ -1,0 +1,783 @@
+{
+  "key": "vila",
+  "pt": "Praça da Faveira",
+  "en": "Faveira Square",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "spawn": [
+    29,
+    8,
+    1
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        7,
+        1,
+        13
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        38,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        0,
+        20,
+        1,
+        10
+      ],
+      "to": "q30",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        8,
+        1,
+        10
+      ],
+      "to": "q27",
+      "arrival": [
+        1,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        35,
+        7,
+        4,
+        1
+      ],
+      "to": "av_celso",
+      "arrival": [
+        30,
+        19,
+        1
+      ]
+    },
+    {
+      "area": [
+        19,
+        29,
+        4,
+        1
+      ],
+      "to": "rua_sul",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 362,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 438,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "spots": [
+    {
+      "x": 30,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "actor": "lia_fora",
+      "motion": "sweep",
+      "facing": 0,
+      "route": [],
+      "label": "Vó Lia",
+      "nodes": [
+        "lia_fora",
+        "lia_fora_fita",
+        "lpub",
+        "lpriv"
+      ],
+      "pace": 0,
+      "hours": [
+        6,
+        12
+      ]
+    },
+    {
+      "x": 30,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "actor": "lia_chair",
+      "motion": "wave",
+      "facing": 0,
+      "route": [],
+      "label": "Vó Lia",
+      "nodes": [
+        "lia_cadeira",
+        "lia_cadeira",
+        "lpub",
+        "lpriv"
+      ],
+      "pace": 0,
+      "hours": [
+        18,
+        22
+      ]
+    },
+    {
+      "x": 18,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "nanda",
+      "motion": "walk",
+      "facing": 0,
+      "route": [
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          21,
+          15
+        ]
+      ],
+      "label": "Nanda",
+      "nodes": [
+        "nanda",
+        "nfeira",
+        "nfim",
+        "nfim"
+      ],
+      "pace": 0,
+      "hours": [
+        7,
+        14
+      ]
+    },
+    {
+      "x": 21,
+      "y": 20,
+      "w": 1,
+      "h": 1,
+      "actor": "juninho",
+      "motion": "walk",
+      "facing": 3,
+      "route": [
+        [
+          21,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          21,
+          23
+        ]
+      ],
+      "label": "Juninho",
+      "nodes": [
+        "juninho"
+      ],
+      "pace": 1,
+      "hours": [
+        7,
+        11
+      ]
+    },
+    {
+      "x": 18,
+      "y": 21,
+      "w": 1,
+      "h": 1,
+      "actor": "pedrinho",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          18,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "label": "Pedrinho",
+      "nodes": [
+        "pedrinho"
+      ],
+      "pace": 1,
+      "hours": [
+        7,
+        16
+      ]
+    },
+    {
+      "x": 21,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "lucia",
+      "motion": "walk",
+      "facing": 3,
+      "route": [
+        [
+          21,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          21,
+          16
+        ]
+      ],
+      "label": "Lúcia",
+      "nodes": [
+        "lucia"
+      ],
+      "pace": 1,
+      "hours": [
+        11,
+        21
+      ]
+    },
+    {
+      "x": 6,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "commute",
+      "facing": 0,
+      "route": [
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          32,
+          23
+        ],
+        [
+          32,
+          15
+        ]
+      ],
+      "label": "Dona Socorro",
+      "nodes": [
+        "socorro"
+      ],
+      "pace": 2,
+      "hours": [
+        6,
+        7
+      ]
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "w": 1,
+      "h": 1,
+      "actor": "antonio",
+      "motion": "commute",
+      "facing": 2,
+      "route": [
+        [
+          4,
+          8
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          33,
+          8
+        ]
+      ],
+      "label": "Seu Antônio",
+      "nodes": [
+        "antonio"
+      ],
+      "pace": 2,
+      "hours": [
+        10,
+        14
+      ]
+    },
+    {
+      "x": 16,
+      "y": 22,
+      "w": 1,
+      "h": 1,
+      "actor": "troco",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Troco",
+      "nodes": [
+        "troco"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 8,
+      "y": 15,
+      "w": 5,
+      "h": 2,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Mangueira / Mango Tree",
+      "nodes": [
+        "manga"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 23,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Vitrine / Window",
+      "nodes": [
+        "vazia",
+        "vazia",
+        "publica",
+        "vazia"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 15,
+      "y": 21,
+      "actor": "vendedor_hotdog",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        18,
+        23
+      ],
+      "label": "Zé do Hotdog / Hotdog Vendor",
+      "nodes": [
+        "hotdog_praca"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 17,
+      "actor": "pacoca_dog",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        16
+      ],
+      "label": "Paçoca · Caramelo / Paçoca the Dog",
+      "nodes": [
+        "pacoca_caramelo"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "actor": "echo_plumber",
+      "label": "Eco 1990 · Encanador / 1990 Echo · Plumber",
+      "nodes": [
+        "echo_plumber_90"
+      ]
+    }
+  ],
+  "slip": [
+    2,
+    752,
+    149
+  ],
+  "objects": [
+    {
+      "prop_id": "utility_pole",
+      "x": 17,
+      "y": 9
+    },
+    {
+      "prop_id": "bike",
+      "x": 18,
+      "y": 7,
+      "interaction": {
+        "label": "Bicicleta / Bike",
+        "nodes": [
+          "bike"
+        ]
+      }
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 24,
+      "y": 9,
+      "interaction": {
+        "label": "Corsa 96 / Parked Car",
+        "nodes": [
+          "corsa"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 22
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 18
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 26,
+      "y": 16
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 26,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 6,
+      "y": 6
+    },
+    {
+      "prop_id": "player_house",
+      "x": 12,
+      "y": 6,
+      "link": [
+        "casa",
+        9,
+        25,
+        1
+      ]
+    },
+    {
+      "prop_id": "locadora_building",
+      "x": 18,
+      "y": 6,
+      "link": [
+        "loja",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "grandma_house",
+      "x": 25,
+      "y": 6,
+      "link": [
+        "lia",
+        9,
+        25,
+        1
+      ]
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 23
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 23
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 14,
+      "y": 20,
+      "interaction": {
+        "label": "Cachorro-Quente · Domingo / Sunday Hotdog",
+        "nodes": [
+          "hotdog_praca"
+        ]
+      }
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 9
+    }
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      5
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
+    ],
+    [
+      "cross",
+      6,
+      10,
+      2,
+      5
+    ],
+    [
+      "road",
+      0,
+      24,
+      38,
+      5
+    ],
+    [
+      "cross",
+      6,
+      24,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      24,
+      2,
+      5
+    ],
+    [
+      "plaza",
+      6,
+      15,
+      28,
+      9
+    ],
+    [
+      "garden",
+      8,
+      15,
+      5,
+      2
+    ],
+    [
+      "garden",
+      8,
+      21,
+      5,
+      2
+    ],
+    [
+      "garden",
+      26,
+      15,
+      5,
+      2
+    ],
+    [
+      "garden",
+      26,
+      21,
+      5,
+      2
+    ],
+    [
+      "cross",
+      21,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      34,
+      17,
+      4,
+      3
+    ],
+    [
+      "road",
+      34,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      34,
+      9,
+      4,
+      1
+    ],
+    [
+      "road",
+      19,
+      28,
+      4,
+      2
+    ],
+    [
+      "cross",
+      19,
+      29,
+      4,
+      1
+    ]
+  ],
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "zones": [
+    {
+      "area": [
+        8,
+        15,
+        5,
+        2
+      ],
+      "shelter": true
+    },
+    {
+      "area": [
+        20,
+        7,
+        2,
+        1
+      ],
+      "shelter": true
+    }
+  ]
+}

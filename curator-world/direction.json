@@ -1,0 +1,183 @@
+{
+  "version": 5,
+  "save_edition": "23d6dd4d",
+  "art_direction": "Original Brazilian RPG, summer of 1996 in Parque Piauí, Teresina. Warm hand-placed pixel clusters, plum outlines, teal walls, terracotta, dappled sun from upper left. Expressive silhouettes, clear walkable space. No branded art, famous characters or HUD. Game assets must be legible at 640x480.",
+  "assets": {
+    "rider": {
+      "file": "pedal.png",
+      "type": "sprite",
+      "brief": "Two columns and three rows. Two pedalling poses facing down, then up, then right."
+    },
+    "insert": {
+      "file": "insert.png",
+      "grid": 2,
+      "type": "reel",
+      "brief": "First-person insertion, four frames. One sheet per console in assets/insert, same table and light, prepared by art/inserts.py."
+    },
+    "hero": {
+      "file": "protagonist.png",
+      "type": "sprite",
+      "grid": 4,
+      "source": "Original AI artwork for Curator World",
+      "brief": "Brazilian pardo boy with warm medium tan skin and short wavy chestnut hair, yellow tee, teal cross-body strap, blue shorts and red shoes. Rows down, up, right, unused. Four columns standing, left foot, passing, right foot. Preserve costume and foot line."
+    },
+    "residents": {
+      "file": "actors.png",
+      "type": "sprite",
+      "grid": 4,
+      "source": "Original AI artwork for Curator World",
+      "brief": "Retain the hero rows as reference. Last row must be Nanda with red bows, Dito with glasses and apron, Lia in purple and sleeping tan dog Troco."
+    },
+    "portraits": {
+      "file": "portraits.png",
+      "type": "portrait",
+      "grid": 2,
+      "source": "Original AI artwork for Curator World",
+      "brief": "Four expressive head and shoulder portraits facing slightly right. In reading order Nanda red bows, Dito moustache and glasses, Lia in a violet dress, golden sleepy dog Troco."
+    }
+  },
+  "hero": {
+    "sheet": "hero",
+    "cells": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "offsets": {"3": -1, "5": -1, "7": -1, "9": 1, "10": 1, "11": 1},
+    "height": 62
+  },
+  "clock": {
+    "start": "15:00",
+    "ticks_per_minute": 30,
+    "keys": [
+      [
+        "00:00",
+        36,
+        47,
+        70,
+        100
+      ],
+      [
+        "05:00",
+        36,
+        47,
+        70,
+        100
+      ],
+      [
+        "06:30",
+        106,
+        78,
+        72,
+        25
+      ],
+      [
+        "08:00",
+        100,
+        100,
+        100,
+        0
+      ],
+      [
+        "16:00",
+        100,
+        100,
+        100,
+        0
+      ],
+      [
+        "18:00",
+        112,
+        73,
+        58,
+        20
+      ],
+      [
+        "19:30",
+        54,
+        53,
+        80,
+        90
+      ],
+      [
+        "21:00",
+        36,
+        47,
+        70,
+        100
+      ]
+    ]
+  },
+  "journal": [
+    [
+      [
+        "Missão 1 · Mortal Kombat no CSU",
+        "Mission 1 · Mortal Kombat at CSU"
+      ],
+      [
+        "Vá até a Praça do CSU encontrar o Téo — ele acabou de pegar o cartucho de Mortal Kombat! Siga pelas ruas a leste ou pegue o ônibus 706.",
+        "Head to CSU Square to meet your friend Téo — he just scored Mortal Kombat! Follow the east roads or ride Bus 706."
+      ]
+    ],
+    [
+      [
+        "Sábado na Vila",
+        "Saturday in the village"
+      ],
+      [
+        "Leve a fita e a ficha até a casa da vó Lia, à direita da locadora. Escute a história dela.",
+        "Take the game and slip to Lia’s house, right of the store. Listen to her story."
+      ]
+    ],
+    [
+      [
+        "Sábado na Vila",
+        "Saturday in the village"
+      ],
+      [
+        "A ficha da vó Lia ficou na vitrine da locadora. Passe por lá pra ver quem mais assinou.",
+        "Lia’s slip is in the shop window. See who else signed it."
+      ]
+    ],
+    [
+      [
+        "Sábado na Vila",
+        "Saturday in the village"
+      ],
+      [
+        "A ficha da vó Lia ficou no mural do seu quarto, na casa à esquerda da locadora.",
+        "Lia’s slip is on your bedroom board in the house to the left of the store."
+      ]
+    ]
+  ],
+  "insert": {
+    "sheet": "insert",
+    "holds": [
+      18,
+      18,
+      17,
+      25
+    ],
+    "reels": {
+      "snes": "insert.png",
+      "sega": "insert/sega.png",
+      "gba": "insert/gba.png",
+      "gb": "insert/gb.png",
+      "sms": "insert/sms.png",
+      "gg": "insert/gg.png",
+      "nes": "insert/nes.png",
+      "32x": "insert/32x.png",
+      "ngpc": "insert/ngpc.png",
+      "ports": "insert/ports.png"
+    }
+  }
+}

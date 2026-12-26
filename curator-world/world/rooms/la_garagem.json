@@ -1,0 +1,382 @@
+{
+  "key": "la_garagem",
+  "pt": "Los Angeles · Rua das garagens",
+  "en": "Los Angeles · Garage lane",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "california",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      6,
+      12,
+      34,
+      5
+    ],
+    [
+      "road",
+      6,
+      16,
+      4,
+      8
+    ],
+    [
+      "road",
+      6,
+      23,
+      28,
+      5
+    ],
+    [
+      "road",
+      30,
+      16,
+      4,
+      14
+    ],
+    [
+      "cross",
+      14,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      35,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      30,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      12,
+      23,
+      2,
+      5
+    ],
+    [
+      "cross",
+      30,
+      28,
+      4,
+      1
+    ],
+    [
+      "grass",
+      0,
+      9,
+      40,
+      2
+    ],
+    [
+      "laje",
+      3,
+      9,
+      3,
+      2
+    ],
+    [
+      "laje",
+      9,
+      9,
+      5,
+      2
+    ],
+    [
+      "laje",
+      17,
+      9,
+      3,
+      2
+    ],
+    [
+      "laje",
+      26,
+      9,
+      3,
+      2
+    ],
+    [
+      "laje",
+      32,
+      9,
+      3,
+      2
+    ],
+    [
+      "grass",
+      0,
+      12,
+      5,
+      17
+    ],
+    [
+      "grass",
+      24,
+      18,
+      5,
+      4
+    ],
+    [
+      "grass",
+      35,
+      18,
+      5,
+      12
+    ],
+    [
+      "lajeado",
+      35,
+      21,
+      5,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "la_oeste",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        29,
+        29,
+        6,
+        1
+      ],
+      "to": "california_pier",
+      "arrival": [
+        29,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_d",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_garage",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "garage_valley",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 16,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_g",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_d",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_g",
+      "x": 11,
+      "y": 21
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 18,
+      "y": 21
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 22,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 37,
+      "y": 11
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 10,
+      "y": 22
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 24,
+      "y": 22
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 4,
+      "y": 16
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 4,
+      "y": 26
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 35,
+      "y": 20
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 35,
+      "y": 27
+    },
+    {
+      "prop_id": "palm",
+      "x": 3,
+      "y": 14
+    },
+    {
+      "prop_id": "palm",
+      "x": 2,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 2,
+      "y": 27
+    },
+    {
+      "prop_id": "palm",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "palm",
+      "x": 36,
+      "y": 18
+    },
+    {
+      "prop_id": "palm",
+      "x": 36,
+      "y": 27
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 31,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 4,
+      "y": 20
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 36,
+      "y": 24
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 17
+    },
+    {
+      "prop_id": "pickup",
+      "x": 24,
+      "y": 11
+    },
+    {
+      "prop_id": "bike",
+      "x": 1,
+      "y": 22
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 26,
+      "y": 20
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 34,
+      "y": 17
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [],
+  "region": "us"
+}

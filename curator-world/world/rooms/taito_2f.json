@@ -1,0 +1,90 @@
+{
+  "key": "taito_2f",
+  "pt": "Taito · 2F",
+  "en": "Taito · 2F",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_taito_2f",
+      "x": 15,
+      "y": 8,
+      "label": "Saki",
+      "nodes": [
+        "taito_2f_caso",
+        "taito_2f_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 18,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "taito_2f_pista"
+      ]
+    }
+  ],
+  "region": "jp",
+  "arcade": [
+    "snes_r_type_iii",
+    "snes_raiden_trad",
+    "sega_truxton",
+    "nes_1943_the_battle_of_midway",
+    "sega_mercs",
+    "nes_commando",
+    "nes_legendary_wings",
+    "nes_section_z",
+    "sega_forgotten_worlds",
+    "sega_strider",
+    "sega_ghouls_n_ghosts",
+    "nes_toki",
+    "nes_snow_brothers",
+    "SMS_shinobi",
+    "sega_rolling_thunder_2",
+    "sega_eswat_city_under_siege",
+    "snes_alien_vs_predator",
+    "snes_captain_commando",
+    "snes_knights_of_the_round"
+  ]
+}

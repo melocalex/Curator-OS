@@ -1,0 +1,43 @@
+{
+  "slot": 4,
+  "pt": "Um ingresso, dois torcedores",
+  "en": "One ticket, two fans",
+  "reais": 8,
+  "friend": ["nilza_bar", 12],
+  "steps": [
+    {
+      "room": "bar_estadio", "at": "nilza_bar",
+      "hint": {"pt": "Fale com Dona Nilza na lanchonete do Albertão.", "en": "Talk to Dona Nilza at the Albertão snack bar."},
+      "say": [
+        [null, "Um freguês viajou e deixou o ingresso dele. River contra Flamengo do Piauí, no fim de semana, lado da sombra. Eu não posso fechar o bar.",
+               "A customer left town and gave me his ticket. River versus Flamengo do Piauí this weekend, on the shady side. I can't close the bar."],
+        [null, "O Zé Bola conhece esse estádio só pelo lado de fora do muro. E o Nonato barbeiro não entra desde que o irmão morreu. É um ingresso só. Tu escolhe.",
+               "Zé Bola only knows this stadium from outside the wall. And Nonato the barber hasn't gone in since his brother died. There's one ticket. You choose."]
+      ]
+    },
+    {
+      "room": "quadra_escola", "at": "ze_bola", "or": {"room": "av_dom_severino", "at": "barbeiro_nonato"},
+      "hint": {"pt": "Dê o ingresso ao Zé Bola na quadra ou ao Nonato.", "en": "Give the ticket to Zé Bola at the court or to Nonato."},
+      "say": [[null, "Pra mim? Lá dentro? Eu sei o som de cada gol pelo lado de fora do muro. Agora eu vou ver a cara deles!",
+                     "For me? Inside? I know what every goal sounds like from the other side of the wall. Now I'll get to see their faces!"]],
+      "otherwise": [[null, "Faz doze anos. A gente sentava no mesmo degrau e ele xingava o juiz por nós dois. Vou levar o radinho dele.",
+                           "It's been twelve years. We sat on the same step and he yelled at the referee for both of us. I'll bring his little radio."]]
+    },
+    {
+      "room": "albertao", "hours": [15, 19], "needs": ["weekend"], "fork": 2,
+      "hint": {"pt": "Vá ao Albertão no fim de semana, à tarde.", "en": "Go to the Albertão on a weekend afternoon."},
+      "say": [["Albertão · Dia de jogo / Albertão · Match day", "Gol do River. Zé Bola não pula. Fica parado olhando a rede balançar, como quem confere se é verdade. Depois grita mais alto que a charanga.",
+               "River scores. Zé Bola doesn't jump. He stands there watching the net move, checking that it's real. Then he yells louder than the band."]],
+      "otherwise": [["Albertão · Dia de jogo / Albertão · Match day", "Gol do River. Nonato encosta o radinho no degrau vazio do lado e aumenta o volume. Depois levanta e xinga o juiz duas vezes. Uma é pelo irmão.",
+                     "River scores. Nonato sets the little radio on the empty step beside him and turns it up. Then he stands and yells at the referee twice. One is for his brother."]]
+    },
+    {
+      "room": "bar_estadio", "at": "nilza_bar", "fork": 2,
+      "hint": {"pt": "Volte ao bar da Dona Nilza.", "en": "Go back to Dona Nilza's bar."},
+      "say": [[null, "O menino passou aqui sem voz nenhuma. Pediu guaraná por mímica e contou o gol todinho com a mão. Toma, é teu. Esse ingresso se pagou.",
+                     "The boy came by with no voice left. He ordered a guaraná in mime and acted out the whole goal with his hands. Here, this is yours. That ticket paid for itself."]],
+      "otherwise": [[null, "O Nonato sentou no balcão e cortou o cabelo de três fregueses de graça. Disse que volta no outro domingo. Já deixou pago. Dois lugares.",
+                           "Nonato sat at the counter and gave three customers free haircuts. He says he's coming next Sunday. He already paid. For two seats."]]
+    }
+  ]
+}

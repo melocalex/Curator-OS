@@ -1,0 +1,322 @@
+{
+  "key": "teatro_4_setembro",
+  "pt": "Praça Pedro II · Theatro 4 Set.",
+  "en": "Pedro II Sq · 4 de Setembro",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      5
+    ],
+    [
+      "road",
+      2,
+      14,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
+    ],
+    [
+      "cross",
+      7,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      10,
+      2,
+      5
+    ],
+    [
+      "pedra",
+      6,
+      15,
+      28,
+      9
+    ],
+    [
+      "garden",
+      7,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      7,
+      21,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      21,
+      6,
+      2
+    ],
+    [
+      "road",
+      2,
+      24,
+      36,
+      3
+    ],
+    [
+      "cross",
+      7,
+      24,
+      2,
+      3
+    ],
+    [
+      "cross",
+      31,
+      24,
+      2,
+      3
+    ],
+    [
+      "road",
+      19,
+      26,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      27,
+      4,
+      1
+    ],
+    [
+      "cross",
+      2,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      18,
+      4,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        29,
+        6,
+        1
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        33,
+        8,
+        0
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        11
+      ],
+      "to": "catedral_dores",
+      "arrival": [
+        38,
+        10,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        7,
+        1,
+        11
+      ],
+      "to": "clube_diarios",
+      "arrival": [
+        1,
+        10,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 362,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 438,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "theatro_4_setembro",
+      "x": 14,
+      "y": 6,
+      "link": [
+        "cafe_teatro",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "varanda",
+      "x": 26,
+      "y": 6
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 33,
+      "y": 6
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 9
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Pedro II · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_pedro2"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "key": "mercado",
+  "pt": "Mercado do Parque Piauí",
+  "en": "Parque Piauí Market",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "effects": {
+    "rain": {
+      "hours": [
+        9,
+        10
+      ],
+      "strength": 1
+    }
+  },
+  "doors": [
+    {
+      "area": [
+        39,
+        21,
+        1,
+        9
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        1,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        21,
+        1,
+        9
+      ],
+      "to": "av_wall_ferraz",
+      "arrival": [
+        38,
+        20,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 810,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 886,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "spots": [
+    {
+      "x": 16,
+      "y": 16,
+      "w": 1,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "walk",
+      "facing": 0,
+      "route": [
+        [
+          16,
+          16
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          16,
+          22
+        ]
+      ],
+      "label": "Dona Socorro",
+      "nodes": [
+        "socorro"
+      ],
+      "pace": 2,
+      "hours": [
+        9,
+        10
+      ]
+    },
+    {
+      "x": 22,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "antonio",
+      "motion": "commute",
+      "facing": 3,
+      "route": [
+        [
+          34,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          6,
+          16
+        ]
+      ],
+      "label": "Seu Antônio",
+      "nodes": [
+        "antonio"
+      ],
+      "pace": 2,
+      "hours": [
+        18,
+        23
+      ]
+    },
+    {
+      "x": 18,
+      "y": 20,
+      "w": 1,
+      "h": 1,
+      "actor": "juninho",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          17,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          17,
+          22
+        ]
+      ],
+      "label": "Juninho",
+      "nodes": [
+        "juninho"
+      ],
+      "pace": 1,
+      "hours": [
+        11,
+        15
+      ]
+    },
+    {
+      "x": 2,
+      "y": 19,
+      "w": 11,
+      "h": 2,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Feira de Frutas / Fruit Stalls",
+      "nodes": [
+        "feira_frutas"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 26,
+      "y": 19,
+      "w": 11,
+      "h": 2,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Verduras & Tecidos / Greens & Cloth",
+      "nodes": [
+        "feira_barro"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 16,
+      "y": 19,
+      "actor": "beto_fitas",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        20
+      ],
+      "label": "Beto das Fitas · Domingo / Beto · Bootleg Carts",
+      "nodes": [
+        "banca_pirata_beto"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "mango_tree",
+      "x": 2,
+      "y": 15
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 32,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 37,
+      "y": 19
+    },
+    {
+      "prop_id": "lanches",
+      "x": 0,
+      "y": 11
+    },
+    {
+      "prop_id": "drogaria",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "prop_id": "hall",
+      "x": 17,
+      "y": 11,
+      "link": [
+        "mercado_in",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "acougue",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "moto",
+      "x": 15,
+      "y": 14
+    },
+    {
+      "prop_id": "cargueira",
+      "x": 29,
+      "y": 13
+    },
+    {
+      "prop_id": "oferta",
+      "x": 25,
+      "y": 12
+    },
+    {
+      "prop_id": "azul_feira",
+      "x": 2,
+      "y": 20
+    },
+    {
+      "prop_id": "frutas",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "sol_feira",
+      "x": 26,
+      "y": 20
+    },
+    {
+      "prop_id": "tecidos",
+      "x": 32,
+      "y": 20
+    },
+    {
+      "prop_id": "graos",
+      "x": 23,
+      "y": 19
+    },
+    {
+      "prop_id": "caixas",
+      "x": 29,
+      "y": 21
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 15,
+      "y": 21,
+      "interaction": {
+        "label": "Banca de Fitas · Domingo / Sunday Bootleg Carts",
+        "nodes": [
+          "banca_pirata_beto"
+        ]
+      }
+    },
+    {
+      "prop_id": "uno",
+      "x": 26,
+      "y": 29
+    },
+    {
+      "prop_id": "uno",
+      "x": 16,
+      "y": 29
+    },
+    {
+      "prop_id": "uno",
+      "x": 15,
+      "y": 23
+    }
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      8
+    ],
+    [
+      "terra",
+      17,
+      11,
+      12,
+      2
+    ],
+    [
+      "road",
+      0,
+      24,
+      40,
+      5
+    ],
+    [
+      "cross",
+      6,
+      24,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      24,
+      2,
+      5
+    ],
+    [
+      "garden",
+      2,
+      14,
+      5,
+      2
+    ],
+    [
+      "garden",
+      32,
+      14,
+      5,
+      2
+    ]
+  ],
+  "bounds": [
+    0,
+    12,
+    40,
+    18
+  ],
+  "zones": [
+    {
+      "area": [
+        16,
+        16,
+        1,
+        1
+      ],
+      "shelter": true
+    },
+    {
+      "area": [
+        14,
+        12,
+        7,
+        3
+      ],
+      "no_bike": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "key": "west_hall",
+  "pt": "E3 · Pavilhão Oeste",
+  "en": "E3 · West Hall",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "la_oeste",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_west_hall",
+      "x": 15,
+      "y": 10,
+      "label": "Ana",
+      "nodes": [
+        "west_hall_caso",
+        "west_hall_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "west_hall_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_f_zero",
+    "snes_super_mario_kart",
+    "snes_donkey_kong_country_2",
+    "snes_super_punch_out",
+    "snes_yoshis_island",
+    "snes_zelda_alttp",
+    "snes_star_fox",
+    "snes_mega_man_x",
+    "snes_super_metroid",
+    "gb_zelda_links_awakening",
+    "snes_killer_instinct",
+    "snes_chrono_trigger",
+    "snes_pilotwings",
+    "snes_kirby_super_star",
+    "gb_tetris"
+  ]
+}

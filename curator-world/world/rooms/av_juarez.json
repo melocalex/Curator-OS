@@ -1,0 +1,393 @@
+{
+  "key": "av_juarez",
+  "pt": "Av. Juarez Távora",
+  "en": "Juarez Távora Ave",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "doors": [
+    {
+      "area": [
+        39,
+        11,
+        1,
+        13
+      ],
+      "to": "vila",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        11,
+        1,
+        9
+      ],
+      "to": "mercado",
+      "arrival": [
+        38,
+        21,
+        3
+      ]
+    },
+    {
+      "area": [
+        33,
+        10,
+        6,
+        1
+      ],
+      "to": "av_celso",
+      "arrival": [
+        6,
+        19,
+        1
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 490,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 566,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "commute",
+      "facing": 2,
+      "route": [
+        [
+          4,
+          12
+        ],
+        [
+          24,
+          12
+        ],
+        [
+          35,
+          12
+        ]
+      ],
+      "label": "Dona Socorro",
+      "nodes": [
+        "socorro"
+      ],
+      "pace": 2,
+      "hours": [
+        7,
+        8
+      ]
+    },
+    {
+      "x": 32,
+      "y": 20,
+      "w": 1,
+      "h": 1,
+      "actor": "antonio",
+      "motion": "commute",
+      "facing": 3,
+      "route": [
+        [
+          34,
+          20
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          5,
+          20
+        ]
+      ],
+      "label": "Seu Antônio",
+      "nodes": [
+        "antonio"
+      ],
+      "pace": 2,
+      "hours": [
+        14,
+        18
+      ]
+    },
+    {
+      "x": 15,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "nanda",
+      "motion": "walk",
+      "facing": 0,
+      "route": [
+        [
+          14,
+          12
+        ],
+        [
+          23,
+          12
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          14,
+          20
+        ]
+      ],
+      "label": "Nanda",
+      "nodes": [
+        "nanda",
+        "nfeira",
+        "nfim",
+        "nfim"
+      ],
+      "pace": 0,
+      "hours": [
+        14,
+        20
+      ]
+    },
+    {
+      "x": 20,
+      "y": 10,
+      "actor": "echo_speedster",
+      "label": "Eco 1991 · Ouriço Veloz / 1991 Echo · Speedster",
+      "nodes": [
+        "echo_speedster_91"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "padaria",
+      "x": 0,
+      "y": 9,
+      "link": [
+        "padaria",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "farmacia",
+      "x": 9,
+      "y": 9,
+      "link": [
+        "farmacia",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "eletronica",
+      "x": 15,
+      "y": 9,
+      "link": [
+        "eletronica",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "comercial",
+      "x": 20,
+      "y": 9,
+      "link": [
+        "comercial",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 14,
+      "y": 23,
+      "link": [
+        "banca",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 9,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 16,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 23
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 24
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 23
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 24
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 14,
+      "y": 13
+    },
+    {
+      "prop_id": "bike",
+      "x": 21,
+      "y": 10
+    },
+    {
+      "prop_id": "banana",
+      "x": 20,
+      "y": 23
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 19
+    }
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      8
+    ],
+    [
+      "terra",
+      1,
+      9,
+      33,
+      2
+    ],
+    [
+      "road",
+      0,
+      14,
+      40,
+      5
+    ],
+    [
+      "cross",
+      6,
+      14,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      14,
+      2,
+      5
+    ],
+    [
+      "garden",
+      8,
+      22,
+      5,
+      2
+    ],
+    [
+      "garden",
+      27,
+      22,
+      5,
+      2
+    ],
+    [
+      "road",
+      34,
+      8,
+      4,
+      7
+    ],
+    [
+      "cross",
+      19,
+      14,
+      2,
+      5
+    ],
+    [
+      "cross",
+      34,
+      12,
+      4,
+      1
+    ]
+  ],
+  "bounds": [
+    0,
+    10,
+    40,
+    17
+  ]
+}

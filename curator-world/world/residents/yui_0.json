@@ -1,0 +1,33 @@
+{
+  "actor": "yui",
+  "label": "Yui",
+  "room": "tokyo_press",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "A revista só me deu meia página. Fiz o mapa do castelo no verso do anúncio.",
+  "en": "The magazine gave me half a page. I drew the castle map on the back of the ad.",
+  "game": "castelo",
+  "profile": {
+    "style": "explorer",
+    "contact": "decoy_tokyo_mix"
+  }
+}

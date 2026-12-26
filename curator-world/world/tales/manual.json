@@ -1,0 +1,42 @@
+{
+  "slot": 11,
+  "pt": "A fita sem manual",
+  "en": "The tape with no manual",
+  "reais": 12,
+  "letters": 6,
+  "friend": ["zeca", 12],
+  "steps": [
+    {
+      "room": "fliperama", "at": "zeca",
+      "hint": {"pt": "Fale com o Zeca no fliperama, depois das 15h.", "en": "Talk to Zeca at the arcade after 3 PM."},
+      "say": [
+        [null, "Achei esta fita japonesa no Troca-Troca. Ninguém lê nada, então a gente inventou as regras. Vermelho é vida, azul é azar e quem aperta Select paga o pastel.",
+               "I found this Japanese tape at Troca-Troca. Nobody can read it, so we made up the rules. Red is life, blue is bad luck and whoever presses Select buys the pastéis."],
+        [null, "Me disseram que tu vai praquelas bandas. Descobre se a gente tá certo? Já perdi onze pastéis nessa brincadeira.",
+               "They say you get over there sometimes. Find out if we're right? This has cost me eleven pastéis so far."]
+      ]
+    },
+    {
+      "room": "akihabara_loja", "at": "mori_akiba",
+      "hint": {"pt": "Mostre a fita ao Sr. Mori, em Akihabara.", "en": "Show the tape to Mr. Mori in Akihabara."},
+      "say": [
+        [null, "Ah, esta. Vendemos quatro. Três voltaram. Vermelho é veneno. Azul é vida. Select não faz nada, nunca fez.",
+               "Ah, this one. We sold four. Three came back. Red is poison. Blue is life. Select does nothing. It never did."],
+        [null, "Mas quem jogou bebendo veneno e chegou até a fase nove é melhor que eu. Aqui está o último manual. Ou prefere que eu fique com as regras de vocês?",
+               "But anyone who drank poison all the way to stage nine is better than I am. Here is the last manual. Or shall I keep your rules instead?"]
+      ],
+      "answers": [
+        {"pt": "Levo o manual", "en": "I'll take the manual"},
+        {"pt": "Fica com as nossas regras", "en": "Keep our rules"}
+      ]
+    },
+    {
+      "room": "fliperama", "at": "zeca", "fork": 2, "game": "luta",
+      "hint": {"pt": "Conte ao Zeca o que o Sr. Mori disse.", "en": "Tell Zeca what Mr. Mori said."},
+      "say": [[null, "Vermelho é VENENO? A gente passou dois meses se matando e comemorando! O manual vai pra parede. Mas o Select continua valendo pastel, que lei é lei.",
+                     "Red is POISON? We spent two months killing ourselves and cheering! The manual goes on the wall. But Select still costs a pastel. The law is the law."]],
+      "otherwise": [[null, "Ele quer as NOSSAS regras? No Japão? Escreve aí direitinho. Regra um, quem aperta Select paga o pastel. Desenha um pastel, que lá não tem.",
+                           "He wants OUR rules? In Japan? Write this down properly. Rule one, whoever presses Select buys the pastel. Draw one, they don't have them over there."]]
+    }
+  ]
+}

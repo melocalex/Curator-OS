@@ -1,0 +1,184 @@
+{
+  "key": "estacao_ferroviaria",
+  "pt": "Av. Miguel Rosa · Estação Ferroviária",
+  "en": "Miguel Rosa Ave · Railway Station",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      12,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "estacao_ferroviaria",
+      "x": 13,
+      "y": 8,
+      "link": [
+        "plataforma_trem",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "comercial",
+      "x": 13,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 18,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "picarra",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Relógio da Estação / Station Clock",
+      "nodes": [
+        "estacao_relogio"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 11,
+      "actor": "carteiro_valdir",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        14,
+        19
+      ],
+      "label": "Carteiro Valdir · Correios / Mailman Valdir",
+      "nodes": [
+        "carteiro_valdir_estacao"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

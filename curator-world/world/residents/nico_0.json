@@ -1,0 +1,33 @@
+{
+  "actor": "nico",
+  "label": "Nico",
+  "room": "dev_seattle",
+  "x": 9,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      9,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "Cronometrei a volta num relógio de cozinha. Quando ele tocou, todo mundo achou que a pizza chegou.",
+  "en": "I timed the lap with a kitchen timer. When it rang everyone thought the pizza was here.",
+  "game": "fzero",
+  "profile": {
+    "style": "racer",
+    "contact": "decoy_night_build"
+  }
+}

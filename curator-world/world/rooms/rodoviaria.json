@@ -1,0 +1,259 @@
+{
+  "key": "rodoviaria",
+  "pt": "Rodoviária de Teresina · BR-343",
+  "en": "Teresina Bus Station · BR-343",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      10,
+      8,
+      12,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      20,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      13,
+      2,
+      5
+    ],
+    [
+      "beco",
+      24,
+      6,
+      10,
+      1
+    ],
+    [
+      "garden",
+      23,
+      6,
+      12,
+      2
+    ],
+    [
+      "estacionamento",
+      23,
+      9,
+      12,
+      4
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "lourival_parente",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "dirceu",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "lanches",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "rodoviaria_teresina",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "pickup",
+      "x": 11,
+      "y": 18
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 18,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 19
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 36,
+      "y": 18
+    },
+    {
+      "prop_id": "carro_onibus_l",
+      "x": 23,
+      "y": 10
+    },
+    {
+      "prop_id": "carro_onibus_l",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "palm",
+      "x": 25,
+      "y": 7
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 28,
+      "y": 7
+    },
+    {
+      "prop_id": "palm",
+      "x": 33,
+      "y": 7
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Rodoviária de Teresina · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_rodoviaria"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "actor": "motorista_706_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        15,
+        23
+      ],
+      "label": "Motorista Jorge · Terminal / Driver Jorge",
+      "nodes": [
+        "motorista_706_fala"
+      ]
+    }
+  ]
+}

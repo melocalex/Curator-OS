@@ -1,0 +1,86 @@
+{
+  "key": "venda",
+  "pt": "Mercearia",
+  "en": "Corner Store",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_venda_fundos",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        10,
+        26,
+        3,
+        1
+      ],
+      "to": "q27",
+      "arrival": [
+        21,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 18,
+      "y": 22,
+      "interaction": {
+        "label": "Mercearia / Corner Store",
+        "nodes": [
+          "q27"
+        ]
+      }
+    },
+    {
+      "prop_id": "frente_armazem_mesa",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "frente_armazem_balcao",
+      "x": 16,
+      "y": 17
+    }
+  ],
+  "spots": [
+    {
+      "label": "Guaraná & Fichas / Arcade",
+      "x": 12,
+      "y": 15,
+      "w": 1,
+      "h": 6,
+      "nodes": [
+        "venda_fliper"
+      ]
+    },
+    {
+      "label": "Dica de jogo / Game tip",
+      "x": 19,
+      "y": 13,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "explosao"
+      ]
+    }
+  ]
+}

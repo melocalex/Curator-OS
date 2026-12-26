@@ -1,0 +1,123 @@
+{
+  "key": "kyoto_trem",
+  "pt": "Estação de Kyoto",
+  "en": "Kyoto Station",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_kyoto_trem",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "kyoto_cartas",
+      "arrival": [
+        26,
+        9,
+        0
+      ]
+    },
+    {
+      "area": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "to": "tokyo_lock",
+      "arrival": [
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "area": [
+        13,
+        5,
+        1,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        30,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "jp_bebidas",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 11,
+      "y": 6
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 4,
+      "y": 6
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 10
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 13
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_kyoto_trem",
+      "x": 15,
+      "y": 10,
+      "label": "Aki",
+      "nodes": [
+        "kyoto_trem_caso",
+        "kyoto_trem_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "kyoto_trem_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

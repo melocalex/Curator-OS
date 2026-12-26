@@ -1,0 +1,141 @@
+{
+  "key": "banca",
+  "pt": "Banca Ponto & Vírgula",
+  "en": "Ponto & Vírgula Newsstand",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "av_juarez",
+      "arrival": [
+        15,
+        24,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "actor": "raimundo",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Seu Raimundo",
+      "nodes": [
+        "raimundo"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Rádio / Radio",
+      "nodes": [
+        "radio"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Revistas / Magazines",
+      "nodes": [
+        "dica"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 13,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Seção de Cartas / Letters",
+      "nodes": [
+        "carta"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "banca_desk_radio",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "rack",
+      "x": 15,
+      "y": 10
+    },
+    {
+      "prop_id": "fan_table",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
+    }
+  ],
+  "ground": [
+    [
+      "floor_banca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "key": "tokyo_lock",
+  "pt": "Guarda-volumes",
+  "en": "Station Lockers",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_tokyo_lock",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "center_gai",
+      "arrival": [
+        23,
+        9,
+        0
+      ]
+    },
+    {
+      "area": [
+        6,
+        5,
+        1,
+        1
+      ],
+      "to": "kyoto_trem",
+      "arrival": [
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "area": [
+        13,
+        5,
+        1,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        29,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "jp_bebidas",
+      "x": 11,
+      "y": 6
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 4,
+      "y": 6
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 13
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_tokyo_lock",
+      "x": 4,
+      "y": 9,
+      "label": "Tomo",
+      "nodes": [
+        "tokyo_lock_caso",
+        "tokyo_lock_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 5,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "tokyo_lock_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

@@ -1,0 +1,104 @@
+{
+  "key": "loja",
+  "pt": "Locadora Rebobina",
+  "en": "Rebobina Rentals",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "doors": [
+    {
+      "area": [
+        7,
+        14,
+        6,
+        1
+      ],
+      "to": "vila",
+      "arrival": [
+        21,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "actor": "dito",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Dito",
+      "nodes": [
+        "menu_dito",
+        "menu_lembra",
+        "menu_dfim",
+        "menu_dfim"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "label": "Corredor SNES · Lançamentos / SNES New Releases",
+      "nodes": [
+        "rent_desk"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "locadora_balcao_96",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "tv_gb",
+      "x": 2,
+      "y": 12,
+      "interaction": {
+        "label": "Game Boy de 1989 / 1989 Game Boy",
+        "nodes": [
+          "chronicle_gb_89"
+        ]
+      }
+    },
+    {
+      "prop_id": "locadora_gondola_96",
+      "x": 14,
+      "y": 11,
+      "interaction": {
+        "label": "Corredor Mega Drive & Clássicos / Classics Aisle",
+        "nodes": [
+          "rent_desk"
+        ]
+      }
+    }
+  ],
+  "ground": [
+    [
+      "floor_loja",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "bounds": [
+    2,
+    6,
+    16,
+    8
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "actor": "bira",
+  "label": "Bira",
+  "room": "csu_liga",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "No CSU a gente sorteia os times. Quem perde narra a próxima partida. Já treinei até o grito de gol.",
+  "en": "At CSU we draw teams. The loser calls the next match. I even practiced my goal shout.",
+  "game": "futebol",
+  "profile": {
+    "style": "racer",
+    "contact": "teo_mk"
+  }
+}

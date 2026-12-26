@@ -1,0 +1,273 @@
+{
+  "key": "electric_sul",
+  "pt": "Electric Town Sul",
+  "en": "Electric Town South",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "tokyo",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "akihabara",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "akihabara",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "jp_electric_norte",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "electric_norte",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_radio_kaikan",
+      "x": 7,
+      "y": 8,
+      "link": [
+        "radio_kaikan",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_pecas_akiba",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "pecas_akiba",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_potato_2f",
+      "x": 21,
+      "y": 8,
+      "link": [
+        "potato_2f",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_konbini",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 27,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 34,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 20,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 20,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 10,
+      "y": 20
+    },
+    {
+      "prop_id": "jp_guarda_chuvas",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 36,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 8,
+      "y": 18
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_electric_sul",
+      "x": 24,
+      "y": 10,
+      "label": "Haru",
+      "nodes": [
+        "electric_sul_caso",
+        "electric_sul_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 14,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "electric_sul_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

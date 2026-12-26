@@ -1,0 +1,87 @@
+{
+  "key": "armazem",
+  "pt": "Armazém Paraíba",
+  "en": "Armazém Paraíba Store",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_armazem",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "av_walfrido",
+      "arrival": [
+        16,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "loja_counter",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Crediário & TVs / Electronics Desk",
+        "nodes": [
+          "armazem_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_stand_lia",
+      "x": 2,
+      "y": 12,
+      "interaction": {
+        "label": "TV em Demonstração / Demo TV",
+        "nodes": [
+          "armazem_tv"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_32x",
+      "x": 13,
+      "y": 12,
+      "interaction": {
+        "label": "Sega 32X",
+        "nodes": [
+          "armazem_32x"
+        ]
+      }
+    },
+    {
+      "prop_id": "sofa",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "prop_id": "oferta",
+      "x": 13,
+      "y": 7
+    }
+  ],
+  "spots": []
+}

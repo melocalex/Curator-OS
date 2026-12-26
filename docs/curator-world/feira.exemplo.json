@@ -1,0 +1,81 @@
+{
+  "status": "design_example_only",
+  "format": "world.authoring.proposal.1",
+  "id": "br.vila.feira.domingo",
+  "imports": {
+    "map": "br.vila.rua",
+    "actors": ["br.vila.lia", "br.vila.gil", "br.vila.sueli", "br.vila.vera", "br.vila.joca"],
+    "art": ["br.vila.banca.fruta", "br.vila.banca.revista", "br.vila.banca.retrato", "br.vila.carrinho"]
+  },
+  "active": {"weekday": "sunday", "period": "morning"},
+  "area": {"map": "br.vila.rua", "center": [23, 28], "clear_path_x": [22, 23, 24]},
+  "stalls": [
+    {"id": "br.vila.feira.fruta", "at": [20, 26], "actor": "br.vila.gil", "art": "br.vila.banca.fruta"},
+    {"id": "br.vila.feira.revista", "at": [26, 26], "actor": "br.vila.sueli", "art": "br.vila.banca.revista"},
+    {"id": "br.vila.feira.retrato", "at": [20, 30], "actor": "br.vila.vera", "art": "br.vila.banca.retrato"},
+    {"id": "br.vila.feira.lanche", "at": [26, 30], "actor": "br.vila.joca", "art": "br.vila.carrinho"}
+  ],
+  "visit": {"actor": "br.vila.lia", "at": [21, 27], "facing": "west", "priority": "event"},
+  "item": {
+    "id": "br.vila.feira.etiqueta",
+    "name": {"pt-BR": "Etiqueta de achados", "en": "Lost and found tag"}
+  },
+  "dialogue": [
+    {
+      "id": "br.vila.feira.pergunta",
+      "speaker": "br.vila.gil",
+      "text": {"pt-BR": "Pedi pra pesar duas mangas. Veio uma fita de Mega no meio. A etiqueta tem uma mancha de mostarda. De quem será?", "en": "I asked for two mangoes and got a Genesis cart with them. There's mustard on the label. Any guesses?"},
+      "choices": [
+        {"id": "buscar", "label": {"pt-BR": "Vou falar com o Joca.", "en": "I'll ask Joca."}},
+        {"id": "depois", "label": {"pt-BR": "Guarda aí pra mim.", "en": "Keep it safe for me."}}
+      ]
+    },
+    {
+      "id": "br.vila.feira.dono",
+      "speaker": "br.vila.joca",
+      "text": {"pt-BR": "A fita é minha. A mancha eu divido com o Gil. Ele acha que cachorro-quente é guardanapo.", "en": "That's my game. Gil and I share the stain. He thinks a hot dog is a napkin."},
+      "choices": [
+        {"id": "entregar", "label": {"pt-BR": "Toma. Fica entre nós.", "en": "Here. Between us."}},
+        {"id": "avisar", "label": {"pt-BR": "Vamos deixar um recado?", "en": "Shall we leave a note?"}}
+      ]
+    },
+    {
+      "id": "br.vila.feira.convite",
+      "speaker": "br.vila.joca",
+      "text": {"pt-BR": "Quer experimentar antes que eu abra o carrinho?", "en": "Want a turn before I open up?"},
+      "choices": [
+        {"id": "jogar", "requires": "available", "label": {"pt-BR": "Jogar Gunstar Heroes", "en": "Play Gunstar Heroes"}},
+        {"id": "ouvir", "label": {"pt-BR": "Como vocês viraram dupla?", "en": "How did you two team up?"}}
+      ]
+    },
+    {
+      "id": "br.vila.feira.contou",
+      "speaker": "br.vila.joca",
+      "text": {"pt-BR": "O Gil veio comprar um lanche. Acabou ficando até eu fechar. Minha primeira dupla.", "en": "Gil stopped for a snack. He stayed till closing time. My first partner."}
+    },
+    {
+      "id": "br.vila.feira.voltou",
+      "speaker": "br.vila.joca",
+      "text": {"pt-BR": "E aí, topa uma dupla no domingo que vem?", "en": "Want to team up next Sunday?"}
+    }
+  ],
+  "quest": {
+    "id": "br.vila.feira.fita",
+    "game_id": "sega_gunstar_heroes",
+    "entry": "pista",
+    "nodes": [
+      {"id": "pista", "talk_to": "br.vila.gil", "dialogue": "br.vila.feira.pergunta",
+       "on": {"buscar": "dono", "depois": "deferred"}},
+      {"id": "dono", "talk_to": "br.vila.joca", "dialogue": "br.vila.feira.dono",
+       "on": {"entregar": "convite", "avisar": "convite"}, "remember_choice": "br.vila.feira.destino"},
+      {"id": "convite", "dialogue": "br.vila.feira.convite",
+       "on": {"jogar": "partida", "ouvir": "relato"}},
+      {"id": "partida", "action": "launch_game", "target": "$quest.game_id",
+       "on": {"session_verified": "retorno", "unavailable": "relato", "unconfirmed": "retry_later", "failed": "retry_later"}},
+      {"id": "relato", "dialogue": "br.vila.feira.contou", "on": {"dismiss": "fim"}},
+      {"id": "retorno", "dialogue": "br.vila.feira.voltou", "on": {"dismiss": "fim"}},
+      {"id": "fim", "terminal": true, "once": [{"give_item": "br.vila.feira.etiqueta"}]}
+    ],
+    "resume": {"deferred": "pista", "retry_later": "convite"}
+  }
+}

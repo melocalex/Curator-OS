@@ -1,0 +1,305 @@
+{
+  "key": "centro",
+  "pt": "Centro · Praça da Bandeira",
+  "en": "Downtown · Bandeira Square",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      0,
+      8,
+      37,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "plaza",
+      1,
+      18,
+      17,
+      3
+    ],
+    [
+      "cross",
+      6,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      16,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      30,
+      13,
+      2,
+      5
+    ],
+    [
+      "road",
+      19,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      19,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        11
+      ],
+      "to": "frei_serafim",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        11,
+        1,
+        10
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        38,
+        8,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        20,
+        6,
+        1
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        18,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "eletronica",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "fliperama",
+        13,
+        25,
+        1
+      ]
+    },
+    {
+      "prop_id": "museu_piaui",
+      "x": 5,
+      "y": 8,
+      "link": [
+        "museu_piaui",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "locadora_building",
+      "x": 16,
+      "y": 8,
+      "link": [
+        "galeria",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "lanches",
+      "x": 23,
+      "y": 8
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 12
+    },
+    {
+      "prop_id": "moto",
+      "x": 26,
+      "y": 10
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 2,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 15,
+      "y": 19
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "cajuina",
+      "x": 31,
+      "y": 20
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 25,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada da Bandeira · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_centro"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 12,
+      "y": 19,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Praça da Bandeira / Bandeira Square",
+      "nodes": [
+        "praca_bandeira_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

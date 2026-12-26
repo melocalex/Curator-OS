@@ -1,0 +1,259 @@
+{
+  "key": "seattle_rain",
+  "pt": "Seattle · Rua da Chuva",
+  "en": "Seattle · Rain Street",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "seattle",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_cafe",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "cafe_seattle",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_dev",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "dev_seattle",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_retro",
+      "x": 16,
+      "y": 8,
+      "link": [
+        "retro_seattle",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_night",
+      "x": 24,
+      "y": 8,
+      "link": [
+        "night_build",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "varanda",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 15,
+      "y": 12
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 31,
+      "y": 9
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 21,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 20
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 18
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 16,
+      "y": 19,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "seattle_rain_pista"
+        ]
+      }
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 64
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 64
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_seattle_rain",
+      "x": 22,
+      "y": 10,
+      "label": "Noa",
+      "nodes": [
+        "seattle_rain_caso",
+        "seattle_rain_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    }
+  ],
+  "region": "us"
+}

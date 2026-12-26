@@ -1,0 +1,247 @@
+{
+  "key": "seattle_campus",
+  "pt": "Seattle · Campus dos estúdios",
+  "en": "Seattle · Studio Campus",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "seattle",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_c",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_studio",
+      "x": 7,
+      "y": 8,
+      "link": [
+        "seattle_studio",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_chicago_l",
+      "x": 16,
+      "y": 8,
+      "link": [
+        "chicago_l",
+        13,
+        6,
+        0
+      ]
+    },
+    {
+      "prop_id": "varanda",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_c",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 18
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 14,
+      "y": 11
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 4,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 15,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 22,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 20
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "uno",
+      "x": 24,
+      "y": 18
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 64
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 64
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "x": 13,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "label": "Campus 2000–2006 / Dev Campus Plaza",
+      "nodes": [
+        "us_seattle_studio_06"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 8,
+      "w": 1,
+      "h": 1,
+      "label": "Horário do trem / Train times",
+      "nodes": [
+        "us_trem_seattle"
+      ]
+    }
+  ],
+  "region": "us"
+}

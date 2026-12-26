@@ -1,0 +1,81 @@
+{
+  "key": "salao_paroquial",
+  "pt": "Salão Paroquial · Quermesse",
+  "en": "Parish Hall · Community Fair",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_csu_clube",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "igreja_parque",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "vitrine",
+      "x": 10,
+      "y": 9,
+      "interaction": {
+        "label": "Mesa de Bolos / Cake Table",
+        "nodes": [
+          "salao_bolo"
+        ]
+      }
+    },
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 13,
+      "y": 13
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "actor": "fatima",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Dona Fátima / Dona Fátima",
+      "nodes": [
+        "salao_bingo"
+      ],
+      "hours": [
+        19,
+        23
+      ]
+    }
+  ]
+}

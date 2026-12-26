@@ -1,0 +1,72 @@
+{
+  "key": "la_e3_hall",
+  "pt": "E3 · Salão principal · 2001–2002",
+  "en": "E3 · Show Floor · 2001–2002",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "la_e3_plaza",
+      "arrival": [
+        16,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 9,
+      "y": 4,
+      "w": 2,
+      "h": 1,
+      "label": "Palco da E3 · 2001–2002 / E3 Stage · 2001–2002",
+      "nodes": [
+        "us_la_e3_booth"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_sonic_the_hedgehog",
+    "snes_super_metroid",
+    "snes_donkey_kong_country",
+    "snes_star_fox",
+    "snes_killer_instinct",
+    "snes_earthworm_jim",
+    "sega_virtua_racing",
+    "32x_doom",
+    "gba_metroid_fusion",
+    "gba_golden_sun",
+    "sega_comix_zone",
+    "sega_vectorman",
+    "gba_castlevania_harmony_of_dissonance",
+    "snes_yoshis_island",
+    "gba_advance_wars"
+  ]
+}

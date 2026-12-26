@@ -1,0 +1,184 @@
+{
+  "key": "mercado_mafua",
+  "pt": "Mercado do Mafuá · Bolo Frito",
+  "en": "Mafuá Market · Fried Cake",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      9,
+      8,
+      20,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "quitanda_esquina",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "prop_id": "hall",
+      "x": 9,
+      "y": 8,
+      "interaction": {
+        "label": "Mercado do Mafuá / Mafuá Market",
+        "nodes": [
+          "mafua_bolo_frito"
+        ]
+      }
+    },
+    {
+      "prop_id": "padaria",
+      "x": 30,
+      "y": 8
+    },
+    {
+      "prop_id": "mercado_panelada_stall",
+      "x": 23,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 17,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "aeroporto",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "encontro_rios",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 23,
+      "y": 8,
+      "w": 6,
+      "h": 1,
+      "label": "Banca de Café & Bolo Frito / Dawn Coffee Stall",
+      "nodes": [
+        "mafua_bolo_frito"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 11,
+      "actor": "dona_raimunda",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        13
+      ],
+      "label": "Dona Raimunda do Leque / Dona Raimunda",
+      "nodes": [
+        "dona_raimunda_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

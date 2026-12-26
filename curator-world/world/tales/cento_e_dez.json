@@ -1,0 +1,51 @@
+{
+  "slot": 5,
+  "pt": "Cento e dez volts",
+  "en": "A hundred and ten volts",
+  "reais": 5,
+  "friend": ["primo_lucas", 12],
+  "steps": [
+    {
+      "room": "quintal_tio", "at": "primo_lucas",
+      "hint": {"pt": "Fale com o primo Lucas no quintal do tio.", "en": "Talk to cousin Lucas in your uncle's yard."},
+      "say": [
+        [null, "O pai trouxe um Super Nintendo do Paraguai! Lindo. Só que ele é 110 volts e a tomada daqui é 220. Se eu ligar, vira churrasco junto com a picanha.",
+               "Dad brought a Super Nintendo from Paraguay! It's beautiful. But it runs on 110 volts and our outlets are 220. If I plug it in, it cooks with the steak."],
+        [null, "Preciso de um transformador e não tenho um real. Tenho isto. Quarenta figurinhas repetidas do Brasileirão. Vai trocando até virar transformador?",
+               "I need a transformer and I'm broke. I do have this. Forty duplicate football stickers. Could you keep trading until they turn into a transformer?"]
+      ]
+    },
+    {
+      "room": "feira_troca", "at": "dona_raimunda",
+      "hint": {"pt": "Troque as figurinhas na feira. Dona Raimunda, 13h.", "en": "Trade the stickers at the swap fair. Dona Raimunda, 1 PM."},
+      "say": [[null, "Meu neto só falta um goleiro... Achou! Tá aqui, de bigode e tudo. Fica com esta galinha, meu filho. Ela bota ovo azul e não gosta de homem de chapéu.",
+                     "My grandson only needs one goalkeeper... There he is, mustache and all! Take this hen, dear. She lays blue eggs and doesn't care for men in hats."]]
+    },
+    {
+      "room": "troca_troca", "at": "pescador_raimundo",
+      "hint": {"pt": "Leve a galinha ao pescador do Troca-Troca, de manhã.", "en": "Take the hen to the Troca-Troca fisherman, mornings."},
+      "say": [[null, "Ai! Ela bicou meu chapéu. Gostei dela, fica. Por essa eu dou um cesto de mandi fresco ou este rádio, que só pega de noite. Qual tu quer?",
+                     "Ow! She went for my hat. I like her, she stays. For her I'll give you a basket of fresh catfish or this radio, which only works at night. Which one?"]],
+      "answers": [
+        {"pt": "O cesto de mandi", "en": "The catfish"},
+        {"pt": "O rádio da noite", "en": "The night radio"}
+      ]
+    },
+    {
+      "room": "mercado_central", "at": "vendedor_rede_pp", "or": {"room": "plataforma_trem", "at": "cobrador_chicao"}, "fork": 3,
+      "hint": {"pt": "Peixe interessa ao Pedro das Redes. Rádio, ao Chicão.", "en": "Fish is for Pedro the hammock man. Radio is for Chicão."},
+      "say": [[null, "Mandi! Vou levar pra casa e dizer que fui eu que pesquei. Transformador eu tenho, do ventilador velho. Pesa feito um bezerro, mas aguenta.",
+                     "Catfish! I'll take it home and say I caught it. I do have a transformer, from an old fan. It weighs as much as a calf, but it holds."]],
+      "otherwise": [[null, "Um rádio que só pega de noite? Mas eu só trabalho de noite! Leva o transformador da minha cafeteira. Café eu trago na garrafa.",
+                           "A radio that only works at night? But I only work at night! Take the transformer from my coffee maker. I'll bring coffee in a flask."]]
+    },
+    {
+      "room": "quintal_tio", "at": "primo_lucas", "fork": 3, "game": "futebol",
+      "hint": {"pt": "Leve o transformador ao primo Lucas.", "en": "Take the transformer to cousin Lucas."},
+      "say": [[null, "Por que isso tá com cheiro de peixe? Deixa pra lá. Um, dois... Ligou! E sem fumaça! Pega o controle, que a primeira partida é nossa.",
+                     "Why does it smell like fish? Never mind. One, two... It's on! And no smoke! Grab a controller. The first match is ours."]],
+      "otherwise": [[null, "Tá com cheiro de café. O videogame mais acordado do Parque Piauí! Um, dois... Ligou! Pega o controle, que a primeira partida é nossa.",
+                           "It smells like coffee. The most awake console in Parque Piauí! One, two... It's on! Grab a controller. The first match is ours."]]
+    }
+  ]
+}

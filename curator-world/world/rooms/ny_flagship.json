@@ -1,0 +1,86 @@
+{
+  "key": "ny_flagship",
+  "pt": "Venice · Loja de brinquedos",
+  "en": "Venice · Toy Store",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_e3_floor",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "venice_shopping",
+      "arrival": [
+        23,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_ny_flagship",
+      "x": 4,
+      "y": 8,
+      "label": "Ben",
+      "nodes": [
+        "ny_flagship_caso",
+        "ny_flagship_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "ny_flagship_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_super_mario_all_stars_super_mario_world",
+    "snes_donkey_kong_country_2",
+    "snes_super_metroid",
+    "snes_super_mario_kart",
+    "snes_yoshis_island",
+    "snes_zelda_alttp",
+    "snes_star_fox",
+    "snes_kirby_super_star",
+    "snes_chrono_trigger",
+    "snes_donkey_kong_country",
+    "snes_f_zero",
+    "snes_super_castlevania_iv",
+    "gb_tetris",
+    "gb_zelda_links_awakening",
+    "nes_super_mario_bros_3"
+  ]
+}

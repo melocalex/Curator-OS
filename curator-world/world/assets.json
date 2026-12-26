@@ -1,0 +1,7214 @@
+{
+  "grandma_house": {
+    "sheet": "vovo.png",
+    "rect": null,
+    "size": [
+      320,
+      151
+    ],
+    "anchor_x": 0,
+    "anchor_y": 151,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      8,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      256,
+      -86,
+      62
+    ],
+    "door": [
+      247,
+      41,
+      61,
+      108
+    ],
+    "roof": [
+      "behind",
+      30,
+      232,
+      34,
+      70
+    ]
+  },
+  "locadora_building": {
+    "sheet": "props/locadora_building.png",
+    "rect": null,
+    "size": [
+      224,
+      161
+    ],
+    "anchor_x": 0,
+    "anchor_y": 161,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -48,
+      82
+    ],
+    "roof": [
+      "slopes",
+      1,
+      36,
+      32
+    ]
+  },
+  "player_house": {
+    "sheet": "props/player_house.png",
+    "rect": null,
+    "size": [
+      160,
+      154
+    ],
+    "anchor_x": 0,
+    "anchor_y": 154,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "door": [
+      101,
+      81,
+      30,
+      56
+    ],
+    "roof": [
+      "slab",
+      8,
+      152,
+      4,
+      24,
+      236,
+      224,
+      206
+    ]
+  },
+  "banca_booth": {
+    "sheet": "props/banca_booth.png",
+    "rect": null,
+    "size": [
+      160,
+      138
+    ],
+    "anchor_x": 0,
+    "anchor_y": 138,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  "padaria": {
+    "sheet": "comercio.png",
+    "size": [
+      288,
+      145
+    ],
+    "anchor_x": 0,
+    "anchor_y": 145,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      144,
+      -48,
+      82
+    ],
+    "rect": [
+      0,
+      0,
+      815,
+      526
+    ],
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slopes",
+      1,
+      32,
+      30
+    ]
+  },
+  "farmacia": {
+    "sheet": "comercio.png",
+    "size": [
+      192,
+      222
+    ],
+    "anchor_x": 0,
+    "anchor_y": 222,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ],
+    "rect": [
+      820,
+      0,
+      716,
+      530
+    ],
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "door": [
+      87,
+      153,
+      44,
+      66
+    ],
+    "roof": [
+      "slab",
+      4,
+      188,
+      6,
+      48,
+      206,
+      226,
+      212
+    ]
+  },
+  "eletronica": {
+    "sheet": "comercio.png",
+    "size": [
+      160,
+      129
+    ],
+    "anchor_x": 0,
+    "anchor_y": 129,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      528,
+      430,
+      496
+    ],
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slab",
+      2,
+      158,
+      16,
+      44,
+      190,
+      222,
+      212
+    ]
+  },
+  "comercial": {
+    "sheet": "comercio.png",
+    "size": [
+      352,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        11,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      176,
+      -48,
+      82
+    ],
+    "rect": [
+      440,
+      535,
+      1096,
+      489
+    ],
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slab",
+      2,
+      350,
+      8,
+      52,
+      236,
+      224,
+      206
+    ]
+  },
+  "hall": {
+    "sheet": "fachada.png",
+    "rect": [
+      1016,
+      0,
+      578,
+      724
+    ],
+    "size": [
+      384,
+      202
+    ],
+    "anchor_x": 0,
+    "anchor_y": 202,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        12,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      192,
+      -55,
+      95
+    ],
+    "door_trigger": [
+      5,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slab",
+      6,
+      378,
+      34,
+      58,
+      236,
+      224,
+      206
+    ]
+  },
+  "frutas": {
+    "sheet": "shops.png",
+    "rect": [
+      420,
+      410,
+      310,
+      361
+    ],
+    "size": [
+      160,
+      118
+    ],
+    "anchor_x": 0,
+    "anchor_y": 118,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "tecidos": {
+    "sheet": "shops.png",
+    "rect": [
+      730,
+      410,
+      350,
+      361
+    ],
+    "size": [
+      160,
+      120
+    ],
+    "anchor_x": 0,
+    "anchor_y": 120,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "vizinho": {
+    "sheet": "shops.png",
+    "rect": [
+      1080,
+      410,
+      368,
+      361
+    ],
+    "size": [
+      192,
+      145
+    ],
+    "anchor_x": 0,
+    "anchor_y": 145,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "slopes",
+      1,
+      30,
+      28
+    ]
+  },
+  "pastel": {
+    "sheet": "shops.png",
+    "rect": [
+      0,
+      795,
+      362,
+      291
+    ],
+    "size": [
+      160,
+      51
+    ],
+    "anchor_x": 0,
+    "anchor_y": 51,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "horta": {
+    "sheet": "shops.png",
+    "rect": [
+      362,
+      795,
+      362,
+      291
+    ],
+    "size": [
+      128,
+      65
+    ],
+    "anchor_x": 0,
+    "anchor_y": 65,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fitas": {
+    "sheet": "shops.png",
+    "rect": [
+      724,
+      795,
+      362,
+      291
+    ],
+    "size": [
+      128,
+      66
+    ],
+    "anchor_x": 0,
+    "anchor_y": 66,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fogao": {
+    "sheet": "shops.png",
+    "rect": [
+      1086,
+      795,
+      362,
+      291
+    ],
+    "size": [
+      96,
+      68
+    ],
+    "anchor_x": 0,
+    "anchor_y": 68,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "faveira_tree": {
+    "sheet": "props/faveira_tree.png",
+    "rect": null,
+    "size": [
+      160,
+      165
+    ],
+    "anchor_x": 0,
+    "anchor_y": 165,
+    "solid_rects": [
+      [
+        2,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "sway": 1
+  },
+  "mango_tree": {
+    "sheet": "props/mango_tree.png",
+    "rect": null,
+    "size": [
+      160,
+      165
+    ],
+    "anchor_x": 0,
+    "anchor_y": 165,
+    "solid_rects": [
+      [
+        2,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "sway": 1
+  },
+  "streetlamp": {
+    "sheet": "props/streetlamp.png",
+    "rect": null,
+    "size": [
+      32,
+      115
+    ],
+    "anchor_x": 0,
+    "anchor_y": 115,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      16,
+      -99,
+      109
+    ]
+  },
+  "utility_pole": {
+    "sheet": "props/utility_pole.png",
+    "rect": [
+      120,
+      60,
+      139,
+      281
+    ],
+    "size": [
+      48,
+      160
+    ],
+    "anchor_x": 0,
+    "anchor_y": 160,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "corsa_96": {
+    "sheet": "carro.png",
+    "size": [
+      160,
+      70
+    ],
+    "anchor_x": 0,
+    "anchor_y": 70,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "box",
+      9,
+      0.55
+    ]
+  },
+  "bench_blue": {
+    "sheet": "props/bench_blue.png",
+    "rect": null,
+    "size": [
+      96,
+      36
+    ],
+    "anchor_x": 0,
+    "anchor_y": 36,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "bike": {
+    "sheet": "bike.png",
+    "rect": null,
+    "size": [
+      76,
+      42
+    ],
+    "anchor_x": 6,
+    "anchor_y": 42,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "bougainvillea": {
+    "sheet": "props/bougainvillea.png",
+    "rect": [
+      0,
+      110,
+      184,
+      187
+    ],
+    "size": [
+      32,
+      52
+    ],
+    "anchor_x": 0,
+    "anchor_y": 52,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "tv_stand_lia": {
+    "sheet": "props/tv_stand_lia.png",
+    "rect": null,
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      80,
+      -73,
+      88
+    ]
+  },
+  "sewing_set": {
+    "sheet": "moveis.png",
+    "size": [
+      96,
+      79
+    ],
+    "rect": [
+      425,
+      0,
+      457,
+      405
+    ],
+    "anchor_x": 0,
+    "anchor_y": 79,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "wicker_chair": {
+    "sheet": "moveis.png",
+    "size": [
+      64,
+      61
+    ],
+    "rect": [
+      0,
+      0,
+      405,
+      405
+    ],
+    "anchor_x": 0,
+    "anchor_y": 61,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "blue_stool": {
+    "sheet": "moveis.png",
+    "size": [
+      32,
+      31
+    ],
+    "rect": [
+      898,
+      0,
+      356,
+      398
+    ],
+    "anchor_x": 0,
+    "anchor_y": 31,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "bed": {
+    "sheet": "props/bed.png",
+    "rect": null,
+    "size": [
+      96,
+      139
+    ],
+    "anchor_x": 0,
+    "anchor_y": 139,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        3,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "bedroom_desk": {
+    "sheet": "props/bedroom_desk.png",
+    "rect": null,
+    "size": [
+      128,
+      96
+    ],
+    "anchor_x": 0,
+    "anchor_y": 96,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "bookshelf_boombox": {
+    "sheet": "props/bookshelf_boombox.png",
+    "rect": null,
+    "size": [
+      96,
+      109
+    ],
+    "anchor_x": 0,
+    "anchor_y": 109,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "soccer_ball": {
+    "sheet": "props/soccer_ball.png",
+    "rect": [
+      0,
+      152,
+      110,
+      113
+    ],
+    "size": [
+      14,
+      14
+    ],
+    "anchor_x": 0,
+    "anchor_y": 14,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "banca_desk_radio": {
+    "sheet": "props/banca_desk_radio.png",
+    "rect": null,
+    "size": [
+      160,
+      61
+    ],
+    "anchor_x": 0,
+    "anchor_y": 61,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "loja_counter": {
+    "sheet": "props/loja_counter.png",
+    "rect": null,
+    "size": [
+      160,
+      54
+    ],
+    "anchor_x": 0,
+    "anchor_y": 54,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "rug_blue": {
+    "sheet": "decor.png",
+    "rect": [
+      0,
+      0,
+      320,
+      260
+    ],
+    "size": [
+      224,
+      133
+    ],
+    "anchor_x": 0,
+    "anchor_y": 133,
+    "solid_rects": [],
+    "y_sort_offset": 0,
+    "ground_decal": true
+  },
+  "runner": {
+    "sheet": "decor.png",
+    "rect": [
+      320,
+      0,
+      315,
+      260
+    ],
+    "size": [
+      128,
+      76
+    ],
+    "anchor_x": 0,
+    "anchor_y": 76,
+    "solid_rects": [],
+    "y_sort_offset": 0,
+    "ground_decal": true
+  },
+  "rug_green": {
+    "sheet": "decor.png",
+    "rect": [
+      635,
+      0,
+      305,
+      260
+    ],
+    "size": [
+      192,
+      112
+    ],
+    "anchor_x": 0,
+    "anchor_y": 112,
+    "solid_rects": [],
+    "y_sort_offset": 0,
+    "ground_decal": true
+  },
+  "rug_flower": {
+    "sheet": "decor.png",
+    "rect": [
+      940,
+      0,
+      314,
+      260
+    ],
+    "size": [
+      192,
+      105
+    ],
+    "anchor_x": 0,
+    "anchor_y": 105,
+    "solid_rects": [],
+    "y_sort_offset": 0,
+    "ground_decal": true
+  },
+  "chest": {
+    "sheet": "decor.png",
+    "rect": [
+      0,
+      260,
+      320,
+      351
+    ],
+    "size": [
+      64,
+      54
+    ],
+    "anchor_x": 0,
+    "anchor_y": 54,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "palm": {
+    "sheet": "decor.png",
+    "rect": [
+      320,
+      260,
+      310,
+      351
+    ],
+    "size": [
+      64,
+      90
+    ],
+    "anchor_x": 0,
+    "anchor_y": 90,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "pinboard": {
+    "sheet": "decor.png",
+    "rect": [
+      630,
+      260,
+      310,
+      351
+    ],
+    "size": [
+      64,
+      52
+    ],
+    "anchor_x": 0,
+    "anchor_y": 52,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "phone": {
+    "sheet": "decor.png",
+    "rect": [
+      940,
+      260,
+      314,
+      351
+    ],
+    "size": [
+      64,
+      62
+    ],
+    "anchor_x": 0,
+    "anchor_y": 62,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "tapes": {
+    "sheet": "decor.png",
+    "rect": [
+      0,
+      611,
+      312,
+      319
+    ],
+    "size": [
+      96,
+      118
+    ],
+    "anchor_x": 0,
+    "anchor_y": 118,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "rack": {
+    "sheet": "decor.png",
+    "rect": [
+      312,
+      611,
+      294,
+      319
+    ],
+    "size": [
+      96,
+      119
+    ],
+    "anchor_x": 0,
+    "anchor_y": 119,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "sink": {
+    "sheet": "decor.png",
+    "rect": [
+      606,
+      611,
+      351,
+      319
+    ],
+    "size": [
+      96,
+      81
+    ],
+    "anchor_x": 0,
+    "anchor_y": 81,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "fridge": {
+    "sheet": "decor.png",
+    "rect": [
+      957,
+      611,
+      297,
+      319
+    ],
+    "size": [
+      64,
+      116
+    ],
+    "anchor_x": 0,
+    "anchor_y": 116,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "flower_wall": {
+    "sheet": "decor.png",
+    "rect": [
+      0,
+      930,
+      332,
+      324
+    ],
+    "size": [
+      128,
+      88
+    ],
+    "anchor_x": 0,
+    "anchor_y": 88,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "shrubs": {
+    "sheet": "decor.png",
+    "rect": [
+      332,
+      930,
+      303,
+      324
+    ],
+    "size": [
+      96,
+      63
+    ],
+    "anchor_x": 0,
+    "anchor_y": 63,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "banana": {
+    "sheet": "decor.png",
+    "rect": [
+      635,
+      930,
+      293,
+      324
+    ],
+    "size": [
+      64,
+      104
+    ],
+    "anchor_x": 0,
+    "anchor_y": 104,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "seat": {
+    "sheet": "decor.png",
+    "rect": [
+      928,
+      930,
+      326,
+      324
+    ],
+    "size": [
+      96,
+      56
+    ],
+    "anchor_x": 0,
+    "anchor_y": 56,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  },
+  "azulejos": {
+    "sheet": "casas.png",
+    "size": [
+      192,
+      137
+    ],
+    "anchor_x": 0,
+    "anchor_y": 137,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      0,
+      676,
+      491
+    ],
+    "roof": [
+      "gable",
+      46,
+      60
+    ]
+  },
+  "turquesa": {
+    "sheet": "casas.png",
+    "size": [
+      192,
+      129
+    ],
+    "anchor_x": 0,
+    "anchor_y": 129,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      678,
+      0,
+      858,
+      491
+    ],
+    "roof": [
+      "behind",
+      70,
+      192,
+      40,
+      72
+    ]
+  },
+  "rosa": {
+    "sheet": "casas.png",
+    "size": [
+      160,
+      141
+    ],
+    "anchor_x": 0,
+    "anchor_y": 141,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      493,
+      680,
+      531
+    ],
+    "roof": [
+      "behind",
+      8,
+      152,
+      46,
+      70
+    ]
+  },
+  "varanda": {
+    "sheet": "casas.png",
+    "size": [
+      224,
+      157
+    ],
+    "anchor_x": 0,
+    "anchor_y": 157,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      682,
+      493,
+      854,
+      531
+    ],
+    "roof": [
+      "slopes",
+      2,
+      42,
+      34
+    ]
+  },
+  "escola": {
+    "sheet": "bairro.png",
+    "rect": [
+      0,
+      0,
+      425,
+      415
+    ],
+    "size": [
+      320,
+      171
+    ],
+    "anchor_x": 0,
+    "anchor_y": 171,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "door": [
+      108,
+      89,
+      104,
+      80
+    ],
+    "roof": [
+      "slopes",
+      2,
+      42,
+      34
+    ]
+  },
+  "venda": {
+    "sheet": "bairro.png",
+    "rect": [
+      425,
+      0,
+      408,
+      415
+    ],
+    "size": [
+      224,
+      156
+    ],
+    "anchor_x": 0,
+    "anchor_y": 156,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slopes",
+      0,
+      32,
+      30
+    ]
+  },
+  "oficina": {
+    "sheet": "bairro.png",
+    "rect": [
+      833,
+      0,
+      421,
+      415
+    ],
+    "size": [
+      224,
+      152
+    ],
+    "anchor_x": 0,
+    "anchor_y": 152,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "roof": [
+      "slopes",
+      0,
+      20,
+      30
+    ]
+  },
+  "azul": {
+    "sheet": "bairro.png",
+    "rect": [
+      0,
+      415,
+      382,
+      419
+    ],
+    "size": [
+      192,
+      152
+    ],
+    "anchor_x": 0,
+    "anchor_y": 152,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "behind",
+      60,
+      192,
+      64,
+      74
+    ]
+  },
+  "muro_flor": {
+    "sheet": "bairro.png",
+    "rect": [
+      382,
+      415,
+      539,
+      419
+    ],
+    "size": [
+      256,
+      128
+    ],
+    "anchor_x": 0,
+    "anchor_y": 128,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "behind",
+      44,
+      212,
+      22,
+      70
+    ]
+  },
+  "sobrado": {
+    "sheet": "bairro.png",
+    "rect": [
+      924,
+      415,
+      330,
+      419
+    ],
+    "size": [
+      192,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "slab",
+      0,
+      192,
+      8,
+      46,
+      236,
+      224,
+      206
+    ]
+  },
+  "portao": {
+    "sheet": "bairro.png",
+    "rect": [
+      0,
+      834,
+      404,
+      420
+    ],
+    "size": [
+      192,
+      138
+    ],
+    "anchor_x": 0,
+    "anchor_y": 138,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "behind",
+      20,
+      172,
+      34,
+      70
+    ]
+  },
+  "ocre": {
+    "sheet": "bairro.png",
+    "rect": [
+      411,
+      834,
+      423,
+      420
+    ],
+    "size": [
+      192,
+      139
+    ],
+    "anchor_x": 0,
+    "anchor_y": 139,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "slopes",
+      9,
+      38,
+      30
+    ]
+  },
+  "cobogo": {
+    "sheet": "bairro.png",
+    "rect": [
+      834,
+      834,
+      420,
+      420
+    ],
+    "size": [
+      192,
+      140
+    ],
+    "anchor_x": 0,
+    "anchor_y": 140,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "behind",
+      2,
+      150,
+      44,
+      72
+    ]
+  },
+  "bread": {
+    "sheet": "interior.png",
+    "size": [
+      96,
+      120
+    ],
+    "rect": [
+      0,
+      0,
+      399,
+      400
+    ],
+    "anchor_x": 0,
+    "anchor_y": 120,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "pastry": {
+    "sheet": "interior.png",
+    "size": [
+      160,
+      51
+    ],
+    "rect": [
+      405,
+      0,
+      450,
+      400
+    ],
+    "anchor_x": 0,
+    "anchor_y": 51,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "cafe": {
+    "sheet": "interior.png",
+    "size": [
+      128,
+      77
+    ],
+    "rect": [
+      860,
+      0,
+      410,
+      400
+    ],
+    "anchor_x": 0,
+    "anchor_y": 77,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "medicine": {
+    "sheet": "interior.png",
+    "size": [
+      96,
+      125
+    ],
+    "rect": [
+      0,
+      407,
+      391,
+      390
+    ],
+    "anchor_x": 0,
+    "anchor_y": 125,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "rx": {
+    "sheet": "interior.png",
+    "size": [
+      160,
+      50
+    ],
+    "rect": [
+      407,
+      405,
+      449,
+      381
+    ],
+    "anchor_x": 0,
+    "anchor_y": 50,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fan": {
+    "sheet": "interior.png",
+    "size": [
+      48,
+      68
+    ],
+    "rect": [
+      873,
+      404,
+      397,
+      389
+    ],
+    "anchor_x": 8,
+    "anchor_y": 68,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "repair": {
+    "sheet": "interior.png",
+    "size": [
+      160,
+      117
+    ],
+    "rect": [
+      0,
+      799,
+      470,
+      440
+    ],
+    "anchor_x": 0,
+    "anchor_y": 117,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "video": {
+    "sheet": "interior.png",
+    "size": [
+      96,
+      126
+    ],
+    "rect": [
+      475,
+      799,
+      365,
+      440
+    ],
+    "anchor_x": 0,
+    "anchor_y": 126,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "crate": {
+    "sheet": "interior.png",
+    "size": [
+      96,
+      115
+    ],
+    "rect": [
+      851,
+      799,
+      419,
+      440
+    ],
+    "anchor_x": 0,
+    "anchor_y": 115,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "tea": {
+    "sheet": "moveis.png",
+    "size": [
+      64,
+      48
+    ],
+    "rect": [
+      0,
+      415,
+      357,
+      340
+    ],
+    "anchor_x": 0,
+    "anchor_y": 48,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "sofa": {
+    "sheet": "moveis.png",
+    "size": [
+      128,
+      76
+    ],
+    "rect": [
+      362,
+      415,
+      526,
+      338
+    ],
+    "anchor_x": 0,
+    "anchor_y": 76,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fern": {
+    "sheet": "moveis.png",
+    "size": [
+      64,
+      65
+    ],
+    "rect": [
+      897,
+      415,
+      357,
+      338
+    ],
+    "anchor_x": 0,
+    "anchor_y": 65,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "china": {
+    "sheet": "moveis.png",
+    "size": [
+      96,
+      118
+    ],
+    "rect": [
+      0,
+      758,
+      444,
+      496
+    ],
+    "anchor_x": 0,
+    "anchor_y": 118,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "lamp": {
+    "sheet": "moveis.png",
+    "size": [
+      32,
+      104
+    ],
+    "rect": [
+      455,
+      758,
+      344,
+      496
+    ],
+    "anchor_x": 0,
+    "anchor_y": 104,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      16,
+      -78,
+      109
+    ]
+  },
+  "fan_table": {
+    "sheet": "moveis.png",
+    "size": [
+      64,
+      78
+    ],
+    "rect": [
+      813,
+      760,
+      441,
+      490
+    ],
+    "anchor_x": 0,
+    "anchor_y": 78,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "lanches": {
+    "sheet": "fachada.png",
+    "rect": [
+      0,
+      0,
+      511,
+      724
+    ],
+    "size": [
+      288,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      144,
+      -55,
+      95
+    ],
+    "door_trigger": [
+      6,
+      0,
+      2,
+      1
+    ],
+    "door": [
+      217,
+      138,
+      42,
+      84
+    ],
+    "roof": [
+      "slab",
+      2,
+      286,
+      8,
+      52,
+      206,
+      214,
+      232
+    ]
+  },
+  "drogaria": {
+    "sheet": "fachada.png",
+    "rect": [
+      515,
+      0,
+      496,
+      724
+    ],
+    "size": [
+      256,
+      163
+    ],
+    "anchor_x": 0,
+    "anchor_y": 163,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      128,
+      -55,
+      95
+    ],
+    "roof": [
+      "slab",
+      2,
+      254,
+      14,
+      48,
+      236,
+      224,
+      206
+    ]
+  },
+  "acougue": {
+    "sheet": "fachada.png",
+    "rect": [
+      1598,
+      0,
+      574,
+      724
+    ],
+    "size": [
+      352,
+      152
+    ],
+    "anchor_x": 0,
+    "anchor_y": 152,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        11,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      176,
+      -55,
+      95
+    ],
+    "roof": [
+      "slab",
+      0,
+      352,
+      6,
+      44,
+      232,
+      170,
+      160
+    ]
+  },
+  "carne": {
+    "sheet": "boxes.png",
+    "rect": [
+      0,
+      0,
+      630,
+      623
+    ],
+    "size": [
+      128,
+      118
+    ],
+    "anchor_x": 0,
+    "anchor_y": 118,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "cajuina": {
+    "sheet": "boxes.png",
+    "rect": [
+      630,
+      0,
+      630,
+      623
+    ],
+    "size": [
+      128,
+      115
+    ],
+    "anchor_x": 0,
+    "anchor_y": 115,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "balanca": {
+    "sheet": "boxes.png",
+    "rect": [
+      0,
+      623,
+      630,
+      623
+    ],
+    "size": [
+      96,
+      80
+    ],
+    "anchor_x": 0,
+    "anchor_y": 80,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "oferta": {
+    "sheet": "boxes.png",
+    "rect": [
+      630,
+      623,
+      630,
+      623
+    ],
+    "size": [
+      32,
+      49
+    ],
+    "anchor_x": 0,
+    "anchor_y": 49,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "uno": {
+    "sheet": "traffic_cars.png",
+    "rect": [
+      576,
+      0,
+      576,
+      432
+    ],
+    "size": [
+      160,
+      74
+    ],
+    "anchor_x": 0,
+    "anchor_y": 74,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "box",
+      9,
+      0.55
+    ]
+  },
+  "pickup": {
+    "sheet": "motos.png",
+    "rect": [
+      887,
+      0,
+      887,
+      443
+    ],
+    "size": [
+      192,
+      89
+    ],
+    "anchor_x": 0,
+    "anchor_y": 89,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "moto": {
+    "sheet": "motos.png",
+    "rect": [
+      0,
+      443,
+      887,
+      443
+    ],
+    "size": [
+      96,
+      59
+    ],
+    "anchor_x": 0,
+    "anchor_y": 59,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "cargueira": {
+    "sheet": "motos.png",
+    "rect": [
+      887,
+      443,
+      887,
+      443
+    ],
+    "size": [
+      96,
+      54
+    ],
+    "anchor_x": 0,
+    "anchor_y": 54,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "azul_feira": {
+    "sheet": "feira.png",
+    "rect": [
+      0,
+      0,
+      631,
+      668
+    ],
+    "size": [
+      160,
+      151
+    ],
+    "anchor_x": 0,
+    "anchor_y": 151,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "sol_feira": {
+    "sheet": "feira.png",
+    "rect": [
+      631,
+      0,
+      631,
+      668
+    ],
+    "size": [
+      160,
+      150
+    ],
+    "anchor_x": 0,
+    "anchor_y": 150,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "graos": {
+    "sheet": "feira.png",
+    "rect": [
+      0,
+      668,
+      631,
+      578
+    ],
+    "size": [
+      96,
+      67
+    ],
+    "anchor_x": 0,
+    "anchor_y": 67,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "caixas": {
+    "sheet": "feira.png",
+    "rect": [
+      631,
+      668,
+      631,
+      578
+    ],
+    "size": [
+      64,
+      56
+    ],
+    "anchor_x": 0,
+    "anchor_y": 56,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "vitrine": {
+    "sheet": "balcao.png",
+    "size": [
+      288,
+      62
+    ],
+    "anchor_x": 0,
+    "anchor_y": 62,
+    "solid_rects": [
+      [
+        0,
+        0,
+        9,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "pia": {
+    "sheet": "cozinha.png",
+    "size": [
+      160,
+      73
+    ],
+    "anchor_x": 0,
+    "anchor_y": 73,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "tv_lia": {
+    "sheet": "tv.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      75,
+      -74,
+      93
+    ]
+  },
+  "bebidas": {
+    "sheet": "grupos.png",
+    "size": [
+      96,
+      126
+    ],
+    "anchor_x": 0,
+    "anchor_y": 126,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      0,
+      627,
+      700
+    ]
+  },
+  "cafezinho": {
+    "sheet": "grupos.png",
+    "size": [
+      96,
+      130
+    ],
+    "anchor_x": 0,
+    "anchor_y": 130,
+    "solid_rects": [
+      [
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      627,
+      0,
+      627,
+      700
+    ]
+  },
+  "mesa": {
+    "sheet": "grupos.png",
+    "size": [
+      160,
+      126
+    ],
+    "anchor_x": 0,
+    "anchor_y": 126,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        5,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      700,
+      627,
+      554
+    ]
+  },
+  "quadro": {
+    "sheet": "grupos.png",
+    "size": [
+      128,
+      108
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      627,
+      700,
+      627,
+      554
+    ]
+  },
+  "carteiras": {
+    "sheet": "escola.png",
+    "size": [
+      116,
+      76
+    ],
+    "anchor_x": 0,
+    "anchor_y": 76,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      0,
+      0,
+      600,
+      622
+    ]
+  },
+  "prof": {
+    "sheet": "escola.png",
+    "size": [
+      160,
+      105
+    ],
+    "anchor_x": 0,
+    "anchor_y": 85,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "cell": [
+      2,
+      2,
+      1
+    ]
+  },
+  "ilha": {
+    "sheet": "escola.png",
+    "size": [
+      128,
+      90
+    ],
+    "anchor_x": 0,
+    "anchor_y": 90,
+    "solid_rects": [
+      [
+        0,
+        0,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      24,
+      720,
+      526,
+      450
+    ]
+  },
+  "caixa_video": {
+    "sheet": "escola.png",
+    "size": [
+      224,
+      74
+    ],
+    "anchor_x": 0,
+    "anchor_y": 74,
+    "solid_rects": [
+      [
+        0,
+        0,
+        7,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "rect": [
+      566,
+      680,
+      684,
+      480
+    ]
+  },
+  "bus_stop": {
+    "sheet": "props/bus_stop.png",
+    "rect": null,
+    "size": [
+      42,
+      98
+    ],
+    "anchor_x": 5,
+    "anchor_y": 98,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "theatro_4_setembro": {
+    "sheet": "props/theatro_4_setembro.png",
+    "rect": null,
+    "size": [
+      288,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      144,
+      -64,
+      92
+    ],
+    "door": [
+      129,
+      148,
+      31,
+      62
+    ],
+    "roof": [
+      "behind",
+      18,
+      270,
+      42,
+      72
+    ]
+  },
+  "igreja_sao_benedito": {
+    "sheet": "props/igreja_sao_benedito.png",
+    "rect": null,
+    "size": [
+      256,
+      276
+    ],
+    "anchor_x": 0,
+    "anchor_y": 276,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      128,
+      -72,
+      92
+    ],
+    "roof": [
+      "behind",
+      64,
+      192,
+      112,
+      70
+    ]
+  },
+  "rodoviaria_teresina": {
+    "sheet": "props/rodoviaria_teresina.png",
+    "rect": null,
+    "size": [
+      384,
+      176
+    ],
+    "anchor_x": 0,
+    "anchor_y": 176,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        12,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      5,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      192,
+      -52,
+      96
+    ],
+    "roof": [
+      "slab",
+      2,
+      382,
+      8,
+      46,
+      236,
+      224,
+      206
+    ]
+  },
+  "estadio_albertao": {
+    "sheet": "props/estadio_albertao.png",
+    "rect": null,
+    "size": [
+      352,
+      204
+    ],
+    "anchor_x": 0,
+    "anchor_y": 204,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        11,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      176,
+      -64,
+      100
+    ],
+    "door": [
+      160,
+      168,
+      36,
+      34
+    ]
+  },
+  "armazem_paraiba": {
+    "sheet": "props/armazem_paraiba.png",
+    "rect": null,
+    "size": [
+      320,
+      184
+    ],
+    "anchor_x": 0,
+    "anchor_y": 184,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -56,
+      92
+    ],
+    "door": [
+      130,
+      116,
+      62,
+      64
+    ],
+    "roof": [
+      "slab",
+      10,
+      310,
+      5,
+      46,
+      236,
+      196,
+      190
+    ]
+  },
+  "teresina_shopping": {
+    "sheet": "props/teresina_shopping.png",
+    "rect": null,
+    "size": [
+      352,
+      232
+    ],
+    "anchor_x": 0,
+    "anchor_y": 232,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        11,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      176,
+      -64,
+      104
+    ],
+    "door": [
+      153,
+      172,
+      46,
+      50
+    ],
+    "roof": [
+      "slab",
+      4,
+      348,
+      42,
+      52,
+      236,
+      224,
+      206
+    ]
+  },
+  "mercado_central": {
+    "sheet": "props/mercado_central.png",
+    "rect": null,
+    "size": [
+      352,
+      212
+    ],
+    "anchor_x": 0,
+    "anchor_y": 212,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        11,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      176,
+      -56,
+      96
+    ],
+    "roof": [
+      "slopes",
+      4,
+      60,
+      30
+    ]
+  },
+  "ufpi_ininga": {
+    "sheet": "props/ufpi_ininga.png",
+    "rect": null,
+    "size": [
+      320,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -64,
+      96
+    ],
+    "roof": [
+      "slab",
+      2,
+      318,
+      8,
+      48,
+      236,
+      224,
+      206
+    ]
+  },
+  "paroquia_parque_piaui": {
+    "sheet": "props/paroquia_parque_piaui.png",
+    "rect": null,
+    "size": [
+      288,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      144,
+      -64,
+      92
+    ],
+    "door": [
+      126,
+      172,
+      35,
+      56
+    ]
+  },
+  "parque_potycabana": {
+    "sheet": "props/parque_potycabana.png",
+    "rect": null,
+    "size": [
+      320,
+      212
+    ],
+    "anchor_x": 0,
+    "anchor_y": 212,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        3,
+        2
+      ],
+      [
+        7,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -56,
+      96
+    ]
+  },
+  "ceramica_poti_velho": {
+    "sheet": "props/ceramica_poti_velho.png",
+    "rect": null,
+    "size": [
+      288,
+      212
+    ],
+    "anchor_x": 0,
+    "anchor_y": 212,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      3,
+      1
+    ],
+    "lamp_light": [
+      144,
+      -56,
+      88
+    ],
+    "door": [
+      121,
+      118,
+      43,
+      70
+    ],
+    "roof": [
+      "gable",
+      40,
+      104
+    ]
+  },
+  "palacio_karnak": {
+    "sheet": "props/palacio_karnak.png",
+    "rect": null,
+    "size": [
+      320,
+      248
+    ],
+    "anchor_x": 0,
+    "anchor_y": 248,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -64,
+      96
+    ],
+    "roof": [
+      "behind",
+      24,
+      296,
+      52,
+      72
+    ]
+  },
+  "museu_piaui": {
+    "sheet": "props/museu_piaui.png",
+    "rect": null,
+    "size": [
+      320,
+      240
+    ],
+    "anchor_x": 0,
+    "anchor_y": 240,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -64,
+      92
+    ],
+    "door": [
+      143,
+      170,
+      34,
+      66
+    ],
+    "roof": [
+      "slopes",
+      1,
+      48,
+      36
+    ]
+  },
+  "aeroporto_teresina": {
+    "sheet": "props/aeroporto_teresina.png",
+    "rect": null,
+    "size": [
+      320,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -64,
+      100
+    ],
+    "door": [
+      135,
+      208,
+      55,
+      36
+    ]
+  },
+  "estacao_ferroviaria": {
+    "sheet": "props/estacao_ferroviaria.png",
+    "rect": null,
+    "size": [
+      320,
+      226
+    ],
+    "anchor_x": 0,
+    "anchor_y": 226,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -56,
+      92
+    ],
+    "door": [
+      141,
+      154,
+      39,
+      42
+    ],
+    "roof": [
+      "behind",
+      30,
+      290,
+      60,
+      70
+    ]
+  },
+  "hospital_ter": {
+    "sheet": "props/hospital_ter.png",
+    "rect": null,
+    "size": [
+      384,
+      266
+    ],
+    "anchor_x": 0,
+    "anchor_y": 266,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        12,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      5,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      192,
+      -72,
+      112
+    ],
+    "door": [
+      172,
+      206,
+      40,
+      34
+    ]
+  },
+  "csu_parque": {
+    "sheet": "props/csu_parque.png",
+    "rect": null,
+    "size": [
+      320,
+      208
+    ],
+    "anchor_x": 0,
+    "anchor_y": 208,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -64,
+      96
+    ],
+    "door": [
+      141,
+      126,
+      40,
+      50
+    ]
+  },
+  "pizzaria_parque": {
+    "sheet": "props/pizzaria_parque.png",
+    "rect": null,
+    "size": [
+      224,
+      192
+    ],
+    "anchor_x": 0,
+    "anchor_y": 192,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      1,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -56,
+      86
+    ],
+    "door": [
+      36,
+      127,
+      62,
+      58
+    ]
+  },
+  "mega_video": {
+    "sheet": "props/mega_video.png",
+    "rect": null,
+    "size": [
+      224,
+      194
+    ],
+    "anchor_x": 0,
+    "anchor_y": 194,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -56,
+      86
+    ],
+    "door": [
+      95,
+      121,
+      36,
+      62
+    ]
+  },
+  "casa_tio": {
+    "sheet": "props/casa_tio.png",
+    "rect": null,
+    "size": [
+      288,
+      198
+    ],
+    "anchor_x": 0,
+    "anchor_y": 198,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      144,
+      -56,
+      86
+    ],
+    "door": [
+      152,
+      102,
+      32,
+      62
+    ],
+    "roof": [
+      "slopes",
+      1,
+      88,
+      40
+    ]
+  },
+  "carrinho_hotdog": {
+    "sheet": "props/carrinho_hotdog.png",
+    "rect": null,
+    "size": [
+      80,
+      96
+    ],
+    "anchor_x": 8,
+    "anchor_y": 96,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      36,
+      -42,
+      68
+    ]
+  },
+  "churrasqueira": {
+    "sheet": "props/churrasqueira.png",
+    "rect": null,
+    "size": [
+      78,
+      100
+    ],
+    "anchor_x": 6,
+    "anchor_y": 100,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      34,
+      -36,
+      72
+    ]
+  },
+  "ambulancia_96": {
+    "sheet": "props/ambulancia_96.png",
+    "rect": null,
+    "size": [
+      144,
+      78
+    ],
+    "anchor_x": 8,
+    "anchor_y": 78,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        4,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      72,
+      -56,
+      74
+    ]
+  },
+  "banca_pirata": {
+    "sheet": "props/banca_pirata.png",
+    "rect": null,
+    "size": [
+      108,
+      114
+    ],
+    "anchor_x": 12,
+    "anchor_y": 114,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      48,
+      -46,
+      70
+    ]
+  },
+  "palco_show": {
+    "sheet": "props/palco_show.png",
+    "rect": null,
+    "size": [
+      320,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      160,
+      -80,
+      120
+    ]
+  },
+  "troca_troca_stall": {
+    "sheet": "props/troca_troca_stall.png",
+    "rect": null,
+    "size": [
+      320,
+      206
+    ],
+    "anchor_x": 0,
+    "anchor_y": 206,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      160,
+      -64,
+      96
+    ]
+  },
+  "clube_dos_diarios": {
+    "sheet": "props/clube_dos_diarios.png",
+    "rect": null,
+    "size": [
+      320,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        10,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      160,
+      -72,
+      104
+    ],
+    "roof": [
+      "behind",
+      18,
+      302,
+      42,
+      74
+    ]
+  },
+  "barbearia": {
+    "sheet": "props/barbearia.png",
+    "rect": null,
+    "size": [
+      224,
+      196
+    ],
+    "anchor_x": 0,
+    "anchor_y": 196,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      112,
+      -56,
+      84
+    ],
+    "roof": [
+      "slab",
+      24,
+      222,
+      5,
+      44,
+      236,
+      224,
+      206
+    ]
+  },
+  "sorveteria_bairro": {
+    "sheet": "props/sorveteria_bairro.png",
+    "rect": null,
+    "size": [
+      224,
+      210
+    ],
+    "anchor_x": 0,
+    "anchor_y": 210,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      112,
+      -56,
+      84
+    ],
+    "roof": [
+      "slab",
+      4,
+      208,
+      48,
+      48,
+      236,
+      206,
+      216
+    ],
+    "door_trigger": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  "casa_c": {
+    "sheet": "cidade/casa_c.png",
+    "rect": null,
+    "size": [
+      192,
+      215
+    ],
+    "anchor_x": 0,
+    "anchor_y": 215,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      1,
+      1
+    ]
+  },
+  "casa_c2": {
+    "sheet": "cidade/casa_c2.png",
+    "rect": null,
+    "size": [
+      192,
+      223
+    ],
+    "anchor_x": 0,
+    "anchor_y": 223,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      1,
+      1
+    ]
+  },
+  "casa_m11": {
+    "sheet": "cidade/casa_m11.png",
+    "rect": null,
+    "size": [
+      192,
+      223
+    ],
+    "anchor_x": 0,
+    "anchor_y": 223,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      1,
+      1
+    ]
+  },
+  "sacolao": {
+    "sheet": "props/sacolao.png",
+    "rect": null,
+    "size": [
+      256,
+      194
+    ],
+    "anchor_x": 0,
+    "anchor_y": 194,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      128,
+      -56,
+      86
+    ],
+    "roof": [
+      "slopes",
+      2,
+      42,
+      32
+    ]
+  },
+  "quitanda_esquina": {
+    "sheet": "props/quitanda_esquina.png",
+    "rect": null,
+    "size": [
+      224,
+      192
+    ],
+    "anchor_x": 0,
+    "anchor_y": 192,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      112,
+      -56,
+      84
+    ],
+    "roof": [
+      "slab",
+      12,
+      210,
+      5,
+      44,
+      236,
+      224,
+      206
+    ]
+  },
+  "escola_estadual": {
+    "sheet": "props/escola_estadual.png",
+    "rect": null,
+    "size": [
+      288,
+      218
+    ],
+    "anchor_x": 0,
+    "anchor_y": 218,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        9,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      144,
+      -56,
+      92
+    ],
+    "roof": [
+      "slopes",
+      1,
+      38,
+      32
+    ]
+  },
+  "mirante_rio": {
+    "sheet": "props/mirante_rio.png",
+    "rect": null,
+    "size": [
+      256,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      128,
+      -56,
+      88
+    ]
+  },
+  "caixa_dagua_pp": {
+    "sheet": "props/caixa_dagua_pp.png",
+    "size": [
+      224,
+      288
+    ],
+    "anchor_x": 0,
+    "anchor_y": 288,
+    "solid_rects": [
+      [
+        1,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "clube_100_facade": {
+    "sheet": "props/clube_100_facade.png",
+    "size": [
+      384,
+      208
+    ],
+    "anchor_x": 0,
+    "anchor_y": 208,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        12,
+        2
+      ]
+    ],
+    "y_sort_offset": 0,
+    "roof": [
+      "slab",
+      8,
+      376,
+      34,
+      50,
+      236,
+      224,
+      206
+    ]
+  },
+  "clube_100_piscina": {
+    "sheet": "props/clube_100_piscina.png",
+    "size": [
+      448,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        1,
+        -5,
+        12,
+        5
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fabrica_brahma_facade": {
+    "sheet": "props/fabrica_brahma_facade.png",
+    "size": [
+      448,
+      240
+    ],
+    "anchor_x": 0,
+    "anchor_y": 240,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        14,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "caminhao_brahma": {
+    "sheet": "props/caminhao_brahma.png",
+    "size": [
+      208,
+      108
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "carro_onibus_l": {
+    "sheet": "cidade/carro_onibus_l.png",
+    "rect": null,
+    "size": [
+      184,
+      104
+    ],
+    "anchor_x": 0,
+    "anchor_y": 104,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "mercado_cajuina_stall": {
+    "sheet": "props/mercado_cajuina_stall.png",
+    "size": [
+      192,
+      168
+    ],
+    "anchor_x": 0,
+    "anchor_y": 168,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "mercado_panelada_stall": {
+    "sheet": "props/mercado_panelada_stall.png",
+    "size": [
+      192,
+      168
+    ],
+    "anchor_x": 0,
+    "anchor_y": 168,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "mercado_frutas_stall": {
+    "sheet": "props/mercado_frutas_stall.png",
+    "size": [
+      192,
+      168
+    ],
+    "anchor_x": 0,
+    "anchor_y": 168,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "mercado_box16_stall": {
+    "sheet": "props/mercado_box16_stall.png",
+    "size": [
+      192,
+      168
+    ],
+    "anchor_x": 0,
+    "anchor_y": 168,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "farmacia_balcao_largo": {
+    "sheet": "props/farmacia_balcao_largo.png",
+    "size": [
+      256,
+      76
+    ],
+    "anchor_x": 0,
+    "anchor_y": 76,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        8,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "farmacia_gondola_grande": {
+    "sheet": "props/farmacia_gondola_grande.png",
+    "size": [
+      96,
+      112
+    ],
+    "anchor_x": 0,
+    "anchor_y": 112,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "farmacia_gondola_media": {
+    "sheet": "props/farmacia_gondola_media.png",
+    "size": [
+      64,
+      112
+    ],
+    "anchor_x": 0,
+    "anchor_y": 112,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "farmacia_expositor_giratorio": {
+    "sheet": "props/farmacia_expositor_giratorio.png",
+    "size": [
+      64,
+      96
+    ],
+    "anchor_x": 0,
+    "anchor_y": 96,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "farmacia_planta_vaso": {
+    "sheet": "props/farmacia_planta_vaso.png",
+    "size": [
+      48,
+      72
+    ],
+    "anchor_x": 0,
+    "anchor_y": 72,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "locadora_balcao_96": {
+    "sheet": "props/locadora_balcao_96.png",
+    "size": [
+      192,
+      108
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        6,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "padaria_vitrine_96": {
+    "sheet": "props/padaria_vitrine_96.png",
+    "size": [
+      192,
+      108
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        6,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "locadora_gondola_96": {
+    "sheet": "props/locadora_gondola_96.png",
+    "size": [
+      112,
+      108
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "pizzaria_mesa_96": {
+    "sheet": "props/pizzaria_mesa_96.png",
+    "size": [
+      128,
+      96
+    ],
+    "anchor_x": 0,
+    "anchor_y": 96,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        4,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "fliperama_gabinete_96": {
+    "sheet": "props/fliperama_gabinete_96.png",
+    "size": [
+      72,
+      112
+    ],
+    "anchor_x": 0,
+    "anchor_y": 112,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        2,
+        2
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "hospital_banco_96": {
+    "sheet": "props/hospital_banco_96.png",
+    "size": [
+      144,
+      88
+    ],
+    "anchor_x": 0,
+    "anchor_y": 88,
+    "solid_rects": [
+      [
+        0,
+        -1,
+        4,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "capacho": {
+    "sheet": "capacho.png",
+    "rect": null,
+    "size": [
+      52,
+      22
+    ],
+    "anchor_x": 0,
+    "anchor_y": 22,
+    "solid_rects": [],
+    "y_sort_offset": 0,
+    "ground_decal": true
+  },
+  "tv_nes": {
+    "sheet": "props/tv_nes.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_sega": {
+    "sheet": "props/tv_sega.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_sms": {
+    "sheet": "props/tv_sms.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_32x": {
+    "sheet": "props/tv_32x.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_gb": {
+    "sheet": "props/tv_gb.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_gba": {
+    "sheet": "props/tv_gba.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_gba_rosa": {
+    "sheet": "props/tv_gba_rosa.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "tv_gba_azul": {
+    "sheet": "props/tv_gba_azul.png",
+    "size": [
+      160,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 110,
+    "solid_rects": [
+      [
+        0,
+        0,
+        5,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      68,
+      -72,
+      88
+    ]
+  },
+  "jp_akihabara_loja": {
+    "sheet": "cidade/jp_akihabara_loja.png",
+    "rect": null,
+    "size": [
+      224,
+      257
+    ],
+    "anchor_x": 0,
+    "anchor_y": 257,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_ramen": {
+    "sheet": "cidade/jp_ramen.png",
+    "rect": null,
+    "size": [
+      192,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      48,
+      -48,
+      82
+    ]
+  },
+  "jp_arcade": {
+    "sheet": "cidade/jp_arcade.png",
+    "rect": null,
+    "size": [
+      224,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_narita": {
+    "sheet": "cidade/jp_narita.png",
+    "rect": null,
+    "size": [
+      224,
+      238
+    ],
+    "anchor_x": 0,
+    "anchor_y": 238,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_lock": {
+    "sheet": "cidade/jp_lock.png",
+    "rect": null,
+    "size": [
+      224,
+      216
+    ],
+    "anchor_x": 0,
+    "anchor_y": 216,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_bebidas": {
+    "sheet": "cidade/jp_bebidas.png",
+    "rect": null,
+    "size": [
+      38,
+      62
+    ],
+    "anchor_x": 0,
+    "anchor_y": 62,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "jp_correio": {
+    "sheet": "cidade/jp_correio.png",
+    "rect": null,
+    "size": [
+      19,
+      46
+    ],
+    "anchor_x": 0,
+    "anchor_y": 46,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "jp_guarda_chuvas": {
+    "sheet": "cidade/jp_guarda_chuvas.png",
+    "rect": null,
+    "size": [
+      29,
+      36
+    ],
+    "anchor_x": 0,
+    "anchor_y": 36,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "jp_chochin": {
+    "sheet": "cidade/jp_chochin.png",
+    "rect": null,
+    "size": [
+      32,
+      82
+    ],
+    "anchor_x": 0,
+    "anchor_y": 82,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      9,
+      -44,
+      60
+    ]
+  },
+  "jp_electric_norte": {
+    "sheet": "cidade/jp_electric_norte.png",
+    "rect": null,
+    "size": [
+      224,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_radio_kaikan": {
+    "sheet": "cidade/jp_radio_kaikan.png",
+    "rect": null,
+    "size": [
+      224,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_pecas_akiba": {
+    "sheet": "cidade/jp_pecas_akiba.png",
+    "rect": null,
+    "size": [
+      224,
+      251
+    ],
+    "anchor_x": 0,
+    "anchor_y": 251,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_potato_2f": {
+    "sheet": "cidade/jp_potato_2f.png",
+    "rect": null,
+    "size": [
+      224,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_konbini": {
+    "sheet": "cidade/jp_konbini.png",
+    "rect": null,
+    "size": [
+      224,
+      219
+    ],
+    "anchor_x": 0,
+    "anchor_y": 219,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -48,
+      82
+    ]
+  },
+  "jp_taito_2f": {
+    "sheet": "cidade/jp_taito_2f.png",
+    "rect": null,
+    "size": [
+      224,
+      262
+    ],
+    "anchor_x": 0,
+    "anchor_y": 262,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_hi_tech": {
+    "sheet": "cidade/jp_hi_tech.png",
+    "rect": null,
+    "size": [
+      224,
+      253
+    ],
+    "anchor_x": 0,
+    "anchor_y": 253,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_osaka_duelo": {
+    "sheet": "cidade/jp_osaka_duelo.png",
+    "rect": null,
+    "size": [
+      224,
+      247
+    ],
+    "anchor_x": 0,
+    "anchor_y": 247,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_cafe_retro": {
+    "sheet": "cidade/jp_cafe_retro.png",
+    "rect": null,
+    "size": [
+      224,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_trem": {
+    "sheet": "cidade/jp_trem.png",
+    "rect": null,
+    "size": [
+      224,
+      221
+    ],
+    "anchor_x": 0,
+    "anchor_y": 221,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_banho": {
+    "sheet": "cidade/jp_banho.png",
+    "rect": null,
+    "size": [
+      224,
+      231
+    ],
+    "anchor_x": 0,
+    "anchor_y": 231,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -48,
+      82
+    ]
+  },
+  "jp_estudio": {
+    "sheet": "cidade/jp_estudio.png",
+    "rect": null,
+    "size": [
+      224,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_santuario": {
+    "sheet": "cidade/jp_santuario.png",
+    "rect": null,
+    "size": [
+      224,
+      250
+    ],
+    "anchor_x": 0,
+    "anchor_y": 250,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      112,
+      -48,
+      82
+    ]
+  },
+  "jp_lanterna": {
+    "sheet": "cidade/jp_lanterna.png",
+    "rect": null,
+    "size": [
+      28,
+      62
+    ],
+    "anchor_x": 0,
+    "anchor_y": 62,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      13,
+      -38,
+      46
+    ]
+  },
+  "jp_raposa": {
+    "sheet": "cidade/jp_raposa.png",
+    "rect": null,
+    "size": [
+      21,
+      32
+    ],
+    "anchor_x": 0,
+    "anchor_y": 32,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "jp_torii": {
+    "sheet": "cidade/jp_torii.png",
+    "rect": null,
+    "size": [
+      192,
+      146
+    ],
+    "anchor_x": 0,
+    "anchor_y": 146,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "jp_hanafuda": {
+    "sheet": "cidade/jp_hanafuda.png",
+    "rect": null,
+    "size": [
+      224,
+      215
+    ],
+    "anchor_x": 0,
+    "anchor_y": 215,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_cha": {
+    "sheet": "cidade/jp_cha.png",
+    "rect": null,
+    "size": [
+      224,
+      211
+    ],
+    "anchor_x": 0,
+    "anchor_y": 211,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_bambu": {
+    "sheet": "cidade/jp_bambu.png",
+    "rect": null,
+    "size": [
+      224,
+      222
+    ],
+    "anchor_x": 0,
+    "anchor_y": 222,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_tower": {
+    "sheet": "cidade/jp_tower.png",
+    "rect": null,
+    "size": [
+      224,
+      274
+    ],
+    "anchor_x": 0,
+    "anchor_y": 274,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_harajuku": {
+    "sheet": "cidade/jp_harajuku.png",
+    "rect": null,
+    "size": [
+      224,
+      257
+    ],
+    "anchor_x": 0,
+    "anchor_y": 257,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_mix": {
+    "sheet": "cidade/jp_mix.png",
+    "rect": null,
+    "size": [
+      224,
+      263
+    ],
+    "anchor_x": 0,
+    "anchor_y": 263,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "jp_press": {
+    "sheet": "cidade/jp_press.png",
+    "rect": null,
+    "size": [
+      224,
+      264
+    ],
+    "anchor_x": 0,
+    "anchor_y": 264,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_casa_b": {
+    "sheet": "cidade/us_casa_b.png",
+    "rect": null,
+    "size": [
+      160,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      120,
+      -48,
+      82
+    ]
+  },
+  "us_midway": {
+    "sheet": "cidade/us_midway.png",
+    "rect": null,
+    "size": [
+      224,
+      253
+    ],
+    "anchor_x": 0,
+    "anchor_y": 253,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_diner": {
+    "sheet": "cidade/us_diner.png",
+    "rect": null,
+    "size": [
+      256,
+      212
+    ],
+    "anchor_x": 0,
+    "anchor_y": 212,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        8,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      128,
+      -48,
+      82
+    ]
+  },
+  "us_terminal": {
+    "sheet": "cidade/us_terminal.png",
+    "rect": null,
+    "size": [
+      224,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_jornais": {
+    "sheet": "cidade/us_jornais.png",
+    "rect": null,
+    "size": [
+      24,
+      42
+    ],
+    "anchor_x": 0,
+    "anchor_y": 42,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_hidrante": {
+    "sheet": "cidade/us_hidrante.png",
+    "rect": null,
+    "size": [
+      17,
+      30
+    ],
+    "anchor_x": 0,
+    "anchor_y": 30,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_correio": {
+    "sheet": "cidade/us_correio.png",
+    "rect": null,
+    "size": [
+      31,
+      46
+    ],
+    "anchor_x": 0,
+    "anchor_y": 46,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_parquimetro": {
+    "sheet": "cidade/us_parquimetro.png",
+    "rect": null,
+    "size": [
+      12,
+      46
+    ],
+    "anchor_x": 0,
+    "anchor_y": 46,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_sinal": {
+    "sheet": "cidade/us_sinal.png",
+    "rect": null,
+    "size": [
+      34,
+      130
+    ],
+    "anchor_x": 0,
+    "anchor_y": 130,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_lixeira": {
+    "sheet": "cidade/us_lixeira.png",
+    "rect": null,
+    "size": [
+      26,
+      38
+    ],
+    "anchor_x": 0,
+    "anchor_y": 38,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_deep_dish": {
+    "sheet": "cidade/us_deep_dish.png",
+    "rect": null,
+    "size": [
+      224,
+      236
+    ],
+    "anchor_x": 0,
+    "anchor_y": 236,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_chicago_l": {
+    "sheet": "cidade/us_chicago_l.png",
+    "rect": null,
+    "size": [
+      224,
+      244
+    ],
+    "anchor_x": 0,
+    "anchor_y": 244,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_porch_lan": {
+    "sheet": "cidade/us_porch_lan.png",
+    "rect": null,
+    "size": [
+      224,
+      251
+    ],
+    "anchor_x": 0,
+    "anchor_y": 251,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_mocap": {
+    "sheet": "cidade/us_mocap.png",
+    "rect": null,
+    "size": [
+      224,
+      246
+    ],
+    "anchor_x": 0,
+    "anchor_y": 246,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_placa": {
+    "sheet": "cidade/us_placa.png",
+    "rect": null,
+    "size": [
+      34,
+      98
+    ],
+    "anchor_x": 0,
+    "anchor_y": 98,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_d": {
+    "sheet": "cidade/us_casa_d.png",
+    "rect": null,
+    "size": [
+      224,
+      236
+    ],
+    "anchor_x": 0,
+    "anchor_y": 236,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      168,
+      -48,
+      82
+    ]
+  },
+  "us_e3_hall": {
+    "sheet": "cidade/us_e3_hall.png",
+    "rect": null,
+    "size": [
+      224,
+      271
+    ],
+    "anchor_x": 0,
+    "anchor_y": 271,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_gas": {
+    "sheet": "cidade/us_gas.png",
+    "rect": null,
+    "size": [
+      224,
+      229
+    ],
+    "anchor_x": 0,
+    "anchor_y": 229,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      4,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      160,
+      -48,
+      82
+    ]
+  },
+  "us_west_hall": {
+    "sheet": "cidade/us_west_hall.png",
+    "rect": null,
+    "size": [
+      224,
+      264
+    ],
+    "anchor_x": 0,
+    "anchor_y": 264,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_south_hall": {
+    "sheet": "cidade/us_south_hall.png",
+    "rect": null,
+    "size": [
+      224,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_la_press": {
+    "sheet": "cidade/us_la_press.png",
+    "rect": null,
+    "size": [
+      224,
+      244
+    ],
+    "anchor_x": 0,
+    "anchor_y": 244,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_garage": {
+    "sheet": "cidade/us_garage.png",
+    "rect": null,
+    "size": [
+      224,
+      215
+    ],
+    "anchor_x": 0,
+    "anchor_y": 215,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_pier": {
+    "sheet": "cidade/us_pier.png",
+    "rect": null,
+    "size": [
+      224,
+      232
+    ],
+    "anchor_x": 0,
+    "anchor_y": 232,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_venice": {
+    "sheet": "cidade/us_venice.png",
+    "rect": null,
+    "size": [
+      224,
+      206
+    ],
+    "anchor_x": 0,
+    "anchor_y": 206,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_poste": {
+    "sheet": "cidade/us_poste.png",
+    "rect": null,
+    "size": [
+      42,
+      128
+    ],
+    "anchor_x": 0,
+    "anchor_y": 128,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "lamp_light": [
+      31,
+      -97,
+      100
+    ]
+  },
+  "us_banco": {
+    "sheet": "cidade/us_banco.png",
+    "rect": null,
+    "size": [
+      64,
+      44
+    ],
+    "anchor_x": 0,
+    "anchor_y": 44,
+    "solid_rects": [
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_mall": {
+    "sheet": "cidade/us_mall.png",
+    "rect": null,
+    "size": [
+      224,
+      256
+    ],
+    "anchor_x": 0,
+    "anchor_y": 256,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_times": {
+    "sheet": "cidade/us_times.png",
+    "rect": null,
+    "size": [
+      224,
+      275
+    ],
+    "anchor_x": 0,
+    "anchor_y": 275,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_flagship": {
+    "sheet": "cidade/us_flagship.png",
+    "rect": null,
+    "size": [
+      224,
+      271
+    ],
+    "anchor_x": 0,
+    "anchor_y": 271,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_casa_c": {
+    "sheet": "cidade/us_casa_c.png",
+    "rect": null,
+    "size": [
+      192,
+      246
+    ],
+    "anchor_x": 0,
+    "anchor_y": 246,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      56,
+      -48,
+      82
+    ]
+  },
+  "us_studio": {
+    "sheet": "cidade/us_studio.png",
+    "rect": null,
+    "size": [
+      224,
+      259
+    ],
+    "anchor_x": 0,
+    "anchor_y": 259,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_cafe": {
+    "sheet": "cidade/us_cafe.png",
+    "rect": null,
+    "size": [
+      224,
+      214
+    ],
+    "anchor_x": 0,
+    "anchor_y": 214,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_dev": {
+    "sheet": "cidade/us_dev.png",
+    "rect": null,
+    "size": [
+      224,
+      280
+    ],
+    "anchor_x": 0,
+    "anchor_y": 280,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_retro": {
+    "sheet": "cidade/us_retro.png",
+    "rect": null,
+    "size": [
+      224,
+      235
+    ],
+    "anchor_x": 0,
+    "anchor_y": 235,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_night": {
+    "sheet": "cidade/us_night.png",
+    "rect": null,
+    "size": [
+      224,
+      265
+    ],
+    "anchor_x": 0,
+    "anchor_y": 265,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0,
+    "door_trigger": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "lamp_light": [
+      96,
+      -48,
+      82
+    ]
+  },
+  "us_casa_a": {
+    "sheet": "cidade/us_casa_a.png",
+    "rect": null,
+    "size": [
+      224,
+      221
+    ],
+    "anchor_x": 0,
+    "anchor_y": 221,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_e": {
+    "sheet": "cidade/us_casa_e.png",
+    "rect": null,
+    "size": [
+      160,
+      217
+    ],
+    "anchor_x": 0,
+    "anchor_y": 217,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        5,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_f": {
+    "sheet": "cidade/us_casa_f.png",
+    "rect": null,
+    "size": [
+      192,
+      275
+    ],
+    "anchor_x": 0,
+    "anchor_y": 275,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_g": {
+    "sheet": "cidade/us_casa_g.png",
+    "rect": null,
+    "size": [
+      192,
+      224
+    ],
+    "anchor_x": 0,
+    "anchor_y": 224,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_h": {
+    "sheet": "cidade/us_casa_h.png",
+    "rect": null,
+    "size": [
+      224,
+      234
+    ],
+    "anchor_x": 0,
+    "anchor_y": 234,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        7,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "us_casa_i": {
+    "sheet": "cidade/us_casa_i.png",
+    "rect": null,
+    "size": [
+      192,
+      242
+    ],
+    "anchor_x": 0,
+    "anchor_y": 242,
+    "solid_rects": [
+      [
+        0,
+        -2,
+        6,
+        3
+      ]
+    ],
+    "y_sort_offset": 0
+  },
+  "frente_taipa_mangueira": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      0,
+      208,
+      231
+    ],
+    "size": [
+      207,
+      230
+    ],
+    "anchor_x": 4,
+    "anchor_y": 231,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_mangueira": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      209,
+      0,
+      271,
+      224
+    ],
+    "size": [
+      270,
+      223
+    ],
+    "anchor_x": 10,
+    "anchor_y": 224,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_konbini_caqui": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      481,
+      0,
+      173,
+      206
+    ],
+    "size": [
+      172,
+      205
+    ],
+    "anchor_x": 2,
+    "anchor_y": 205,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_sobrado_cajueiro": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      655,
+      0,
+      173,
+      196
+    ],
+    "size": [
+      172,
+      195
+    ],
+    "anchor_x": 18,
+    "anchor_y": 194,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_diner_cesta": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      829,
+      0,
+      79,
+      166
+    ],
+    "size": [
+      78,
+      165
+    ],
+    "anchor_x": 23,
+    "anchor_y": 171,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_armazem_mesa": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      909,
+      0,
+      193,
+      160
+    ],
+    "size": [
+      192,
+      159
+    ],
+    "anchor_x": 0,
+    "anchor_y": 154,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_rede": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      232,
+      165,
+      147
+    ],
+    "size": [
+      164,
+      146
+    ],
+    "anchor_x": 25,
+    "anchor_y": 150,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_machiya_bordo": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      166,
+      232,
+      127,
+      135
+    ],
+    "size": [
+      126,
+      134
+    ],
+    "anchor_x": 31,
+    "anchor_y": 145,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_mesa_sala": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      294,
+      232,
+      142,
+      134
+    ],
+    "size": [
+      141,
+      133
+    ],
+    "anchor_x": 30,
+    "anchor_y": 125,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_poste_a": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      437,
+      232,
+      14,
+      129
+    ],
+    "size": [
+      13,
+      128
+    ],
+    "anchor_x": 22,
+    "anchor_y": 120,
+    "solid_rects": [],
+    "y_sort_offset": 6
+  },
+  "frente_taipa_poste_b": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      452,
+      232,
+      13,
+      129
+    ],
+    "size": [
+      12,
+      128
+    ],
+    "anchor_x": 23,
+    "anchor_y": 120,
+    "solid_rects": [],
+    "y_sort_offset": 6
+  },
+  "frente_taipa_poco": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      466,
+      232,
+      133,
+      128
+    ],
+    "size": [
+      132,
+      127
+    ],
+    "anchor_x": 0,
+    "anchor_y": 138,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_sobrado_casinha": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      600,
+      232,
+      114,
+      126
+    ],
+    "size": [
+      113,
+      125
+    ],
+    "anchor_x": 5,
+    "anchor_y": 132,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_varal": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      715,
+      232,
+      196,
+      122
+    ],
+    "size": [
+      195,
+      121
+    ],
+    "anchor_x": 12,
+    "anchor_y": 137,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_us_bordo": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      912,
+      232,
+      90,
+      122
+    ],
+    "size": [
+      89,
+      121
+    ],
+    "anchor_x": 13,
+    "anchor_y": 140,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_sobrado_mesa_sala": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      1003,
+      232,
+      147,
+      115
+    ],
+    "size": [
+      146,
+      114
+    ],
+    "anchor_x": 23,
+    "anchor_y": 117,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_sobrado_varal": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      380,
+      208,
+      113
+    ],
+    "size": [
+      207,
+      112
+    ],
+    "anchor_x": 0,
+    "anchor_y": 120,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_machiya_mesa": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      209,
+      380,
+      198,
+      112
+    ],
+    "size": [
+      197,
+      111
+    ],
+    "anchor_x": 3,
+    "anchor_y": 111,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_konbini_balcao": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      408,
+      380,
+      265,
+      111
+    ],
+    "size": [
+      264,
+      110
+    ],
+    "anchor_x": 0,
+    "anchor_y": 108,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_diner_balcao": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      494,
+      643,
+      111
+    ],
+    "size": [
+      642,
+      110
+    ],
+    "anchor_x": 1,
+    "anchor_y": 82,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_sobrado_mesa": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      644,
+      494,
+      176,
+      108
+    ],
+    "size": [
+      175,
+      107
+    ],
+    "anchor_x": 24,
+    "anchor_y": 109,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_varal": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      821,
+      494,
+      173,
+      102
+    ],
+    "size": [
+      172,
+      101
+    ],
+    "anchor_x": 22,
+    "anchor_y": 101,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_mesa_cozinha": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      606,
+      172,
+      101
+    ],
+    "size": [
+      171,
+      100
+    ],
+    "anchor_x": 21,
+    "anchor_y": 100,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_konbini_entrada": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      173,
+      606,
+      219,
+      97
+    ],
+    "size": [
+      218,
+      96
+    ],
+    "anchor_x": 27,
+    "anchor_y": 99,
+    "solid_rects": [],
+    "y_sort_offset": -5
+  },
+  "frente_armazem_balcao": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      393,
+      606,
+      200,
+      83
+    ],
+    "size": [
+      199,
+      82
+    ],
+    "anchor_x": 31,
+    "anchor_y": 83,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_machiya_balcao": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      594,
+      606,
+      195,
+      81
+    ],
+    "size": [
+      194,
+      80
+    ],
+    "anchor_x": 1,
+    "anchor_y": 78,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_ramen_bicicleta": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      790,
+      606,
+      121,
+      80
+    ],
+    "size": [
+      120,
+      79
+    ],
+    "anchor_x": 29,
+    "anchor_y": 68,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_diner_bancada": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      912,
+      606,
+      195,
+      80
+    ],
+    "size": [
+      194,
+      79
+    ],
+    "anchor_x": 1,
+    "anchor_y": 75,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_mesa": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      0,
+      708,
+      98,
+      75
+    ],
+    "size": [
+      97,
+      74
+    ],
+    "anchor_x": 0,
+    "anchor_y": 72,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_banco": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      99,
+      708,
+      101,
+      73
+    ],
+    "size": [
+      100,
+      72
+    ],
+    "anchor_x": 2,
+    "anchor_y": 72,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_machiya_lanterna": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      201,
+      708,
+      40,
+      73
+    ],
+    "size": [
+      39,
+      72
+    ],
+    "anchor_x": 4,
+    "anchor_y": 77,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_vasos": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      242,
+      708,
+      101,
+      69
+    ],
+    "size": [
+      100,
+      68
+    ],
+    "anchor_x": 2,
+    "anchor_y": 66,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_lenha": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      344,
+      708,
+      115,
+      45
+    ],
+    "size": [
+      114,
+      44
+    ],
+    "anchor_x": 16,
+    "anchor_y": 44,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_casa_us_cerca": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      460,
+      708,
+      473,
+      45
+    ],
+    "size": [
+      472,
+      44
+    ],
+    "anchor_x": 0,
+    "anchor_y": 14,
+    "solid_rects": [],
+    "y_sort_offset": 32
+  },
+  "frente_machiya_moita": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      934,
+      708,
+      58,
+      43
+    ],
+    "size": [
+      57,
+      42
+    ],
+    "anchor_x": 22,
+    "anchor_y": 43,
+    "solid_rects": [],
+    "y_sort_offset": 0
+  },
+  "frente_taipa_verga": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      993,
+      708,
+      97,
+      31
+    ],
+    "size": [
+      96,
+      30
+    ],
+    "anchor_x": 16,
+    "anchor_y": 128,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "frente_taipa_cesto": {
+    "sheet": "casas/frentes.png",
+    "rect": [
+      1091,
+      708,
+      44,
+      25
+    ],
+    "size": [
+      43,
+      24
+    ],
+    "anchor_x": 14,
+    "anchor_y": 24,
+    "solid_rects": [],
+    "y_sort_offset": -3
+  },
+  "mural_quarto": {
+    "sheet": "decor.png",
+    "rect": [
+      630,
+      260,
+      310,
+      351
+    ],
+    "size": [
+      64,
+      52
+    ],
+    "anchor_x": 0,
+    "anchor_y": 44,
+    "solid_rects": [
+      [
+        0,
+        0,
+        2,
+        1
+      ]
+    ],
+    "y_sort_offset": 0,
+    "ground_decal": false
+  }
+}

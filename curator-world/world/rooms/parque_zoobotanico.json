@@ -1,0 +1,343 @@
+{
+  "key": "parque_zoobotanico",
+  "pt": "Parque Zoobotânico · Zona Leste",
+  "en": "Teresina Botanical Park · East",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "grass",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "river_poti",
+      4,
+      0,
+      36,
+      6
+    ],
+    [
+      "cement",
+      0,
+      8,
+      14,
+      13
+    ],
+    [
+      "grass",
+      0,
+      21,
+      14,
+      9
+    ],
+    [
+      "road",
+      0,
+      13,
+      7,
+      5
+    ],
+    [
+      "estacionamento",
+      7,
+      12,
+      6,
+      7
+    ],
+    [
+      "dirt",
+      14,
+      14,
+      23,
+      3
+    ],
+    [
+      "dirt",
+      21,
+      10,
+      10,
+      5
+    ],
+    [
+      "dirt",
+      33,
+      16,
+      3,
+      9
+    ],
+    [
+      "dirt",
+      17,
+      23,
+      19,
+      3
+    ],
+    [
+      "dirt",
+      17,
+      16,
+      3,
+      8
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "mirante_rio",
+      "x": 22,
+      "y": 9,
+      "interaction": {
+        "label": "Mirante das Araras / Macaw Lookout",
+        "nodes": [
+          "zoobotanico_info"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 20,
+      "y": 13
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 14
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 23,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 22
+    },
+    {
+      "prop_id": "uno",
+      "x": 8,
+      "y": 14
+    },
+    {
+      "prop_id": "palm",
+      "x": 5,
+      "y": 8
+    },
+    {
+      "prop_id": "palm",
+      "x": 9,
+      "y": 7
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "prop_id": "palm",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 16,
+      "y": 8
+    },
+    {
+      "prop_id": "palm",
+      "x": 20,
+      "y": 7
+    },
+    {
+      "prop_id": "palm",
+      "x": 31,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "palm",
+      "x": 37,
+      "y": 7
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 34,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 16,
+      "y": 11
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 34,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 37,
+      "y": 13
+    },
+    {
+      "prop_id": "palm",
+      "x": 22,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 23,
+      "y": 20
+    },
+    {
+      "prop_id": "palm",
+      "x": 29,
+      "y": 19
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 29,
+      "y": 21
+    },
+    {
+      "prop_id": "palm",
+      "x": 22,
+      "y": 21
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 35,
+      "y": 19
+    },
+    {
+      "prop_id": "palm",
+      "x": 38,
+      "y": 23
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 34,
+      "y": 27
+    },
+    {
+      "prop_id": "palm",
+      "x": 33,
+      "y": 28
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 28
+    },
+    {
+      "prop_id": "palm",
+      "x": 25,
+      "y": 28
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 19,
+      "y": 28
+    },
+    {
+      "prop_id": "palm",
+      "x": 17,
+      "y": 28
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 11,
+      "y": 27
+    },
+    {
+      "prop_id": "palm",
+      "x": 9,
+      "y": 28
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 3,
+      "y": 27
+    },
+    {
+      "prop_id": "palm",
+      "x": 1,
+      "y": 28
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 0,
+      "y": 23
+    },
+    {
+      "prop_id": "palm",
+      "x": 7,
+      "y": 23
+    },
+    {
+      "prop_id": "palm",
+      "x": 12,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "ufpi",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 18,
+      "y": 15,
+      "w": 3,
+      "h": 1,
+      "label": "Trilha das Carnaúbas / Nature Trail",
+      "nodes": [
+        "zoobotanico_info"
+      ]
+    }
+  ],
+  "lanes": [],
+  "weather": "street",
+  "land": "br"
+}

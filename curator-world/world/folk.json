@@ -1,0 +1,41 @@
+{
+ "ramps": {
+  "skin": ["926042 d09c70 f0c496", "90542e b87442 d8945c", "6c3a20 985a32 ba7646", "542e1e 74442a 945a38", "3e241c 5a3626 744830", "a67056 e4b28c fcd8b6"],
+  "hair": ["1e161e 2e242c 463a42", "241616 3e2820 5c3e2e", "4a2618 703e22 965c32", "966428 c69242 e8c06c", "70707a 9c9ca6 c8c8d0", "bab6ba dad8da f4f4f6"],
+  "top": ["781e22 b8302e e05446", "1e3c78 3060b0 568cd6", "185c42 26885c 50b47e", "be8818 e8b42c fad860", "aaaab8 d8d8e2 f8f8fa", "2c2c38 424252 606072", "b4541e e07830 f6a058", "683878 9254a4 ba80c8", "b05470 de7e98 f6acbe", "287c88 40a8b0 74ced0", "7a563a a67c56 cca67a", "8296be a8bee2 ccdcf4", "601830 8c2642 b4465e", "465628 6c803a 96aa56"],
+  "low": ["1e2c54 2e447a 4c66a0", "22222c 343442 4e4e5e", "8c6c48 ba986c d8bc92", "5c3c2c 805840 a07456", "9c9ca8 c8c8d2 ececf0", "344a34 4e6a48 6e8c62", "54607c 7888a6 a0b0ca", "68242e 92343c b85456"],
+  "shoe": ["686a7a b2b6c4 f4f4f8", "1e1c24 34323c 54525e", "42281c 64402a 8a5e3e", "781c22 b42e30 e05c54", "1a366c 2e58a4 5c88ce"],
+  "trim": ["966830 cea054 eecc82", "1c1822 3c3846 96bed2", "5c3c2c 805840 a07456", "aaaab8 d8d8e2 f8f8fa", "1e6e3c 3ca454 78cc78", "c42830 e44848 f8786e"]
+ },
+ "gaits": {
+  "normal": [34, 24, 1, 40],
+  "kid": [26, 20, 2, 24],
+  "stroll": [44, 24, 1, 90],
+  "elder": [56, 18, 0, 120],
+  "hurry": [24, 28, 1, 10],
+  "laden": [42, 20, 1, 60]
+ },
+ "names": {
+  "br": {
+   "man": ["Chico", "Edmilson", "Wellington", "Marcos", "Francisco", "Cícero", "Jailson", "Ivan", "Neto", "Gilvan", "Assis", "Robério"],
+   "woman": ["Rosângela", "Francisca", "Conceição", "Marlene", "Jaqueline", "Teresa", "Ivone", "Patrícia", "Luzia", "Deusa", "Cleide", "Vanessa"],
+   "boy": ["Wesley", "Rafinha", "Dudu", "Igor", "Nando", "Bruninho", "Danilo", "Vitinho", "Léo", "Gabriel", "Caio", "Marquinhos"],
+   "girl": ["Aninha", "Letícia", "Bruna", "Tainá", "Raíssa", "Camila", "Lara", "Fabiana", "Jéssica", "Mirela", "Duda", "Priscila"],
+   "oldman": ["Seu Osmar", "Seu Expedito", "Seu Zuza", "Seu Benedito", "Seu Lourival", "Seu Domingos", "Seu Adão", "Seu Joca"],
+   "oldwoman": ["Dona Nilza", "Dona Zefa", "Dona Carmelita", "Dona Alzira", "Dona Maroca", "Dona Eunice", "Dona Tetê", "Dona Odete"]},
+  "jp": {
+   "man": ["Takeshi", "Hiroshi", "Daisuke", "Satoru", "Koji", "Makoto"],
+   "woman": ["Naoko", "Keiko", "Ayumi", "Megumi", "Yoko", "Rie"],
+   "boy": ["Shota", "Kenta", "Yuta", "Daiki", "Ryo", "Sho"],
+   "girl": ["Mai", "Aoi", "Miki", "Rina", "Saki", "Emi"],
+   "oldman": ["Sr. Tanaka|Mr. Tanaka", "Sr. Mori|Mr. Mori", "Sr. Ueda|Mr. Ueda"],
+   "oldwoman": ["Sra. Sato|Mrs. Sato", "Sra. Ito|Mrs. Ito", "Sra. Kubo|Mrs. Kubo"]},
+  "us": {
+   "man": ["Mike", "Dave", "Carlos", "Steve", "Jamal", "Greg"],
+   "woman": ["Karen", "Denise", "Lisa", "Monica", "Tanya", "Sue"],
+   "boy": ["Tyler", "Josh", "Kevin", "Andre", "Matt", "Zack"],
+   "girl": ["Ashley", "Megan", "Brittany", "Keisha", "Jenny", "Nicole"],
+   "oldman": ["Sr. Walker|Mr. Walker", "Sr. Brooks|Mr. Brooks", "Sr. Nolan|Mr. Nolan"],
+   "oldwoman": ["Sra. Parker|Mrs. Parker", "Sra. Diaz|Mrs. Diaz", "Sra. Quinn|Mrs. Quinn"]}
+ }
+}

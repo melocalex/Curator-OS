@@ -1,0 +1,215 @@
+{
+  "key": "ufpi",
+  "pt": "UFPI · Campus Ininga",
+  "en": "UFPI University · Ininga Campus",
+  "indoor": 0,
+  "w": 1280,
+  "h": 768,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      8,
+      8,
+      24,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "ufpi_ininga",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "biblioteca_ufpi",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 25,
+      "y": 11
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 29,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 18,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        11,
+        1,
+        9
+      ],
+      "to": "ponte_estaiada",
+      "arrival": [
+        38,
+        10,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "parque_zoobotanico",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 25,
+      "y": 12,
+      "w": 2,
+      "h": 1,
+      "label": "Parada 405 · UFPI Ininga / Bus 405 · UFPI Campus",
+      "nodes": [
+        "horario_405"
+      ]
+    },
+    {
+      "x": 15,
+      "y": 11,
+      "actor": "sofia",
+      "motion": "idle",
+      "facing": 2,
+      "pace": 2,
+      "label": "Universitária / UFPI Student",
+      "nodes": [
+        "ufpi_estudante"
+      ],
+      "hours": [
+        7,
+        13
+      ]
+    },
+    {
+      "x": 16,
+      "y": 12,
+      "actor": "estudante_ufpi_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        12
+      ],
+      "label": "Camila · UFPI / Camila",
+      "nodes": [
+        "estudante_ufpi_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street",
+  "wind": 2
+}

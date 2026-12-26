@@ -1,0 +1,80 @@
+{
+  "key": "sorveteria",
+  "pt": "Sorveteria Frei Serafim",
+  "en": "Frei Serafim Ice Cream",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_sorveteria",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        14,
+        4,
+        1
+      ],
+      "to": "frei_serafim",
+      "arrival": [
+        15,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "bebidas",
+      "x": 3,
+      "y": 6
+    },
+    {
+      "prop_id": "mesa",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "prop_id": "mesa",
+      "x": 13,
+      "y": 11
+    }
+  ],
+  "spots": [
+    {
+      "x": 7,
+      "y": 7,
+      "w": 4,
+      "h": 1,
+      "label": "Picolé de Buriti / Buriti Popsicle",
+      "nodes": [
+        "sorvete_buriti"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "w": 5,
+      "h": 1,
+      "label": "Taça de Bacuri / Bacuri Sundae",
+      "nodes": [
+        "sorvete_taca"
+      ]
+    }
+  ]
+}

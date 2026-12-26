@@ -1,0 +1,206 @@
+{
+  "key": "csu_fundos",
+  "pt": "Fundos do CSU",
+  "en": "Behind CSU",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "garden",
+      1,
+      12,
+      8,
+      3
+    ],
+    [
+      "garden",
+      1,
+      17,
+      8,
+      3
+    ],
+    [
+      "quadra",
+      12,
+      12,
+      16,
+      8
+    ],
+    [
+      "garden",
+      31,
+      12,
+      8,
+      3
+    ],
+    [
+      "garden",
+      31,
+      17,
+      8,
+      3
+    ]
+  ],
+  "doors": [],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "casa_c2",
+      "x": 1,
+      "y": 8,
+      "link": [
+        "csu_liga",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "casa_c",
+      "x": 9,
+      "y": 8,
+      "link": [
+        "csu_radio",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "csu_parque",
+      "x": 17,
+      "y": 8,
+      "link": [
+        "csu_interno",
+        1,
+        10,
+        0
+      ]
+    },
+    {
+      "prop_id": "casa_m11",
+      "x": 29,
+      "y": 8,
+      "link": [
+        "csu_final",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "cajuina",
+      "x": 36,
+      "y": 9,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "csu_fundos_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 2,
+      "y": 14
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 14
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 33,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 29,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_csu_fundos",
+      "x": 29,
+      "y": 16,
+      "label": "Zeca",
+      "nodes": [
+        "csu_fundos_caso",
+        "csu_fundos_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "label": "Clube da Liga / League Club",
+      "nodes": [
+        "csu_fundos_liga"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "label": "Rádio da praça / Square Radio",
+      "nodes": [
+        "csu_fundos_radio"
+      ]
+    },
+    {
+      "x": 30,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "label": "Sala da revanche / Rematch Room",
+      "nodes": [
+        "csu_fundos_final"
+      ]
+    }
+  ]
+}

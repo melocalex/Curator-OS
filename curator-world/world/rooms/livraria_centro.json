@@ -1,0 +1,106 @@
+{
+  "key": "livraria_centro",
+  "pt": "Livraria & Sebo Rio Branco",
+  "en": "Rio Branco Book & Magazine Shop",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_biblioteca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        18,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "loja_counter",
+      "x": 7,
+      "y": 7,
+      "interaction": {
+        "label": "Balcão do Sebo / Bookshop Desk",
+        "nodes": [
+          "livraria_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "rack",
+      "x": 16,
+      "y": 10
+    },
+    {
+      "prop_id": "fan_table",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "prop_id": "bookshelf_boombox",
+      "x": 1,
+      "y": 10,
+      "interaction": {
+        "label": "Detonados 1996 / 1996 Guides",
+        "nodes": [
+          "livraria_guias"
+        ]
+      }
+    },
+    {
+      "prop_id": "wicker_chair",
+      "x": 14,
+      "y": 7
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "actor": "sofia",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Sofia",
+      "nodes": [
+        "livraria_balcao"
+      ],
+      "pace": 0,
+      "hours": [
+        13,
+        17
+      ]
+    }
+  ]
+}

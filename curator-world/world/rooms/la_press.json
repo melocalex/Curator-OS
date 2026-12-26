@@ -1,0 +1,69 @@
+{
+  "key": "la_press",
+  "pt": "Sala de imprensa",
+  "en": "Press Room",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_biblioteca",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "la_oeste",
+      "arrival": [
+        10,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_la_press",
+      "x": 15,
+      "y": 9,
+      "label": "Pat",
+      "nodes": [
+        "la_press_caso",
+        "la_press_fim"
+      ],
+      "hours": [
+        9,
+        21
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 12,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "la_press_pista"
+      ]
+    }
+  ],
+  "region": "us"
+}

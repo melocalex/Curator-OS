@@ -1,0 +1,5 @@
+{
+  "street": {"rain": {"hours": [15, 17], "strength": 2}, "leaves": true, "fireflies": true},
+  "inside": {"dust": true},
+  "sheltered": {"wind": 0, "leaves": false, "fireflies": false}
+}

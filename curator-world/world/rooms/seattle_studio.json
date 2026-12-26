@@ -1,0 +1,61 @@
+{
+  "key": "seattle_studio",
+  "pt": "Estúdio de Seattle · 2000–2008",
+  "en": "Seattle Dev Studio · 2000–2008",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_campus",
+      "arrival": [
+        9,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 10,
+      "y": 3,
+      "w": 2,
+      "h": 1,
+      "label": "Estação 2006 · Mundos Abertos / 2006 Open-World Devkit",
+      "nodes": [
+        "us_seattle_studio_06"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "gba_advance_wars",
+    "gba_metroid_fusion",
+    "gba_warioware_inc_mega_microgame",
+    "snes_killer_instinct"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "key": "fliperama",
+  "pt": "Fliperama do Centro",
+  "en": "Downtown Arcade",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_fliperama_galeria",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        12,
+        26,
+        3,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 18,
+      "y": 14,
+      "w": 1,
+      "h": 1,
+      "actor": "zeca",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Zeca · Fliperama",
+      "nodes": [
+        "fliper_fichas"
+      ],
+      "pace": 0,
+      "hours": [
+        15,
+        23
+      ]
+    },
+    {
+      "label": "Pancadaria & Faroeste / Brawlers & Cowboys",
+      "x": 10,
+      "y": 22,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "fliper_acao"
+      ]
+    },
+    {
+      "label": "Máquina de Luta / Fighter Cab",
+      "x": 3,
+      "y": 22,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "fliper_luta"
+      ]
+    },
+    {
+      "label": "Balcão de Fichas & Jogos / Tokens & Games",
+      "x": 20,
+      "y": 13,
+      "w": 5,
+      "h": 2,
+      "nodes": [
+        "fliper_fichas"
+      ]
+    }
+  ],
+  "arcade": [
+    "snes_street_fighter_ii",
+    "snes_mortal_kombat_ii",
+    "snes_final_fight",
+    "snes_captain_commando",
+    "nes_pac_man",
+    "nes_galaga",
+    "snes_sunset_riders",
+    "snes_teenage_mutant_ninja_turtles_iv_turtles_in",
+    "sega_golden_axe",
+    "snes_samurai_shodown",
+    "snes_fatal_fury_special",
+    "snes_art_of_fighting",
+    "snes_ultimate_mortal_kombat_3",
+    "snes_nba_jam",
+    "sega_outrun",
+    "sega_super_hang_on",
+    "nes_1943_the_battle_of_midway",
+    "nes_double_dragon",
+    "snes_knights_of_the_round",
+    "sega_altered_beast",
+    "sega_ghouls_n_ghosts",
+    "SMS_shinobi",
+    "snes_bust_a_move"
+  ]
+}

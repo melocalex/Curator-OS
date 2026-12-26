@@ -1,0 +1,175 @@
+{
+  "key": "feira_troca",
+  "pt": "Beco da Troca-Troca · Relíquias 96",
+  "en": "Troca-Troca Alley · 96 Relics",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    17
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "plaza",
+      2,
+      7,
+      36,
+      16
+    ],
+    [
+      "river_parnaiba",
+      5,
+      24,
+      35,
+      6
+    ],
+    [
+      "garden",
+      0,
+      24,
+      8,
+      6
+    ],
+    [
+      "bridge_rail",
+      8,
+      24,
+      32,
+      1
+    ],
+    [
+      "road",
+      34,
+      10,
+      6,
+      5
+    ],
+    [
+      "estacionamento",
+      27,
+      9,
+      7,
+      7
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "troca_troca_stall",
+      "x": 12,
+      "y": 7,
+      "interaction": {
+        "label": "Relíquias da Troca-Troca / 96 Relics",
+        "nodes": [
+          "dona_raimunda_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "troca_troca_stall",
+      "x": 24,
+      "y": 7,
+      "interaction": {
+        "label": "Banca de Trocas / Barter Stall",
+        "nodes": [
+          "raimunda_reliquia"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 6,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 31,
+      "y": 16
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 14
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        7,
+        1,
+        17
+      ],
+      "to": "troca_troca",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        17
+      ],
+      "to": "arena_shows",
+      "arrival": [
+        38,
+        7,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 14,
+      "y": 12,
+      "actor": "dona_raimunda",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        13,
+        20
+      ],
+      "label": "Dona Raimunda do Leque / Dona Raimunda",
+      "nodes": [
+        "dona_raimunda_fala"
+      ]
+    }
+  ]
+}

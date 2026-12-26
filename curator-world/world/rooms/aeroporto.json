@@ -1,0 +1,184 @@
+{
+  "key": "aeroporto",
+  "pt": "Aeroporto de Teresina · Zona Norte",
+  "en": "Teresina Airport · North Zone",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      10,
+      8,
+      18,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "aeroporto_teresina",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "saguao_aeroporto",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 34,
+      "y": 8
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 20,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "mirante",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "mercado_mafua",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 25,
+      "y": 11,
+      "w": 2,
+      "h": 1,
+      "label": "Torre de Controle / Control Tower",
+      "nodes": [
+        "aeroporto_torre"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "actor": "taxista_96",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        6,
+        22
+      ],
+      "label": "Taxista Evaldo · Aeroporto / Taxi Evaldo",
+      "nodes": [
+        "taxista_96_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

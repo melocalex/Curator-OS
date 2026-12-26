@@ -1,0 +1,287 @@
+{
+  "key": "osaka_den",
+  "pt": "Osaka · Den Den Town",
+  "en": "Osaka · Den Den Town",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "jp",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      4,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      18,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      32,
+      13,
+      2,
+      5
+    ],
+    [
+      "river_poti",
+      0,
+      21,
+      40,
+      3
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "osaka_canal",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "osaka_canal",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "jp_taito_2f",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "taito_2f",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_hi_tech",
+      "x": 7,
+      "y": 8,
+      "link": [
+        "hi_tech",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_osaka_duelo",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "osaka_duelo",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_cafe_retro",
+      "x": 21,
+      "y": 8,
+      "link": [
+        "cafe_retro",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_trem",
+      "x": 28,
+      "y": 8,
+      "link": [
+        "kyoto_trem",
+        13,
+        6,
+        0
+      ]
+    },
+    {
+      "prop_id": "rosa",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 23,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 37,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 35,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 27,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 30,
+      "y": 12
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 21,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 19
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 36,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "osaka_den_pista"
+        ]
+      }
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_osaka_den",
+      "x": 25,
+      "y": 10,
+      "label": "Kota",
+      "nodes": [
+        "osaka_den_caso",
+        "osaka_den_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "label": "Estação de Osaka / Osaka Station",
+      "x": 28,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "trem_osaka"
+      ]
+    }
+  ],
+  "region": "jp"
+}

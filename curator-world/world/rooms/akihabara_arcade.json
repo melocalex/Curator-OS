@@ -1,0 +1,75 @@
+{
+  "key": "akihabara_arcade",
+  "pt": "Taito Game Center · Akihabara (JP)",
+  "en": "Taito Game Center · Akihabara (JP)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        15,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "jp_hunter",
+      "label": "Eco 1994 · Caçadora (JP) / 1994 Galactic Hunter (JP)",
+      "nodes": [
+        "jp_taito_94"
+      ]
+    }
+  ],
+  "region": "jp",
+  "arcade": [
+    "SMS_bubble_bobble",
+    "snes_darius_twin",
+    "nes_elevator_action",
+    "nes_arkanoid",
+    "snes_bust_a_move",
+    "SMS_taito_chase_h_q",
+    "snes_space_invaders",
+    "nes_galaga",
+    "nes_pac_man",
+    "nes_dig_dug",
+    "nes_xevious",
+    "nes_mappy",
+    "SMS_operation_wolf",
+    "snes_street_fighter_ii",
+    "snes_samurai_shodown",
+    "snes_fatal_fury_special",
+    "snes_parodius",
+    "snes_gradius_iii",
+    "snes_final_fight"
+  ]
+}

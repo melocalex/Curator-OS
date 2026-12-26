@@ -1,0 +1,230 @@
+{
+  "key": "arena_shows",
+  "pt": "Arena de Shows · Potycabana",
+  "en": "Potycabana Concert Arena",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    7,
+    40,
+    17
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "plaza",
+      2,
+      7,
+      36,
+      16
+    ],
+    [
+      "road",
+      0,
+      10,
+      6,
+      5
+    ],
+    [
+      "estacionamento",
+      6,
+      9,
+      7,
+      7
+    ],
+    [
+      "river_poti",
+      0,
+      24,
+      32,
+      6
+    ],
+    [
+      "bridge_rail",
+      0,
+      24,
+      32,
+      1
+    ],
+    [
+      "garden",
+      32,
+      24,
+      8,
+      6
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "palco_show",
+      "x": 14,
+      "y": 6,
+      "interaction": {
+        "label": "Palco · Show ao Vivo / Concert Stage",
+        "nodes": [
+          "show_potycabana"
+        ]
+      }
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 6
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 31,
+      "y": 17
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 20
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 29,
+      "y": 13,
+      "interaction": {
+        "label": "Lanche do Show / Concert Hotdog",
+        "nodes": [
+          "hotdog_show"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 14
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 14
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        7,
+        1,
+        17
+      ],
+      "to": "parque_potycabana",
+      "arrival": [
+        38,
+        7,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        6,
+        2,
+        1
+      ],
+      "to": "camarim_arena",
+      "arrival": [
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        7,
+        1,
+        17
+      ],
+      "to": "feira_troca",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 21,
+      "y": 7,
+      "actor": "sanfoneiro",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        10,
+        16
+      ],
+      "label": "Passagem de Som / Soundcheck",
+      "nodes": [
+        "show_potycabana"
+      ]
+    },
+    {
+      "x": 15,
+      "y": 15,
+      "actor": "clara",
+      "motion": "idle",
+      "facing": 1,
+      "hours": [
+        21,
+        24
+      ],
+      "label": "Plateia do Show / Concert Fan",
+      "nodes": [
+        "show_potycabana"
+      ]
+    },
+    {
+      "x": 25,
+      "y": 14,
+      "actor": "pipoqueiro_zeca",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        19,
+        24
+      ],
+      "label": "Seu Zeca Pipoqueiro / Popcorn Vendor",
+      "nodes": [
+        "pipoqueiro_zeca_fala"
+      ]
+    }
+  ],
+  "lanes": [],
+  "weather": "street"
+}

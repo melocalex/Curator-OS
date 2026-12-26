@@ -1,0 +1,274 @@
+{
+  "key": "praca_sul",
+  "pt": "Quadra 61 · Campinho",
+  "en": "Block 61 · Dirt Field",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      19,
+      11,
+      21,
+      5
+    ],
+    [
+      "cross",
+      26,
+      11,
+      2,
+      5
+    ],
+    [
+      "grass",
+      2,
+      12,
+      15,
+      9
+    ],
+    [
+      "grass",
+      17,
+      16,
+      19,
+      5
+    ],
+    [
+      "dirt",
+      5,
+      17,
+      28,
+      4
+    ],
+    [
+      "road",
+      19,
+      9,
+      4,
+      3
+    ],
+    [
+      "cross",
+      19,
+      10,
+      4,
+      1
+    ],
+    [
+      "road",
+      31,
+      9,
+      4,
+      3
+    ],
+    [
+      "cross",
+      31,
+      10,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        9,
+        6,
+        1
+      ],
+      "to": "rua_sul",
+      "arrival": [
+        18,
+        19,
+        1
+      ]
+    },
+    {
+      "area": [
+        30,
+        9,
+        6,
+        1
+      ],
+      "to": "antonieta",
+      "arrival": [
+        18,
+        19,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        8
+      ],
+      "to": "caixa_dagua",
+      "arrival": [
+        1,
+        19,
+        2
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "cobogo",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 12,
+      "y": 8
+    },
+    {
+      "prop_id": "varanda",
+      "x": 24,
+      "y": 8
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 1,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 16
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 20,
+      "y": 17,
+      "interaction": {
+        "label": "Bola do Campinho / Field Ball",
+        "nodes": [
+          "campinho_bola"
+        ]
+      }
+    },
+    {
+      "prop_id": "bike",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 16,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 34,
+      "y": 16
+    }
+  ],
+  "spots": [
+    {
+      "x": 17,
+      "y": 17,
+      "w": 1,
+      "h": 1,
+      "actor": "kaua",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Kauã",
+      "nodes": [
+        "kaua"
+      ],
+      "pace": 0,
+      "hours": [
+        12,
+        21
+      ]
+    },
+    {
+      "x": 14,
+      "y": 18,
+      "w": 1,
+      "h": 1,
+      "actor": "pedrinho",
+      "motion": "walk",
+      "facing": 2,
+      "route": [
+        [
+          10,
+          16
+        ],
+        [
+          26,
+          16
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          10,
+          19
+        ]
+      ],
+      "label": "Pedrinho",
+      "nodes": [
+        "pedrinho"
+      ],
+      "pace": 1,
+      "hours": [
+        21,
+        23
+      ]
+    }
+  ]
+}

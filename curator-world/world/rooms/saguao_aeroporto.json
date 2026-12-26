@@ -1,0 +1,122 @@
+{
+  "key": "saguao_aeroporto",
+  "pt": "Saguão do Aeroporto · 1996",
+  "en": "Airport Concourse · 1996",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_aeroporto",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "aeroporto",
+      "arrival": [
+        19,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        0,
+        8,
+        1,
+        2
+      ],
+      "to": "ceu",
+      "arrival": [
+        3,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        19,
+        8,
+        1,
+        2
+      ],
+      "to": "ceu",
+      "arrival": [
+        3,
+        9,
+        2
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 10
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 10
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "prop_id": "capacho",
+      "x": 0,
+      "y": 9
+    },
+    {
+      "prop_id": "capacho",
+      "x": 18,
+      "y": 9
+    }
+  ],
+  "spots": [
+    {
+      "x": 10,
+      "y": 9,
+      "actor": "echo_portal",
+      "label": "Eco 2007 · Portais / 2007 Echo · Portal Explorer",
+      "nodes": [
+        "echo_portal_07"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "w": 2,
+      "h": 1,
+      "label": "Painel de Voos / Flight Board",
+      "nodes": [
+        "aeroporto_voos"
+      ]
+    }
+  ]
+}

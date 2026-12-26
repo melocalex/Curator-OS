@@ -1,0 +1,238 @@
+{
+  "key": "mercado_central",
+  "pt": "Mercado Central São José · Centro",
+  "en": "São José Central Market · Downtown",
+  "indoor": 0,
+  "w": 1280,
+  "h": 768,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      8,
+      8,
+      11,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      5
+    ],
+    [
+      "road",
+      19,
+      9,
+      4,
+      5
+    ],
+    [
+      "cross",
+      19,
+      12,
+      4,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "mercado_central",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "mercado_central_in",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "azulejos",
+      "x": 33,
+      "y": 8
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 24,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "comercial",
+      "x": 11,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 14,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 18
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        9,
+        6,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        18,
+        19,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "estacao_ferroviaria",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        10
+      ],
+      "to": "praca_rio_branco",
+      "arrival": [
+        38,
+        20,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 24,
+      "y": 12,
+      "w": 2,
+      "h": 1,
+      "label": "Parada 706 · Mercado Central / Bus 706 · Central Market",
+      "nodes": [
+        "parada_mercado_central"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 11,
+      "actor": "geraldo",
+      "motion": "idle",
+      "facing": 2,
+      "pace": 2,
+      "label": "Feirante / Market Vendor",
+      "nodes": [
+        "mercado_central_npc"
+      ],
+      "hours": [
+        10,
+        14
+      ]
+    },
+    {
+      "x": 16,
+      "y": 12,
+      "actor": "vendedor_rede_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        15
+      ],
+      "label": "Seu Pedro das Redes / Hammock Vendor",
+      "nodes": [
+        "vendedor_rede_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "weather": "street",
+  "wind": 2
+}

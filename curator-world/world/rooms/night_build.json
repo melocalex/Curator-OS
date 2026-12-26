@@ -1,0 +1,75 @@
+{
+  "key": "night_build",
+  "pt": "Turno da madrugada",
+  "en": "Night Shift",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        26,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_night_build",
+      "x": 15,
+      "y": 9,
+      "label": "Sky",
+      "nodes": [
+        "night_build_caso",
+        "night_build_fim"
+      ],
+      "hours": [
+        11,
+        2
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 17,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "night_build_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_doom",
+    "snes_wolfenstein_3_d",
+    "sega_comix_zone",
+    "nes_marble_madness"
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "key": "albertao",
+  "pt": "Estádio Albertão · Gil Martins",
+  "en": "Albertão Stadium · Gil Martins",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      5
+    ],
+    [
+      "road",
+      2,
+      14,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
+    ],
+    [
+      "cross",
+      8,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      10,
+      2,
+      5
+    ],
+    [
+      "plaza",
+      6,
+      15,
+      28,
+      9
+    ],
+    [
+      "grass",
+      7,
+      16,
+      26,
+      6
+    ],
+    [
+      "dirt",
+      9,
+      17,
+      22,
+      4
+    ],
+    [
+      "road",
+      2,
+      24,
+      36,
+      3
+    ],
+    [
+      "cross",
+      8,
+      24,
+      2,
+      3
+    ],
+    [
+      "cross",
+      29,
+      24,
+      2,
+      3
+    ],
+    [
+      "road",
+      19,
+      26,
+      4,
+      4
+    ],
+    [
+      "cross",
+      19,
+      27,
+      4,
+      1
+    ],
+    [
+      "cross",
+      2,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      18,
+      4,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        18,
+        29,
+        6,
+        1
+      ],
+      "to": "av_wall_ferraz",
+      "arrival": [
+        18,
+        8,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        8,
+        1,
+        9
+      ],
+      "to": "ponte_wall_ferraz",
+      "arrival": [
+        1,
+        10,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        7,
+        1,
+        11
+      ],
+      "to": "hospital_ter",
+      "arrival": [
+        38,
+        10,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 362,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 438,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "estadio_albertao",
+      "x": 12,
+      "y": 6,
+      "link": [
+        "bar_estadio",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 24,
+      "y": 6
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 32,
+      "y": 6
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 17
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 31,
+      "y": 17
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 7,
+      "y": 23,
+      "interaction": {
+        "label": "Barraca de Jogo / Matchday Stall",
+        "nodes": [
+          "albertao_barraca"
+        ]
+      }
+    },
+    {
+      "prop_id": "sol_feira",
+      "x": 27,
+      "y": 23
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 19,
+      "y": 19,
+      "interaction": {
+        "label": "Bola do Albertão / Stadium Ball",
+        "nodes": [
+          "albertao_bola"
+        ]
+      }
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 15
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 25,
+      "y": 15
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 19,
+      "y": 15
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 14,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 14,
+      "y": 9
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 15,
+      "w": 1,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Parada Albertão · Ônibus / Bus Stop",
+      "nodes": [
+        "parada_albertao"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 16,
+      "y": 19,
+      "w": 1,
+      "h": 1,
+      "actor": "tiago",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Tiago",
+      "nodes": [
+        "tiago_albertao"
+      ],
+      "pace": 0,
+      "hours": [
+        16,
+        22
+      ]
+    },
+    {
+      "x": 14,
+      "y": 16,
+      "actor": "ze_bola",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        15,
+        22
+      ],
+      "label": "Zé Bola · Albertão / Zé Bola",
+      "nodes": [
+        "ze_bola_futsal"
+      ]
+    }
+  ]
+}

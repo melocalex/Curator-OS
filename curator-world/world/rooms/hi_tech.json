@@ -1,0 +1,90 @@
+{
+  "key": "hi_tech",
+  "pt": "Salão Hi-Tech",
+  "en": "Hi-Tech Hall",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        9,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_hi_tech",
+      "x": 4,
+      "y": 9,
+      "label": "Kei",
+      "nodes": [
+        "hi_tech_caso",
+        "hi_tech_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 18,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "hi_tech_pista"
+      ]
+    }
+  ],
+  "region": "jp",
+  "arcade": [
+    "sega_outrun",
+    "sega_super_hang_on",
+    "sega_after_burner_ii",
+    "32x_space_harrier",
+    "sega_virtua_racing",
+    "32x_virtua_fighter",
+    "sega_outrunners",
+    "sega_golden_axe",
+    "sega_altered_beast",
+    "sega_super_thunder_blade",
+    "SMS_enduro_racer",
+    "SMS_quartet",
+    "sega_crack_down",
+    "sega_wonder_boy_iii_monster_lair",
+    "sega_columns",
+    "sega_virtua_fighter_2",
+    "sega_galaxy_force_ii",
+    "SMS_zaxxon_3_d",
+    "nes_rad_racer"
+  ]
+}

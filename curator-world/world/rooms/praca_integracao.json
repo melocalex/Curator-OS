@@ -1,0 +1,291 @@
+{
+  "key": "praca_integracao",
+  "pt": "Praça da Integração · Parque Piauí",
+  "en": "Integration Square · Parque Piauí",
+  "indoor": 0,
+  "w": 1280,
+  "h": 960,
+  "bounds": [
+    0,
+    9,
+    40,
+    20
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "road",
+      2,
+      17,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      17,
+      4,
+      11
+    ],
+    [
+      "road",
+      2,
+      25,
+      36,
+      3
+    ],
+    [
+      "cross",
+      9,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      2,
+      21,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      21,
+      4,
+      2
+    ],
+    [
+      "cross",
+      19,
+      25,
+      2,
+      3
+    ],
+    [
+      "plaza",
+      6,
+      18,
+      28,
+      7
+    ],
+    [
+      "estacionamento",
+      10,
+      22,
+      18,
+      3
+    ],
+    [
+      "garden",
+      7,
+      19,
+      3,
+      4
+    ],
+    [
+      "garden",
+      30,
+      19,
+      3,
+      4
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "banca_booth",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "prop_id": "lanches",
+      "x": 8,
+      "y": 8
+    },
+    {
+      "prop_id": "comercial",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 31,
+      "y": 8
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 26,
+      "y": 11
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 7,
+      "y": 21
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 24,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 32,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 30,
+      "y": 21
+    },
+    {
+      "prop_id": "carro_onibus_l",
+      "x": 11,
+      "y": 23
+    },
+    {
+      "prop_id": "carro_onibus_l",
+      "x": 20,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 28,
+      "y": 20
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        10,
+        1,
+        11
+      ],
+      "to": "av_wall_ferraz",
+      "arrival": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "patio_escola",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 26,
+      "y": 12,
+      "w": 2,
+      "h": 1,
+      "label": "Terminal 706 · Integração / Bus 706 · Integration",
+      "nodes": [
+        "horario_onibus"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 20,
+      "actor": "geraldo",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Fiscal da Linha 706 / Bus Dispatcher",
+      "nodes": [
+        "integracao_fiscal"
+      ],
+      "hours": [
+        6,
+        10
+      ]
+    },
+    {
+      "x": 20,
+      "y": 11,
+      "actor": "policial_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        7,
+        19
+      ],
+      "label": "Cabo Silva · Polícia / Officer Silva",
+      "nodes": [
+        "policial_pp_fala"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street",
+  "wind": 2
+}

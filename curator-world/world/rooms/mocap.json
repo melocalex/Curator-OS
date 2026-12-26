@@ -1,0 +1,75 @@
+{
+  "key": "mocap",
+  "pt": "Estúdio de captura",
+  "en": "Capture Studio",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        27,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_mocap",
+      "x": 4,
+      "y": 10,
+      "label": "Cal",
+      "nodes": [
+        "mocap_caso",
+        "mocap_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 2,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "mocap_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_pit_fighter",
+    "snes_mortal_kombat_3",
+    "nes_narc",
+    "snes_ultimate_mortal_kombat_3"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "key": "dev_seattle",
+  "pt": "Sala de testes",
+  "en": "Test Room",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_us_midway_lab",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        10,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_dev_seattle",
+      "x": 15,
+      "y": 10,
+      "label": "Ray",
+      "nodes": [
+        "dev_seattle_caso",
+        "dev_seattle_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 17,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "dev_seattle_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_star_fox",
+    "snes_killer_instinct",
+    "snes_super_punch_out",
+    "nes_donkey_kong"
+  ]
+}

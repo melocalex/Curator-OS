@@ -1,0 +1,38 @@
+{
+  "slot": 12,
+  "pt": "O caixote de refrigerante",
+  "en": "The soda crate",
+  "reais": 15,
+  "letters": 20,
+  "friend": ["guardiao_museu", 15],
+  "steps": [
+    {
+      "room": "museu_piaui", "at": "guardiao_museu", "fork": "address",
+      "hint": {"pt": "Fale com o guardião no Museu do Piauí.", "en": "Talk to the guardian at the Piauí Museum."},
+      "say": [[null, "O caixote da Bia quebrou. Como não tem nome debaixo do segundo controle, todo menino sobe nele pra procurar melhor. Caixote de madeira ninguém faz mais. Tu acha outro?",
+                     "Bia's crate broke. There's no name under the second controller, so every kid climbs up to look for one. Nobody makes wooden crates anymore. Can you find another?"]],
+      "otherwise": [[null, "O caixote da Bia quebrou. Ela narra a revanche baixinho e a meninada subiu toda nele pra escutar. Caixote de madeira ninguém faz mais. Tu acha outro?",
+                           "Bia's crate broke. She tells the rematch in a quiet voice and all the kids climbed on it to hear. Nobody makes wooden crates anymore. Can you find another?"]]
+    },
+    {
+      "room": "bar_estadio", "at": "nilza_bar",
+      "hint": {"pt": "Um bar antigo deve ter. Tente o do Albertão.", "en": "An old bar must have one. Try the Albertão."},
+      "say": [[null, "De madeira? Tenho um, segura a porta do depósito desde 1982. Pro banco dos meninos? Então leva, que porta a gente segura com o pé. Amarra bem na bicicleta.",
+                     "A wooden one? It's been holding the storeroom door since 1982. For the kids to stand on? Then take it. A foot will do for the door. Tie it tight on your bike."]]
+    },
+    {
+      "room": "centro", "needs": ["bike"],
+      "hint": {"pt": "Leve o caixote de bicicleta até o Centro.", "en": "Take the crate downtown by bike."},
+      "say": [["Centro · Porta do museu / Downtown · Museum door", "O caixote vem batendo na garupa desde o Albertão, no ritmo de um baião torto. Na porta, uma menina de muletas pergunta se aquilo é pra subir.",
+               "The crate has been knocking on the rack all the way from the Albertão, like a crooked baião. At the door a girl on crutches asks if that's for standing on."]]
+    },
+    {
+      "room": "museu_piaui", "at": "guardiao_museu", "fork": "tapes",
+      "hint": {"pt": "Entregue o caixote ao guardião.", "en": "Give the crate to the guardian."},
+      "say": [[null, "Agora dá pra ver as duas telas. Na oficial, Téo com a taça. Na outra, a rua. A menina das muletas olhou uma, olhou a outra e perguntou qual era o jogo de verdade.",
+                     "Now they can see both screens. Téo and his cup on one, the street on the other. The girl on crutches looked at each and asked which was the real game."]],
+      "otherwise": [[null, "Agora dá pra ver a revanche sem ficar na ponta do pé. Quando a rua grita Bia, os meninos gritam junto. A menina das muletas foi a mais alta. Ninguém ensinou.",
+                           "Now they can see the rematch without standing on tiptoe. When the street shouts Bia, the kids shout too. The girl on crutches was the loudest. Nobody taught them."]]
+    }
+  ]
+}

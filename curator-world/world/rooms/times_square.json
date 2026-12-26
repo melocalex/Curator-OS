@@ -1,0 +1,81 @@
+{
+  "key": "times_square",
+  "pt": "Venice · Fliperama Times Square",
+  "en": "Venice · Times Square Arcade",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_times_square",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        13,
+        4,
+        1
+      ],
+      "to": "venice_shopping",
+      "arrival": [
+        10,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_times_square",
+      "x": 15,
+      "y": 10,
+      "label": "Ivy",
+      "nodes": [
+        "times_square_caso",
+        "times_square_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 4,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "times_square_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "snes_mortal_kombat",
+    "snes_nba_jam",
+    "nes_paperboy",
+    "nes_rampage",
+    "nes_gauntlet",
+    "nes_joust",
+    "sega_ms_pac_man",
+    "nes_donkey_kong",
+    "snes_teenage_mutant_ninja_turtles_iv_turtles_in",
+    "snes_smash_t_v"
+  ]
+}

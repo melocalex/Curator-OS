@@ -1,0 +1,187 @@
+{
+  "key": "mercado_corredor",
+  "pt": "Mercado · Ala Central & Sabores",
+  "en": "Market · Central Aisle & Flavors",
+  "w": 960,
+  "h": 768,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    12,
+    30,
+    12
+  ],
+  "ground": [
+    [
+      "floor_mercado_hall",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "mercado_frutas_stall",
+      "x": 2,
+      "y": 13,
+      "interaction": {
+        "label": "Frutas & Verduras do Piauí / Fresh Fruits",
+        "nodes": [
+          "hortifruti"
+        ]
+      }
+    },
+    {
+      "prop_id": "mercado_cajuina_stall",
+      "x": 12,
+      "y": 13,
+      "interaction": {
+        "label": "Cajuína & Temperos · Piauí / Cajuína & Spices",
+        "nodes": [
+          "mercado_cajuina_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "mercado_panelada_stall",
+      "x": 22,
+      "y": 13,
+      "interaction": {
+        "label": "Panelada & Baião de Dois / Market Eatery",
+        "nodes": [
+          "mercado_panelada_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "graos",
+      "x": 3,
+      "y": 19
+    },
+    {
+      "prop_id": "balanca",
+      "x": 6,
+      "y": 19
+    },
+    {
+      "prop_id": "oferta",
+      "x": 9,
+      "y": 19
+    },
+    {
+      "prop_id": "caixas",
+      "x": 1,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 20
+    },
+    {
+      "prop_id": "tecidos",
+      "x": 21,
+      "y": 20,
+      "interaction": {
+        "label": "Chita & Renda / Calico & Lace",
+        "nodes": [
+          "mercado_tecidos_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "caixas",
+      "x": 26,
+      "y": 20
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        9,
+        2,
+        1
+      ],
+      "to": "mercado_in",
+      "arrival": [
+        17,
+        11,
+        3
+      ]
+    },
+    {
+      "area": [
+        19,
+        9,
+        2,
+        1
+      ],
+      "to": "mercado_boxes",
+      "arrival": [
+        9,
+        12,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 8,
+      "y": 14,
+      "actor": "feirante_mercado",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        0,
+        24
+      ],
+      "label": "Seu Manel · Feirante / Market Vendor",
+      "nodes": [
+        "feirante_mercado_fala"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 14,
+      "actor": "vendedor_cajuina_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        0,
+        24
+      ],
+      "label": "Zé da Cajuína / Cajuína Vendor",
+      "nodes": [
+        "vendedor_cajuina_fala"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 14,
+      "actor": "dona_feira_pp",
+      "motion": "idle",
+      "facing": 3,
+      "hours": [
+        6,
+        15
+      ],
+      "label": "Dona Lúcia · Feira / Dona Lúcia",
+      "nodes": [
+        "dona_feira_fala"
+      ]
+    },
+    {
+      "x": 15,
+      "y": 17,
+      "actor": "echo_chrono",
+      "label": "Eco 1995 · Viajante / 1995 Echo · Time Swordsman",
+      "nodes": [
+        "echo_chrono_95"
+      ]
+    }
+  ]
+}

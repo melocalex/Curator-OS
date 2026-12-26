@@ -1,0 +1,94 @@
+{
+  "key": "shopping_arcade",
+  "pt": "Teresina Shopping · Playland",
+  "en": "Teresina Shopping · Playland",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        13,
+        4,
+        1
+      ],
+      "to": "zona_leste",
+      "arrival": [
+        17,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "pastel",
+      "x": 1,
+      "y": 12,
+      "interaction": {
+        "label": "Balcão de Lanches / Snack Counter",
+        "nodes": [
+          "shopping_lanche"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 5,
+      "y": 9,
+      "interaction": {
+        "label": "Playland · Corrida / Racing Cab",
+        "nodes": [
+          "shopping_corrida"
+        ]
+      }
+    },
+    {
+      "prop_id": "fliperama_gabinete_96",
+      "x": 13,
+      "y": 9,
+      "interaction": {
+        "label": "Playland · Ação / Action Cab",
+        "nodes": [
+          "shopping_acao"
+        ]
+      }
+    },
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 14,
+      "y": 13
+    }
+  ],
+  "spots": [],
+  "arcade": [
+    "snes_killer_instinct",
+    "snes_ultimate_mortal_kombat_3",
+    "sega_virtua_racing",
+    "sega_virtua_fighter_2",
+    "snes_nba_jam",
+    "sega_super_hang_on",
+    "snes_alien_vs_predator",
+    "sega_outrunners",
+    "sega_the_punisher",
+    "snes_teenage_mutant_ninja_turtles_iv_turtles_in"
+  ]
+}

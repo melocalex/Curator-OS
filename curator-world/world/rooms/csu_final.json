@@ -1,0 +1,82 @@
+{
+  "key": "csu_final",
+  "pt": "Sala da revanche",
+  "en": "Rematch Room",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_fliperama",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        13,
+        4,
+        1
+      ],
+      "to": "csu_fundos",
+      "arrival": [
+        33,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "tv_sega",
+      "x": 13,
+      "y": 11,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "csu_final_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_csu_final",
+      "x": 4,
+      "y": 9,
+      "label": "Bia",
+      "nodes": [
+        "csu_final_caso",
+        "csu_final_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    }
+  ],
+  "arcade": [
+    "snes_ultimate_mortal_kombat_3",
+    "snes_street_fighter_ii",
+    "snes_killer_instinct",
+    "snes_mortal_kombat_ii",
+    "snes_fatal_fury_special",
+    "snes_art_of_fighting",
+    "snes_nba_jam",
+    "sega_super_street_fighter_ii",
+    "snes_world_heroes_2",
+    "snes_samurai_shodown"
+  ]
+}

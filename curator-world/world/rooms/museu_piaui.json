@@ -1,0 +1,105 @@
+{
+  "key": "museu_piaui",
+  "pt": "Museu do Piauí · Casa de Odilon Nunes",
+  "en": "Piauí Museum · Odilon Nunes House",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_museu",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        10,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        1,
+        8,
+        1,
+        2
+      ],
+      "to": "museu_anexo",
+      "arrival": [
+        14,
+        21,
+        1
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "china",
+      "x": 4,
+      "y": 11,
+      "interaction": {
+        "label": "Acervo do Piauí / Piauí Collection",
+        "nodes": [
+          "museu_acervo"
+        ]
+      }
+    },
+    {
+      "prop_id": "sewing_set",
+      "x": 13,
+      "y": 11,
+      "interaction": {
+        "label": "Máquina de costura / Sewing Machine",
+        "nodes": [
+          "museu_costura"
+        ]
+      }
+    },
+    {
+      "prop_id": "capacho",
+      "x": 1,
+      "y": 9
+    }
+  ],
+  "spots": [
+    {
+      "x": 4,
+      "y": 7,
+      "label": "Guardião 1989–2008 / 1989–2008 Guardian",
+      "nodes": [
+        "chronicle_museu_08"
+      ],
+      "actor": "guardiao_museu"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "label": "Serra da Capivara / Capivara Rock Art",
+      "nodes": [
+        "museu_capivara"
+      ]
+    }
+  ]
+}

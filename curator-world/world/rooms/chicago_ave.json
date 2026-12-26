@@ -1,0 +1,402 @@
+{
+  "key": "chicago_ave",
+  "pt": "Chicago · Rua dos fliperamas · 1992",
+  "en": "Chicago · Arcade Blvd · 1992",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "us",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      5
+    ],
+    [
+      "road",
+      23,
+      16,
+      4,
+      9
+    ],
+    [
+      "road",
+      23,
+      24,
+      17,
+      5
+    ],
+    [
+      "road",
+      23,
+      9,
+      4,
+      4
+    ],
+    [
+      "cross",
+      7,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      20,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      23,
+      11,
+      4,
+      1
+    ],
+    [
+      "cross",
+      23,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      32,
+      24,
+      2,
+      5
+    ],
+    [
+      "lajeado",
+      1,
+      18,
+      20,
+      11
+    ],
+    [
+      "garden",
+      3,
+      19,
+      5,
+      2
+    ],
+    [
+      "garden",
+      3,
+      26,
+      5,
+      2
+    ],
+    [
+      "garden",
+      14,
+      26,
+      5,
+      2
+    ],
+    [
+      "grass",
+      28,
+      18,
+      12,
+      3
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_parque",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "chicago_lago",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        22,
+        9,
+        6,
+        1
+      ],
+      "to": "chicago_beco",
+      "arrival": [
+        22,
+        28,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_casa_b",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_midway",
+      "x": 6,
+      "y": 8,
+      "link": [
+        "chicago_midway",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_diner",
+      "x": 14,
+      "y": 8
+    },
+    {
+      "prop_id": "us_terminal",
+      "x": 28,
+      "y": 8,
+      "link": [
+        "usa_terminal",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "us_casa_b",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_a",
+      "x": 28,
+      "y": 22
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 35,
+      "y": 22
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 18,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 17
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 21,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 10,
+      "y": 27
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 30,
+      "y": 23
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "prop_id": "us_parquimetro",
+      "x": 34,
+      "y": 11
+    },
+    {
+      "prop_id": "us_sinal",
+      "x": 22,
+      "y": 11
+    },
+    {
+      "prop_id": "us_sinal",
+      "x": 27,
+      "y": 17
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 27,
+      "y": 9
+    },
+    {
+      "prop_id": "us_placa",
+      "x": 22,
+      "y": 17
+    },
+    {
+      "prop_id": "uno",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "bus_stop",
+      "x": 21,
+      "y": 19
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 11,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 3,
+      "y": 27
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 14,
+      "y": 27
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 32,
+      "y": 18
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 25
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 15,
+      "y": 23
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 14,
+      "y": 21
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 20,
+      "y": 27
+    }
+  ],
+  "lanes": [
+    {
+      "y": 426,
+      "direction": "left",
+      "speed": 4,
+      "cars": 64
+    },
+    {
+      "y": 502,
+      "direction": "right",
+      "speed": 4,
+      "cars": 64
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "x": 12,
+      "y": 10,
+      "actor": "us_frost_ninja",
+      "label": "Eco 1992 · Ninja (Chicago) / 1992 Frost Ninja (Chicago)",
+      "nodes": [
+        "us_chicago_ninja"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 19,
+      "w": 2,
+      "h": 1,
+      "label": "Rodoviária de Chicago / Chicago Bus Depot",
+      "nodes": [
+        "parada_chicago"
+      ]
+    }
+  ],
+  "region": "us"
+}

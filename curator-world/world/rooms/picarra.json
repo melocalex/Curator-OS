@@ -1,0 +1,179 @@
+{
+  "key": "picarra",
+  "pt": "Bairro Piçarra · Av. Miguel Rosa",
+  "en": "Piçarra District · Miguel Rosa Ave",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      10,
+      8,
+      16,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      29,
+      13,
+      2,
+      5
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "quitanda_esquina",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "prop_id": "barbearia",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "prop_id": "lanches",
+      "x": 19,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 31,
+      "y": 8
+    },
+    {
+      "prop_id": "corsa_96",
+      "x": 22,
+      "y": 12,
+      "interaction": {
+        "label": "Corsa 96 · Miguel Rosa / Drive 96 Corsa",
+        "nodes": [
+          "corsa_picarra"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "estacao_ferroviaria",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "hospital_ter",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 15,
+      "y": 11,
+      "w": 2,
+      "h": 1,
+      "label": "Av. Miguel Rosa · Piçarra / Miguel Rosa Ave",
+      "nodes": [
+        "picarra_info"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "weather": "street"
+}

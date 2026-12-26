@@ -1,0 +1,225 @@
+{
+  "key": "q33",
+  "pt": "Quadra Trinta e Três",
+  "en": "Block Thirty-Three",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      5,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      21,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      5
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "q30",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "av_alcides",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "prop_id": "turquesa",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "portao",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 4,
+      "y": 9
+    },
+    {
+      "prop_id": "bike",
+      "x": 24,
+      "y": 9
+    },
+    {
+      "prop_id": "utility_pole",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 10,
+      "y": 20
+    },
+    {
+      "prop_id": "frutas",
+      "x": 33,
+      "y": 19,
+      "interaction": {
+        "label": "Banca de frutas / Fruit stall",
+        "nodes": [
+          "q33"
+        ]
+      }
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 11,
+      "y": 12
+    },
+    {
+      "prop_id": "hall",
+      "x": 14,
+      "y": 8,
+      "link": [
+        "mercado_boxes",
+        19,
+        21,
+        1
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 8,
+      "y": 11,
+      "w": 1,
+      "h": 1,
+      "actor": "socorro",
+      "motion": "commute",
+      "facing": 0,
+      "route": [
+        [
+          8,
+          11
+        ],
+        [
+          32,
+          11
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "label": "Dona Socorro",
+      "nodes": [
+        "socorro"
+      ],
+      "pace": 2,
+      "hours": [
+        8,
+        9
+      ]
+    }
+  ]
+}

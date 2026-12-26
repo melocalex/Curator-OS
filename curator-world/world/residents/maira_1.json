@@ -1,0 +1,29 @@
+{
+  "actor": "maira",
+  "label": "Maíra",
+  "room": "museu_oficina",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "A solda esfriou. Agora testa o controle pra mim. Se o pulo falhar, a culpa é minha.",
+  "en": "The solder has cooled. Test the controller for me. If jump fails, that’s on me.",
+  "game": "megaman"
+}

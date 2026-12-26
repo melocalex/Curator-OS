@@ -1,0 +1,85 @@
+{
+  "key": "cafe_seattle",
+  "pt": "Torrefação",
+  "en": "Coffee Roastery",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_cafe_seattle",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "seattle_rain",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "cafe",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "cafe",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "cafe",
+      "x": 13,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_cafe_seattle",
+      "x": 4,
+      "y": 9,
+      "label": "Kim",
+      "nodes": [
+        "cafe_seattle_caso",
+        "cafe_seattle_fim"
+      ],
+      "hours": [
+        11,
+        2
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 13,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "nodes": [
+        "cafe_seattle_pista"
+      ]
+    }
+  ],
+  "region": "us"
+}

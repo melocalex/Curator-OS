@@ -1,0 +1,80 @@
+{
+  "key": "lanchonete_bv",
+  "pt": "Sucos & Açaí Bela Vista",
+  "en": "Bela Vista Juice Bar",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_lanchonete",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "bela_vista",
+      "arrival": [
+        13,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "cajuina",
+      "x": 2,
+      "y": 7,
+      "interaction": {
+        "label": "Sucos do Piauí / Fresh Juices",
+        "nodes": [
+          "bela_vista_sucos"
+        ]
+      }
+    },
+    {
+      "prop_id": "pastel",
+      "x": 7,
+      "y": 7
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 16,
+      "y": 7
+    },
+    {
+      "prop_id": "cafe",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "prop_id": "cafe",
+      "x": 13,
+      "y": 11
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 12
+    }
+  ],
+  "spots": []
+}

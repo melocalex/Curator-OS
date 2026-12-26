@@ -1,0 +1,49 @@
+{
+  "slot": 1,
+  "pt": "A sanfona muda",
+  "en": "The silent accordion",
+  "reais": 8,
+  "friend": ["sanfoneiro", 12],
+  "steps": [
+    {
+      "room": "praca_csu", "at": "sanfoneiro", "hours": [16, 23],
+      "hint": {"pt": "Fale com o Mestre Sanfoneiro no CSU.", "en": "Talk to the accordion player at CSU."},
+      "say": [
+        [null, "Escuta só. Quando eu aperto o lá, ela não canta. Só suspira. E hoje às sete tem forró aqui na praça.",
+               "Listen. I press the A and she doesn't sing. She just sighs. And there's a forró dance here at seven tonight."],
+        [null, "O Beto da eletrônica já consertou até rádio de caminhão. Mas eu não posso largar o ponto. Me ajuda?",
+               "Beto at the electronics shop once fixed a truck radio. But I can't leave my spot. Will you help?"]
+      ],
+      "answers": [
+        {"pt": "Eu levo a sanfona", "en": "I'll carry it",
+         "reply": [[null, "Leva abraçada, feito menino dormindo. Se bater na porta ela grita.", "Hold it like a sleeping child. Bump it on a door and it screams."]]},
+        {"pt": "E se tocar sem o lá?", "en": "What if you skip the A?",
+         "reply": [[null, "Forró sem o lá... Rapaz. Pergunta pro Beto se isso presta. Ele tocou triângulo comigo.", "Forró with no A... Huh. Ask Beto if that works. He used to play triangle with me."]]}
+      ]
+    },
+    {
+      "room": "eletronica", "at": "eletronica_atendente", "hours": [16, 22], "fork": 1,
+      "hint": {"pt": "Procure o Beto na eletrônica.", "en": "Find Beto at the electronics shop."},
+      "say": [
+        [null, "Uma palheta solta. E olha o que tava preso nela, uma ficha de fliperama de 1992! Limpei as duas. Corre que a cola seca em uma hora.",
+               "A loose reed. And look what was stuck in it, an arcade token from 1992! I cleaned both. Hurry, the glue dries in an hour."]
+      ],
+      "otherwise": [
+        [null, "Sem o lá? Ele fez isso em 1988 e a praça dançou até de manhã. Leva este triângulo. Ele cobre o buraco. E vai logo, antes que ele desista.",
+               "No A? He did that in 1988 and the square danced till morning. Take this triangle. It fills the gap. And hurry, before he changes his mind."]
+      ]
+    },
+    {
+      "room": "praca_csu", "at": "sanfoneiro", "hours": [16, 23], "minutes": 60, "fork": 1,
+      "hint": {"pt": "Volte ao CSU em até uma hora.", "en": "Get back to CSU within an hour."},
+      "say": [[null, "Lááá! Ouviu? Voltou a voz dela. A ficha é tua, foi tu que achou.", "Aaaah! Hear that? She's got her voice back. Keep the token, you found it."]],
+      "otherwise": [[null, "O triângulo do Beto! Ele guardou esse tempo todo? Então tá decidido. Hoje o lá é da praça.", "Beto's triangle! He kept it all this time? That settles it. Tonight the crowd sings the A."]]
+    },
+    {
+      "room": "praca_csu", "hours": [19, 23], "fork": 1, "game": "coop",
+      "hint": {"pt": "Fique no CSU às sete da noite.", "en": "Be at CSU at seven in the evening."},
+      "say": [["Forró no CSU / Forró at CSU", "O primeiro baião faz a poeira subir. Uma dupla dança segurando o mesmo controle de Super Nintendo, sem fio na tomada. Ninguém sabe explicar.", "The first baião kicks up the dust. A couple dances holding one Super Nintendo controller, plugged into nothing. Nobody can explain it."]],
+      "otherwise": [["Forró no CSU / Forró at CSU", "Na hora do lá, o Mestre fecha os olhos e a praça inteira canta a nota. Desafinado. Perfeito. Uma dupla dança dividindo um controle.", "When the A comes, he closes his eyes and the whole square sings it. Out of tune. Perfect. A couple dances sharing one controller."]]
+    }
+  ]
+}

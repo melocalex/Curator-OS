@@ -1,0 +1,69 @@
+{
+  "key": "deep_dish",
+  "pt": "Pizzaria Deep Dish",
+  "en": "Deep Dish Pizza",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_deep_dish",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        7,
+        14,
+        6,
+        1
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_deep_dish",
+      "x": 15,
+      "y": 9,
+      "label": "Dee",
+      "nodes": [
+        "deep_dish_caso",
+        "deep_dish_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 12,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "deep_dish_pista"
+      ]
+    }
+  ],
+  "region": "us"
+}

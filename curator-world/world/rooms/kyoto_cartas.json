@@ -1,0 +1,256 @@
+{
+  "key": "kyoto_cartas",
+  "pt": "Kyoto · Rua das cartas",
+  "en": "Kyoto · Card Street",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 1,
+  "land": "kyoto",
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      8,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      30,
+      13,
+      2,
+      5
+    ],
+    [
+      "lajeado",
+      19,
+      0,
+      4,
+      12
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "kyoto_santuario",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "kyoto_santuario",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        19,
+        9,
+        4,
+        1
+      ],
+      "to": "bambu",
+      "arrival": [
+        19,
+        19,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "jp_hanafuda",
+      "x": 0,
+      "y": 8,
+      "link": [
+        "hanafuda",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_cha",
+      "x": 8,
+      "y": 8,
+      "link": [
+        "cha_kyoto",
+        17,
+        25,
+        1
+      ]
+    },
+    {
+      "prop_id": "jp_trem",
+      "x": 24,
+      "y": 8,
+      "link": [
+        "kyoto_trem",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "rosa",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 17,
+      "y": 10
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 24,
+      "y": 10
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 12,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_lanterna",
+      "x": 27,
+      "y": 18
+    },
+    {
+      "prop_id": "jp_chochin",
+      "x": 15,
+      "y": 9
+    },
+    {
+      "prop_id": "jp_correio",
+      "x": 31,
+      "y": 9
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 35,
+      "y": 12
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 3,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 21,
+      "y": 20
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 33,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 29,
+      "y": 20
+    },
+    {
+      "prop_id": "jp_guarda_chuvas",
+      "x": 7,
+      "y": 9
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 32
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 32
+    }
+  ],
+  "zones": [],
+  "spots": [
+    {
+      "actor": "decoy_kyoto_cartas",
+      "x": 26,
+      "y": 11,
+      "label": "Yui",
+      "nodes": [
+        "kyoto_cartas_caso",
+        "kyoto_cartas_fim"
+      ],
+      "hours": [
+        6,
+        23
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 8,
+      "y": 8,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "kyoto_cartas_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

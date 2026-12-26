@@ -1,0 +1,23 @@
+{
+  "styles": {
+    "neighbor": {"games":[1,0,15], "social":65, "competitive":25, "curiosity":55},
+    "rival": {"games":[3,19,4], "social":45, "competitive":95, "curiosity":40},
+    "collector": {"games":[0,7,6], "social":85, "competitive":15, "curiosity":90},
+    "explorer": {"games":[11,5,17], "social":55, "competitive":30, "curiosity":95},
+    "racer": {"games":[15,10,2], "social":75, "competitive":80, "curiosity":60}
+  },
+  "people": {
+    "teo_mk":{"style":"rival","contact":"juninho"},
+    "juninho":{"style":"racer","contact":"dito"},
+    "dito":{"style":"collector","contact":"lia"},
+    "lia":{"style":"neighbor","contact":"nanda"},
+    "nanda":{"style":"explorer","contact":"pedrinho"},
+    "pedrinho":{"style":"racer","contact":"teo_mk"},
+    "socorro":{"style":"collector","contact":"juninho"},
+    "beto_fitas":{"style":"collector","contact":"dito"},
+    "mauro":{"style":"explorer","contact":"nanda"},
+    "kaua":{"style":"rival","contact":"juninho"},
+    "clara":{"style":"racer","contact":"nanda"},
+    "lucia":{"style":"explorer","contact":"socorro"}
+  }
+}

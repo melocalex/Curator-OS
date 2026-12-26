@@ -1,0 +1,80 @@
+{
+  "key": "cafe_teatro",
+  "pt": "Café Cultural · Pedro II",
+  "en": "Pedro II Cultural Café",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_sorveteria",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        14,
+        4,
+        1
+      ],
+      "to": "teatro_4_setembro",
+      "arrival": [
+        19,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "cafezinho",
+      "x": 4,
+      "y": 6,
+      "interaction": {
+        "label": "Café do Theatro / Theater Coffee",
+        "nodes": [
+          "cafe_teatro_info"
+        ]
+      }
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "prop_id": "cafe",
+      "x": 2,
+      "y": 9
+    },
+    {
+      "prop_id": "cafe",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "prop_id": "cafe",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "prop_id": "quadro",
+      "x": 15,
+      "y": 12
+    }
+  ],
+  "spots": []
+}

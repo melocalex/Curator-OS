@@ -1,0 +1,92 @@
+{
+  "key": "osaka_duelo",
+  "pt": "Beco dos duelos",
+  "en": "Duel Alley",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_taito_arcade",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "osaka_den",
+      "arrival": [
+        16,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "loja_counter",
+      "x": 13,
+      "y": 11,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "osaka_duelo_pista"
+        ]
+      }
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_osaka_duelo",
+      "x": 12,
+      "y": 10,
+      "label": "Mai",
+      "nodes": [
+        "osaka_duelo_caso",
+        "osaka_duelo_fim"
+      ],
+      "hours": [
+        11,
+        2
+      ]
+    }
+  ],
+  "region": "jp",
+  "arcade": [
+    "sega_street_fighter_ii_special_champion_edition",
+    "sega_super_street_fighter_ii",
+    "snes_samurai_shodown",
+    "snes_fatal_fury_special",
+    "snes_fatal_fury_2",
+    "snes_art_of_fighting",
+    "snes_world_heroes_2",
+    "snes_killer_instinct",
+    "snes_street_fighter_alpha_2",
+    "snes_mortal_kombat_ii",
+    "32x_virtua_fighter",
+    "sega_virtua_fighter_2",
+    "snes_king_of_the_monsters",
+    "snes_final_fight",
+    "snes_super_double_dragon",
+    "snes_tekken_2",
+    "snes_street_fighter_ii",
+    "nes_double_dragon",
+    "snes_super_punch_out"
+  ]
+}

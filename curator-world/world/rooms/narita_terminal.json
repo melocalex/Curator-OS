@@ -1,0 +1,114 @@
+{
+  "key": "narita_terminal",
+  "pt": "Aeroporto de Tóquio · Narita (JP)",
+  "en": "Tokyo Narita Airport (JP)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_narita_terminal",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "akihabara",
+      "arrival": [
+        22,
+        9,
+        0
+      ]
+    },
+    {
+      "area": [
+        0,
+        8,
+        1,
+        2
+      ],
+      "to": "ceu",
+      "arrival": [
+        3,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        19,
+        8,
+        1,
+        2
+      ],
+      "to": "ceu",
+      "arrival": [
+        16,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "prop_id": "jp_bebidas",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 18,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "label": "Painel Tóquio · Narita / Tokyo Flight Board",
+      "nodes": [
+        "intl_narita_board"
+      ]
+    }
+  ],
+  "region": "jp"
+}

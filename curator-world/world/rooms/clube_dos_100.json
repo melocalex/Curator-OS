@@ -1,0 +1,226 @@
+{
+  "key": "clube_dos_100",
+  "pt": "Clube dos 100 · Parque Piauí",
+  "en": "Clube dos 100 · Parque Piauí",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      4,
+      9,
+      32,
+      5
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      11,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      27,
+      13,
+      2,
+      5
+    ],
+    [
+      "road",
+      4,
+      9,
+      4,
+      5
+    ],
+    [
+      "cross",
+      4,
+      12,
+      4,
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "clube_100_facade",
+      "x": 14,
+      "y": 8,
+      "interaction": {
+        "label": "Clube dos 100 · Portaria / Clube dos 100",
+        "nodes": [
+          "clube_100_entrada"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 1,
+      "y": 11
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 31,
+      "y": 11
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 27,
+      "y": 12
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 31,
+      "y": 19,
+      "interaction": {
+        "label": "Lanche do Clube dos 100 / Club Hotdog",
+        "nodes": [
+          "hotdog_clube"
+        ]
+      }
+    },
+    {
+      "prop_id": "uno",
+      "x": 17,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 21,
+      "y": 12
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        4,
+        9,
+        4,
+        1
+      ],
+      "to": "praca_csu",
+      "arrival": [
+        18,
+        28,
+        1
+      ]
+    },
+    {
+      "area": [
+        19,
+        9,
+        2,
+        1
+      ],
+      "to": "clube_dos_100_piscina",
+      "arrival": [
+        19,
+        21,
+        1
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "fabrica_brahma",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "estacao_metro_dirceu",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "spots": [
+    {
+      "x": 16,
+      "y": 12,
+      "actor": "menino_bike_pp",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        8,
+        20
+      ],
+      "label": "Gui da Bike · Clube 100 / Gui",
+      "nodes": [
+        "menino_bike_fala"
+      ]
+    }
+  ]
+}

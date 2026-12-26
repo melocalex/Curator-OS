@@ -1,0 +1,90 @@
+{
+  "key": "csu_liga",
+  "pt": "Clube da Liga",
+  "en": "League Club",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_csu_clube",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "csu_fundos",
+      "arrival": [
+        5,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "pizzaria_mesa_96",
+      "x": 13,
+      "y": 11,
+      "interaction": {
+        "label": "Pista / Clue",
+        "nodes": [
+          "csu_liga_pista"
+        ]
+      }
+    },
+    {
+      "prop_id": "tv_sega",
+      "x": 7,
+      "y": 10
+    },
+    {
+      "prop_id": "fan",
+      "x": 18,
+      "y": 7
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_csu_liga",
+      "x": 4,
+      "y": 10,
+      "label": "Rita",
+      "nodes": [
+        "csu_liga_caso",
+        "csu_liga_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "w": 3,
+      "h": 1,
+      "label": "Chave do Torneio / Tournament Bracket",
+      "nodes": [
+        "csu_liga_chave"
+      ]
+    }
+  ]
+}

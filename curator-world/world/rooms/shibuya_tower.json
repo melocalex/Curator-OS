@@ -1,0 +1,54 @@
+{
+  "key": "shibuya_tower",
+  "pt": "Tower CD & PlayStation · Shibuya (JP)",
+  "en": "Tower CD & PS1 · Shibuya (JP)",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_jp_shibuya_tower",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        8,
+        13,
+        4,
+        1
+      ],
+      "to": "shibuya_97",
+      "arrival": [
+        14,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "jp_spy",
+      "label": "Eco 1998 · Espião (Shibuya) / 1998 Box Spy (Shibuya)",
+      "nodes": [
+        "jp_shibuya_spy"
+      ]
+    }
+  ],
+  "region": "jp"
+}

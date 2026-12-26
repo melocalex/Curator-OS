@@ -1,0 +1,200 @@
+{
+  "key": "quadra_escola",
+  "pt": "Quadra da Escola · Recreio & Futsal",
+  "en": "School Futsal Court · Recess",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    19
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "plaza",
+      4,
+      9,
+      32,
+      4
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      17,
+      13,
+      2,
+      5
+    ],
+    [
+      "quadra",
+      10,
+      20,
+      20,
+      7
+    ],
+    [
+      "garden",
+      2,
+      20,
+      6,
+      6
+    ],
+    [
+      "garden",
+      32,
+      20,
+      6,
+      6
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "muro_flor",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "escola_estadual",
+      "x": 14,
+      "y": 8,
+      "interaction": {
+        "label": "Quadro Escolar (Quiz +R$5) / School Quiz",
+        "nodes": [
+          "profa_helena"
+        ]
+      }
+    },
+    {
+      "prop_id": "muro_flor",
+      "x": 26,
+      "y": 8
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 20,
+      "y": 23,
+      "interaction": {
+        "label": "Bola de Futsal · Recreio / Recess Ball",
+        "nodes": [
+          "ze_bola_futsal"
+        ]
+      }
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 4,
+      "y": 23
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 34,
+      "y": 23
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 13,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 25,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 9,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 31,
+      "y": 19
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "patio_escola",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "morada_nova",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 17,
+      "y": 23,
+      "actor": "ze_bola",
+      "motion": "idle",
+      "facing": 2,
+      "hours": [
+        7,
+        15
+      ],
+      "label": "Zé Bola · Futsal / Zé Bola",
+      "nodes": [
+        "ze_bola_futsal"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 10,
+      "actor": "professora_helena",
+      "motion": "idle",
+      "facing": 0,
+      "hours": [
+        13,
+        18
+      ],
+      "label": "Professora Helena / Teacher Helena",
+      "nodes": [
+        "profa_helena"
+      ]
+    }
+  ]
+}

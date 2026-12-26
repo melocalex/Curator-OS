@@ -1,0 +1,348 @@
+{
+  "key": "praca_rio_branco",
+  "pt": "Centro · Praça Rio Branco",
+  "en": "Downtown · Rio Branco Square",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    7,
+    40,
+    23
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      5
+    ],
+    [
+      "road",
+      0,
+      10,
+      40,
+      5
+    ],
+    [
+      "road",
+      2,
+      14,
+      4,
+      11
+    ],
+    [
+      "road",
+      34,
+      14,
+      4,
+      11
+    ],
+    [
+      "cross",
+      7,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      20,
+      10,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      10,
+      2,
+      5
+    ],
+    [
+      "pedra",
+      6,
+      15,
+      28,
+      9
+    ],
+    [
+      "garden",
+      7,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      15,
+      6,
+      2
+    ],
+    [
+      "garden",
+      7,
+      21,
+      6,
+      2
+    ],
+    [
+      "garden",
+      26,
+      21,
+      6,
+      2
+    ],
+    [
+      "road",
+      2,
+      24,
+      38,
+      5
+    ],
+    [
+      "cross",
+      7,
+      24,
+      2,
+      5
+    ],
+    [
+      "cross",
+      31,
+      24,
+      2,
+      5
+    ],
+    [
+      "road",
+      34,
+      7,
+      4,
+      4
+    ],
+    [
+      "cross",
+      34,
+      9,
+      4,
+      1
+    ],
+    [
+      "cross",
+      2,
+      18,
+      4,
+      2
+    ],
+    [
+      "cross",
+      34,
+      18,
+      4,
+      2
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        8,
+        1,
+        10
+      ],
+      "to": "centro",
+      "arrival": [
+        1,
+        11,
+        2
+      ]
+    },
+    {
+      "area": [
+        33,
+        7,
+        6,
+        1
+      ],
+      "to": "teatro_4_setembro",
+      "arrival": [
+        18,
+        28,
+        1
+      ]
+    },
+    {
+      "area": [
+        0,
+        8,
+        1,
+        9
+      ],
+      "to": "ponte_metalica",
+      "arrival": [
+        38,
+        10,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        20,
+        1,
+        10
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 362,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 438,
+      "direction": "right",
+      "speed": 4,
+      "cars": 15
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "sobrado",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "prop_id": "farmacia",
+      "x": 6,
+      "y": 6
+    },
+    {
+      "prop_id": "padaria",
+      "x": 25,
+      "y": 6
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 27,
+      "y": 16
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 8,
+      "y": 22
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 27,
+      "y": 22
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 11,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 22,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 33,
+      "y": 9
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 23
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 23
+    },
+    {
+      "prop_id": "uno",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "prop_id": "uno",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "prop_id": "banca_booth",
+      "x": 16,
+      "y": 6,
+      "link": [
+        "livraria_centro",
+        9,
+        12,
+        1
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "x": 11,
+      "y": 20,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Praça Rio Branco · Centro / Rio Branco Sq",
+      "nodes": [
+        "rio_branco_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    },
+    {
+      "x": 19,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "label": "Banca de Livros & Revistas / Book Stall",
+      "nodes": [
+        "rio_branco_sebo"
+      ]
+    }
+  ]
+}

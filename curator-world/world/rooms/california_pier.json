@@ -1,0 +1,301 @@
+{
+  "key": "california_pier",
+  "pt": "Santa Monica · Píer do skate · 1999",
+  "en": "Santa Monica · Skate Pier · 1999",
+  "w": 1280,
+  "h": 960,
+  "indoor": 0,
+  "wind": 1,
+  "land": "california",
+  "bounds": [
+    0,
+    9,
+    40,
+    21
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      30
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "road",
+      30,
+      12,
+      10,
+      5
+    ],
+    [
+      "road",
+      30,
+      9,
+      4,
+      4
+    ],
+    [
+      "cross",
+      35,
+      12,
+      2,
+      5
+    ],
+    [
+      "cross",
+      30,
+      11,
+      4,
+      1
+    ],
+    [
+      "terra",
+      0,
+      11,
+      28,
+      6
+    ],
+    [
+      "deck",
+      0,
+      17,
+      40,
+      2
+    ],
+    [
+      "areia",
+      0,
+      19,
+      40,
+      4
+    ],
+    [
+      "river_mar",
+      0,
+      23,
+      40,
+      7
+    ],
+    [
+      "deck",
+      12,
+      17,
+      6,
+      13
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        39,
+        9,
+        1,
+        21
+      ],
+      "to": "venice",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "area": [
+        29,
+        9,
+        6,
+        1
+      ],
+      "to": "la_garagem",
+      "arrival": [
+        29,
+        28,
+        1
+      ]
+    },
+    {
+      "area": [
+        12,
+        29,
+        6,
+        1
+      ],
+      "to": "santa_monica_deque",
+      "arrival": [
+        12,
+        10,
+        0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "us_venice",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_h",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "prop_id": "us_diner",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_g",
+      "x": 23,
+      "y": 8
+    },
+    {
+      "prop_id": "us_casa_e",
+      "x": 35,
+      "y": 8
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 5,
+      "y": 16
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 20,
+      "y": 16
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 28,
+      "y": 16
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 37,
+      "y": 17
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "prop_id": "us_poste",
+      "x": 28,
+      "y": 10
+    },
+    {
+      "prop_id": "palm",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 20,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 26,
+      "y": 12
+    },
+    {
+      "prop_id": "palm",
+      "x": 4,
+      "y": 21
+    },
+    {
+      "prop_id": "palm",
+      "x": 22,
+      "y": 21
+    },
+    {
+      "prop_id": "palm",
+      "x": 33,
+      "y": 21
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 7,
+      "y": 17
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 23,
+      "y": 17
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 33,
+      "y": 17
+    },
+    {
+      "prop_id": "us_lixeira",
+      "x": 19,
+      "y": 17
+    },
+    {
+      "prop_id": "carrinho_hotdog",
+      "x": 24,
+      "y": 14
+    },
+    {
+      "prop_id": "us_jornais",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "prop_id": "us_correio",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "prop_id": "us_hidrante",
+      "x": 29,
+      "y": 17
+    },
+    {
+      "prop_id": "bike",
+      "x": 14,
+      "y": 13
+    },
+    {
+      "prop_id": "soccer_ball",
+      "x": 27,
+      "y": 21
+    },
+    {
+      "prop_id": "us_banco",
+      "x": 17,
+      "y": 13
+    }
+  ],
+  "lanes": [],
+  "zones": [],
+  "spots": [
+    {
+      "x": 17,
+      "y": 13,
+      "w": 2,
+      "h": 1,
+      "label": "Banco dos skatistas / Skaters' bench",
+      "nodes": [
+        "us_cali_pier_99"
+      ]
+    }
+  ],
+  "region": "us"
+}

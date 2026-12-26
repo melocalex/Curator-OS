@@ -1,0 +1,85 @@
+{
+  "key": "electric_norte",
+  "pt": "Electric Town Norte",
+  "en": "Electric Town North",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_electric_norte",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "electric_sul",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "locadora_balcao_96",
+      "x": 1,
+      "y": 11
+    },
+    {
+      "prop_id": "video",
+      "x": 13,
+      "y": 10
+    },
+    {
+      "prop_id": "video",
+      "x": 16,
+      "y": 10
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_electric_norte",
+      "x": 7,
+      "y": 9,
+      "label": "Eri",
+      "nodes": [
+        "electric_norte_caso",
+        "electric_norte_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 5,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "electric_norte_pista"
+      ]
+    }
+  ],
+  "region": "jp"
+}

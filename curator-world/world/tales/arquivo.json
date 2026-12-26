@@ -1,0 +1,55 @@
+{
+  "slot": 9,
+  "pt": "O arquivo do NIL",
+  "en": "NIL's save file",
+  "reais": 9,
+  "friend": ["bombeiro_pp", 15],
+  "steps": [
+    {
+      "room": "locadora_promorar", "at": "clerk_mega", "game": "espada",
+      "hint": {"pt": "Fale com o Renan na locadora do Promorar.", "en": "Talk to Renan at the Promorar rental shop."},
+      "say": [
+        [null, "Tá vendo esta fita da espada? Toda semana ela volta com o mesmo arquivo salvo, um pouquinho mais longe. O nome é NIL. Eu nunca vi a cara dele.",
+               "See this sword tape? Every week it comes back with the same save file, a little further along. The name is NIL. I've never seen his face."],
+        [null, "Só que faz um mês que ele não sai do lugar. Joga um pouco e vê onde ele travou?",
+               "But he's been stuck in the same spot for a month. Play a little and find out where?"]
+      ]
+    },
+    {
+      "room": "locadora_promorar", "at": "clerk_mega", "play": "espada",
+      "hint": {"pt": "Jogue a fita da espada e volte ao Renan.", "en": "Play the sword tape and go back to Renan."},
+      "say": [[null, "Parado na frente de uma parede rachada, com três corações? Coitado. Deixa um recado pra ele no outro arquivo. O nome só cabe seis letras.",
+                     "Standing at a cracked wall with three hearts left? Poor guy. Leave him a message in the other file. The name only fits six letters."]],
+      "answers": [
+        {"pt": "BOMBA", "en": "BOMBS!",
+         "reply": [[null, "Direto. Gostei. Quem devolve a fita vem de bota e larga ela no balcão correndo, toda vez que toca a sirene.",
+                          "Straight to the point. I like it. Whoever returns the tape wears boots, drops it on the counter and runs when the siren goes."]]},
+        {"pt": "CORAGE", "en": "HANGON",
+         "reply": [[null, "Faltou o M, mas dá pra entender. Quem devolve a fita vem de bota e larga ela no balcão correndo, toda vez que toca a sirene.",
+                          "No room for the space, but he'll get it. Whoever returns the tape wears boots, drops it on the counter and runs when the siren goes."]]}
+      ]
+    },
+    {
+      "who": "bombeiro_pp", "fork": 2, "game": "espada",
+      "hint": {"pt": "Quem usa bota e corre quando toca a sirene?", "en": "Who wears boots and runs when the siren goes?"},
+      "say": [
+        [null, "Foi tu? Um bombeiro ganhar BOMBA de presente, o quartel riu a noite inteira. Mas funcionou! Era só explodir a parede.",
+               "That was you? A fireman getting BOMBS! as a present. The whole station laughed all night. But it worked! I just had to blow up the wall."],
+        [null, "Nilson Mendes, prazer. Eu só jogo no plantão, meia hora por semana. Falta o último castelo. Joga a tua metade que eu jogo a minha?",
+               "Nilson Mendes, nice to meet you. I only play on duty, half an hour a week. There's one castle left. You play your half and I'll play mine?"]
+      ],
+      "otherwise": [
+        [null, "Foi tu? Eu li CORAGE na tela às quatro da manhã, voltando de um incêndio. Fiquei um tempão olhando praquilo. Aí fui e achei a parede.",
+               "That was you? I read HANGON on the screen at four in the morning, back from a fire. I stared at it for a good while. Then I went and found the wall."],
+        [null, "Nilson Mendes, prazer. Eu só jogo no plantão, meia hora por semana. Falta o último castelo. Joga a tua metade que eu jogo a minha?",
+               "Nilson Mendes, nice to meet you. I only play on duty, half an hour a week. There's one castle left. You play your half and I'll play mine?"]
+      ]
+    },
+    {
+      "who": "bombeiro_pp", "play": "espada", "game": "espada",
+      "hint": {"pt": "Jogue a sua metade e procure o sargento.", "en": "Play your half, then find the sergeant."},
+      "say": [[null, "Zeramos! Três corações, seis plantões e dois jogadores que nunca sentaram no mesmo sofá. Mudei o nome do arquivo. Agora é NÓS.",
+                     "We beat it! Three hearts, six shifts and two players who never shared a couch. I renamed the file. Now it says US."]]
+    }
+  ]
+}

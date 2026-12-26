@@ -1,0 +1,149 @@
+{
+  "key": "mercado_boxes",
+  "pt": "Mercado · Galeria dos Boxes 16-Bit",
+  "en": "Market · 16-Bit Stalls & East Exit",
+  "w": 960,
+  "h": 768,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    12,
+    30,
+    12
+  ],
+  "ground": [
+    [
+      "floor_mercado_hall",
+      0,
+      0,
+      30,
+      24
+    ]
+  ],
+  "objects": [
+    {
+      "prop_id": "mercado_box16_stall",
+      "x": 2,
+      "y": 13,
+      "interaction": {
+        "label": "Box Eletrônicos 96 · 16-Bit / 16-Bit Electronics",
+        "nodes": [
+          "mercado_box16_fala"
+        ]
+      }
+    },
+    {
+      "prop_id": "locadora_balcao_96",
+      "x": 12,
+      "y": 13,
+      "interaction": {
+        "label": "Box 15 · Fitas Usadas / Stall 15 · Used Games",
+        "nodes": [
+          "mercado_box_usados"
+        ]
+      }
+    },
+    {
+      "prop_id": "repair",
+      "x": 22,
+      "y": 12,
+      "interaction": {
+        "label": "Assistência Técnica / Repair Bench",
+        "nodes": [
+          "mercado_box_conserto"
+        ]
+      }
+    },
+    {
+      "prop_id": "tapes",
+      "x": 3,
+      "y": 17
+    },
+    {
+      "prop_id": "fitas",
+      "x": 3,
+      "y": 19,
+      "interaction": {
+        "label": "Box 14 · Troca de Fitas / Stall 14 · Cartridge Swap",
+        "nodes": [
+          "mercado_box_troca"
+        ]
+      }
+    },
+    {
+      "prop_id": "banca_pirata",
+      "x": 23,
+      "y": 19,
+      "interaction": {
+        "label": "Banca de Fitas / Tape Table",
+        "nodes": [
+          "mercado_box_pirata"
+        ]
+      }
+    },
+    {
+      "prop_id": "bebidas",
+      "x": 26,
+      "y": 19
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 20
+    },
+    {
+      "prop_id": "capacho",
+      "x": 18,
+      "y": 23
+    },
+    {
+      "prop_id": "capacho",
+      "x": 20,
+      "y": 23
+    }
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        9,
+        2,
+        1
+      ],
+      "to": "mercado_corredor",
+      "arrival": [
+        19,
+        12,
+        0
+      ]
+    },
+    {
+      "area": [
+        18,
+        23,
+        4,
+        1
+      ],
+      "to": "q33",
+      "arrival": [
+        19,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "spots": [
+    {
+      "x": 19,
+      "y": 9,
+      "w": 2,
+      "h": 1,
+      "label": "Porta do Depósito / Storeroom Door",
+      "nodes": [
+        "mercado_deposito"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object",
+  "$defs":{"pair":{"type":"array","items":{"type":"integer"},"minItems":2,"maxItems":2},
+           "rect":{"type":"array","items":{"type":"integer"},"minItems":4,"maxItems":4}},
+  "additionalProperties":{
+    "type":"object","required":["sheet","size","anchor_x","anchor_y","solid_rects","y_sort_offset"],
+    "properties":{
+      "sheet":{"type":"string","pattern":"^[a-zA-Z0-9_/.-]+\\.png$"},
+      "rect":{"anyOf":[{"type":"null"},{"$ref":"#/$defs/rect"}]},
+      "size":{"$ref":"#/$defs/pair"},"anchor_x":{"type":"integer"},"anchor_y":{"type":"integer"},
+      "solid_rects":{"type":"array","items":{"$ref":"#/$defs/rect"}},
+      "y_sort_offset":{"type":"integer"},"door_trigger":{"$ref":"#/$defs/rect"},
+      "lamp_light":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer"}},
+      "ground_decal":{"type":"boolean"},"sway":{"enum":[0,1]}
+    }
+  }
+}

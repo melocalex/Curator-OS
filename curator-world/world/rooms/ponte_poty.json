@@ -1,0 +1,169 @@
+{
+  "key": "ponte_poty",
+  "pt": "Ponte sobre o Rio Poty",
+  "en": "Poty River Bridge",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 3,
+  "bounds": [
+    0,
+    10,
+    40,
+    9
+  ],
+  "ground": [
+    [
+      "river_poti",
+      0,
+      0,
+      40,
+      9
+    ],
+    [
+      "bridge_rail",
+      0,
+      9,
+      40,
+      1
+    ],
+    [
+      "cement",
+      0,
+      10,
+      40,
+      8
+    ],
+    [
+      "road",
+      0,
+      12,
+      40,
+      5
+    ],
+    [
+      "cross",
+      18,
+      12,
+      2,
+      5
+    ],
+    [
+      "river_poti",
+      0,
+      19,
+      40,
+      5
+    ],
+    [
+      "bridge_rail",
+      0,
+      19,
+      40,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        10,
+        1,
+        9
+      ],
+      "to": "frei_serafim",
+      "arrival": [
+        38,
+        8,
+        3
+      ]
+    },
+    {
+      "area": [
+        39,
+        10,
+        1,
+        9
+      ],
+      "to": "beira_rio",
+      "arrival": [
+        1,
+        11,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 426,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 502,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 10
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 5,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 15,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 25,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 18
+    }
+  ],
+  "spots": [
+    {
+      "x": 19,
+      "y": 10,
+      "w": 2,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Ponte sobre o Rio Poty / Poty River Bridge",
+      "nodes": [
+        "ponte_poty_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ],
+  "land": "br"
+}

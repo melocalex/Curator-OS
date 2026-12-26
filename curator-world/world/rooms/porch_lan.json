@@ -1,0 +1,80 @@
+{
+  "key": "porch_lan",
+  "pt": "Casa da turma",
+  "en": "The Gang's House",
+  "w": 1152,
+  "h": 864,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    0,
+    0,
+    36,
+    27
+  ],
+  "ground": [
+    [
+      "floor_casa_americana",
+      0,
+      0,
+      36,
+      27
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        14,
+        26,
+        2,
+        1
+      ],
+      "to": "chicago_blvd",
+      "arrival": [
+        18,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "frente_casa_us_bordo",
+      "x": 31,
+      "y": 21
+    },
+    {
+      "prop_id": "frente_casa_us_cerca",
+      "x": 20,
+      "y": 24
+    }
+  ],
+  "spots": [
+    {
+      "actor": "decoy_porch_lan",
+      "x": 17,
+      "y": 14,
+      "label": "Val",
+      "nodes": [
+        "porch_lan_caso",
+        "porch_lan_fim"
+      ],
+      "hours": [
+        11,
+        2
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 27,
+      "y": 4,
+      "w": 3,
+      "h": 1,
+      "nodes": [
+        "porch_lan_pista"
+      ]
+    }
+  ],
+  "region": "us"
+}

@@ -1,0 +1,12 @@
+{
+  "input_buffer": 24,
+  "walk_frames": 9,
+  "run_frames": 6,
+  "bike_frames": 5,
+  "gait_px": 64,
+  "bike_enabled": true,
+  "shadows": true,
+  "bike_height": 68,
+  "npc_frames": [34, 26, 44],
+  "traffic_percent": 100
+}

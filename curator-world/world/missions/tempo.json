@@ -1,0 +1,23 @@
+{
+  "game": "relogio",
+  "steps": [
+    {
+      "id": "caderno_antigo",
+      "room": "mercado_in",
+      "at": "hortifruti",
+      "pt": "Perto das caixas de verdura há uma folha antiga de caderno: “Se um dia desse pra voltar no tempo em Teresina, a gente voltava pra sombra da Mangueira na Praça da Faveira. Olha lá!”",
+      "en": "Near the produce crates lies an old notebook page: “If you could ever travel back in time in Teresina, we'd go straight to the Mango Tree shade in Faveira Square. Check there!”",
+      "hint": {
+        "pt": "Viagem no Tempo • Investigue a Mangueira da Praça da Faveira.",
+        "en": "Time Travel • Inspect the Mango Tree in Faveira Square."
+      }
+    },
+    {
+      "id": "raiz_tempo",
+      "room": "vila",
+      "at": "manga",
+      "pt": "Entre as raízes frescas da mangueira tem uma latinha de biscoito com Chrono Trigger e um bilhete da turma da Quadra 30: “Guarda esse sábado de 1996 pra sempre.”",
+      "en": "Tucked in the cool mango tree roots is a biscuit tin holding Chrono Trigger and a note from the Block 30 kids: “Keep this 1996 Saturday forever.”"
+    }
+  ]
+}

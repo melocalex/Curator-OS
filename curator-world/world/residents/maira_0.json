@@ -1,0 +1,33 @@
+{
+  "actor": "maira",
+  "label": "Maíra",
+  "room": "arquivo_piaui",
+  "x": 15,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      15,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      14,
+      8
+    ]
+  ],
+  "hours": [
+    8,
+    12
+  ],
+  "pt": "Achei um caderno de senhas com um zero riscado. Era a letra O! Tu acredita que eu passei um mês presa nisso?",
+  "en": "I found a notebook of passwords with a crossed-out zero. It was the letter O! That took me a month.",
+  "game": "relogio",
+  "profile": {
+    "style": "collector",
+    "contact": "dito"
+  }
+}

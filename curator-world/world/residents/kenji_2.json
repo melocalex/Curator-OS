@@ -1,0 +1,29 @@
+{
+  "actor": "kenji",
+  "label": "Kenji",
+  "room": "osaka_duelo",
+  "x": 9,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      9,
+      7
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "hours": [
+    18,
+    23
+  ],
+  "pt": "O campeão de hoje joga de costas pro espelho. Disse que ver a reação da fila atrapalha.",
+  "en": "Today’s champion faces away from the mirror. He says watching the queue react throws him off.",
+  "game": "rua_luta"
+}

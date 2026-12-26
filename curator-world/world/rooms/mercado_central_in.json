@@ -1,0 +1,102 @@
+{
+  "key": "mercado_central_in",
+  "pt": "Mercado Central · Temperos & Doces",
+  "en": "Central Market · Spices & Sweets",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_mercado_in",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        14,
+        2,
+        1
+      ],
+      "to": "mercado_central",
+      "arrival": [
+        13,
+        10,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "balanca",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "prop_id": "horta",
+      "x": 13,
+      "y": 12
+    },
+    {
+      "prop_id": "graos",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "prop_id": "mercado_cajuina_stall",
+      "x": 4,
+      "y": 8,
+      "interaction": {
+        "label": "Temperos & Cajuína / Spices & Cajuína",
+        "nodes": [
+          "mercado_central_temperos"
+        ]
+      }
+    },
+    {
+      "prop_id": "pastel",
+      "x": 12,
+      "y": 8,
+      "interaction": {
+        "label": "Banca de Doces / Sweets Stall",
+        "nodes": [
+          "mercado_central_doce"
+        ]
+      }
+    },
+    {
+      "prop_id": "capacho",
+      "x": 9,
+      "y": 14
+    }
+  ],
+  "spots": [
+    {
+      "x": 10,
+      "y": 8,
+      "actor": "iracema",
+      "motion": "idle",
+      "facing": 0,
+      "label": "Dona Iracema / Dona Iracema",
+      "nodes": [
+        "mercado_central_box"
+      ],
+      "hours": [
+        7,
+        13
+      ]
+    }
+  ]
+}

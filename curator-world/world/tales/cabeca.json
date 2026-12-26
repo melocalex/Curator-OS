@@ -1,0 +1,72 @@
+{
+  "slot": 6,
+  "pt": "A cabeça na água",
+  "en": "The head in the water",
+  "reais": 10,
+  "friend": ["pescador_raimundo", 15],
+  "steps": [
+    {
+      "room": "encontro_rios", "at": "pescador_raimundo",
+      "hint": {"pt": "Fale com Seu Raimundo no Encontro dos Rios, 15h.", "en": "Talk to Seu Raimundo at the Meeting of Rivers, 3 PM."},
+      "say": [
+        [null, "Três noites seguidas. Uma cabeça do tamanho duma cuia, boiando ali no meio, com luz dentro. É o Crispim, menino. O Cabeça de Cuia voltou.",
+               "Three nights in a row. A head as big as a gourd, floating out there with a light inside. It's Crispim, the ghost of these rivers. He's back."],
+        [null, "Mas eu sou suspeito, que eu já tinha medo antes. Pergunta pra quem não tem. O Rafael corre na Beira-Rio cedinho. E a menina da pipa vê o rio lá de cima.",
+               "Don't go by me, I was scared already. Ask people who aren't. Rafael runs along the river early. And the girl with the kite sees the water from up high."]
+      ]
+    },
+    {
+      "room": "beira_rio", "at": "corredor_orla_pp",
+      "hint": {"pt": "Pista 1. Rafael corre na Beira-Rio de manhã.", "en": "Clue 1. Rafael runs at Beira-Rio in the morning."},
+      "say": [[null, "Cabeça eu não vi. Vi pegada saindo da água, cinco e meia da manhã. De chinelo, número 36. Desde quando assombração usa chinelo?",
+                     "I didn't see a head. I saw footprints coming out of the water at half past five. Flip-flops, a small size. Since when do ghosts wear flip-flops?"]]
+    },
+    {
+      "room": "caixa_dagua", "at": "menina_pipa_pp",
+      "hint": {"pt": "Pista 2. A menina da pipa, na Caixa d'Água.", "en": "Clue 2. The girl with the kite, at the Water Tower."},
+      "say": [[null, "Eu vi do meu quarto! São cinco luzinhas, não é uma. Andam em fila, param, andam, param. Igual minha mãe medindo pano.",
+                     "I saw it from my room! It's five little lights, not one. They move in a line and stop, move and stop. Like my mom measuring cloth."]]
+    },
+    {
+      "room": "artesanato", "at": "artesa_poti_pp",
+      "hint": {"pt": "Pista 3. Quem vende cuia na Casa de Artesanato?", "en": "Clue 3. Who sells gourds at the Pottery Craft House?"},
+      "say": [[null, "Cuia? Vendi cinco pra uma moça com a camisa da universidade. Perguntei se era pra tacacá. Ela disse que era pra boiar.",
+                     "Gourds? I sold five to a girl in a university shirt. I asked if they were for soup. She said they were for floating."]]
+    },
+    {
+      "room": "ufpi", "at": "estudante_ufpi_pp",
+      "hint": {"pt": "Junte as pistas na UFPI, de manhã.", "en": "Put the clues together at the university, mornings."},
+      "say": [[null, "Desculpa o bocejo. Eu não dormi. Nem ontem, nem anteontem. Tu queria perguntar alguma coisa?",
+                     "Sorry for yawning. I didn't sleep. Not last night, not the night before. Did you want to ask me something?"]],
+      "answers": [
+        {"pt": "Tu calça 36 e comprou cinco cuias", "en": "You bought five gourds, didn't you?",
+         "reply": [[null, "Eita, detetive! Cinco cuias, cinco velas e um cordão. Eu meço a fundura do rio pro meu trabalho final. De madrugada ele fica quieto e deixa.",
+                          "Wow, a detective! Five gourds, five candles and a string. I'm measuring how deep the river is for my final project. At night it holds still and lets me."]]},
+        {"pt": "Tu também viu o Crispim?", "en": "Have you seen Crispim too?",
+         "reply": [[null, "Vi. Ele usa chinelo, carrega cinco cuias e tem prova amanhã. Sou eu, menino! Meço a fundura do rio de madrugada, que é quando ele fica quieto.",
+                          "I have. He wears flip-flops, carries five gourds and has an exam tomorrow. It's me! I measure how deep the river is at night, when it holds still."]]}
+      ]
+    },
+    {
+      "room": "encontro_rios", "at": "pescador_raimundo",
+      "hint": {"pt": "Volte ao Seu Raimundo, das 15h às 21h.", "en": "Go back to Seu Raimundo, 3 PM to 9 PM."},
+      "say": [[null, "E então? Fala sem pena. É ele ou não é?", "Well? Don't spare me. Is it him or not?"]],
+      "answers": [
+        {"pt": "É uma estudante medindo o rio", "en": "It's a student measuring the river",
+         "reply": [[null, "Uma menina? E eu três noites rezando pra cuia! Hoje eu levo ela de canoa. Medir rio com água na cintura é coisa de doido.",
+                          "A girl? And I've spent three nights praying to gourds! Tonight she comes in my canoe. Only a fool measures a river standing in it."]]},
+        {"pt": "É o Crispim mesmo", "en": "It's Crispim, all right",
+         "reply": [[null, "Eu sabia! Então hoje eu deixo uma lamparina acesa na margem. Alma perdida também precisa de luz pra achar o caminho.",
+                          "I knew it! Then tonight I'll leave a lamp burning on the bank. Lost souls need a light to find their way too."]]}
+      ]
+    },
+    {
+      "room": "encontro_rios", "hours": [22, 4], "fork": 6,
+      "hint": {"pt": "Vá ao Encontro dos Rios depois das 22h.", "en": "Go to the Meeting of Rivers after 10 PM."},
+      "say": [["Encontro dos Rios / Meeting of Rivers", "A canoa do Seu Raimundo puxa cinco cuias acesas. Camila grita os números. Ele repete cada um mais alto, feito leiloeiro. Depois pergunta se pode ser coautor.",
+               "Seu Raimundo's canoe tows five glowing gourds. Camila calls out the numbers. He repeats each one louder, like an auctioneer. Then he asks if he can be co-author."]],
+      "otherwise": [["Encontro dos Rios / Meeting of Rivers", "Cinco cuias acesas descem o rio. Na margem, uma lamparina sozinha. Camila anota tudo na luz dela, sem saber quem deixou. Hoje o Crispim trabalhou pra ciência.",
+                     "Five glowing gourds drift downriver. On the bank, a single lamp. Camila takes notes by its light and doesn't know who left it. Tonight Crispim worked for science."]]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "key": "mall_games",
+  "pt": "Loja do shopping",
+  "en": "Mall Game Shop",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_mall_games",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        7,
+        14,
+        6,
+        1
+      ],
+      "to": "venice_shopping",
+      "arrival": [
+        2,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [],
+  "spots": [
+    {
+      "actor": "decoy_mall_games",
+      "x": 4,
+      "y": 9,
+      "label": "Eli",
+      "nodes": [
+        "mall_games_caso",
+        "mall_games_fim"
+      ],
+      "hours": [
+        8,
+        22
+      ]
+    },
+    {
+      "label": "Pista / Clue",
+      "x": 13,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "nodes": [
+        "mall_games_pista"
+      ]
+    }
+  ],
+  "region": "us",
+  "arcade": [
+    "sega_sonic_the_hedgehog"
+  ]
+}

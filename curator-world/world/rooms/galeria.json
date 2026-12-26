@@ -1,0 +1,116 @@
+{
+  "key": "galeria",
+  "pt": "Galeria de Cartuchos",
+  "en": "Cartridge Gallery",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    6,
+    18,
+    7
+  ],
+  "ground": [
+    [
+      "floor_loja",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        7,
+        14,
+        6,
+        1
+      ],
+      "to": "centro",
+      "arrival": [
+        18,
+        9,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "locadora_balcao_96",
+      "x": 6,
+      "y": 8,
+      "interaction": {
+        "label": "Troca de Cartuchos / Trade Desk",
+        "nodes": [
+          "galeria_balcao"
+        ]
+      }
+    },
+    {
+      "prop_id": "locadora_gondola_96",
+      "x": 3,
+      "y": 12,
+      "interaction": {
+        "label": "Prateleira RPG / RPG Shelf",
+        "nodes": [
+          "galeria_rpg"
+        ]
+      }
+    },
+    {
+      "prop_id": "fitas",
+      "x": 13,
+      "y": 10,
+      "interaction": {
+        "label": "Raridades 16-bit / 16-bit Rares",
+        "nodes": [
+          "galeria_raras"
+        ]
+      }
+    },
+    {
+      "prop_id": "fan",
+      "x": 13,
+      "y": 6
+    },
+    {
+      "prop_id": "fern",
+      "x": 1,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1,
+      "actor": "geraldo",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Seu Geraldo",
+      "nodes": [
+        "galeria_balcao"
+      ],
+      "pace": 0,
+      "hours": [
+        14,
+        22
+      ]
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "actor": "echo_hunter",
+      "label": "Eco 1994 · Caçadora / 1994 Echo · Galactic Hunter",
+      "nodes": [
+        "echo_hunter_94"
+      ]
+    }
+  ]
+}

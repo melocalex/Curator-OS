@@ -1,0 +1,29 @@
+{
+  "actor": "bira",
+  "label": "Bira",
+  "room": "csu_radio",
+  "x": 4,
+  "y": 7,
+  "motion": "walk",
+  "route": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "hours": [
+    12,
+    18
+  ],
+  "pt": "Gravei o ronco dos motores por cima da novela de mãe. Agora preciso achar outra fita antes das seis.",
+  "en": "I taped engine sounds over Mom’s soap opera. I need a spare tape before six.",
+  "game": "race"
+}

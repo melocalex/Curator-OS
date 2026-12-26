@@ -1,0 +1,240 @@
+{
+  "key": "av_walfrido",
+  "pt": "Av. Walfrido Salmito",
+  "en": "Walfrido Salmito Ave",
+  "w": 1280,
+  "h": 768,
+  "indoor": 0,
+  "wind": 2,
+  "bounds": [
+    0,
+    9,
+    40,
+    12
+  ],
+  "ground": [
+    [
+      "cement",
+      0,
+      0,
+      40,
+      24
+    ],
+    [
+      "sky",
+      0,
+      0,
+      40,
+      7
+    ],
+    [
+      "terra",
+      12,
+      8,
+      11,
+      2
+    ],
+    [
+      "road",
+      0,
+      13,
+      40,
+      5
+    ],
+    [
+      "cross",
+      7,
+      13,
+      2,
+      5
+    ],
+    [
+      "cross",
+      28,
+      13,
+      2,
+      5
+    ],
+    [
+      "road",
+      19,
+      16,
+      4,
+      8
+    ],
+    [
+      "cross",
+      19,
+      17,
+      4,
+      1
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        0,
+        9,
+        1,
+        12
+      ],
+      "to": "av_celso",
+      "arrival": [
+        38,
+        9,
+        3
+      ]
+    },
+    {
+      "area": [
+        18,
+        20,
+        6,
+        1
+      ],
+      "to": "rua_rondon",
+      "arrival": [
+        18,
+        10,
+        0
+      ]
+    },
+    {
+      "area": [
+        39,
+        9,
+        1,
+        12
+      ],
+      "to": "lourival_parente",
+      "arrival": [
+        1,
+        9,
+        2
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "y": 458,
+      "direction": "left",
+      "speed": 4,
+      "cars": 7
+    },
+    {
+      "y": 534,
+      "direction": "right",
+      "speed": 4,
+      "cars": 31
+    }
+  ],
+  "objects": [
+    {
+      "prop_id": "drogaria",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "prop_id": "armazem_paraiba",
+      "x": 12,
+      "y": 8,
+      "link": [
+        "armazem",
+        9,
+        12,
+        1
+      ]
+    },
+    {
+      "prop_id": "padaria",
+      "x": 23,
+      "y": 8
+    },
+    {
+      "prop_id": "sobrado",
+      "x": 32,
+      "y": 8
+    },
+    {
+      "prop_id": "pickup",
+      "x": 19,
+      "y": 12
+    },
+    {
+      "prop_id": "shrubs",
+      "x": 9,
+      "y": 10
+    },
+    {
+      "prop_id": "moto",
+      "x": 27,
+      "y": 10
+    },
+    {
+      "prop_id": "faveira_tree",
+      "x": 5,
+      "y": 20
+    },
+    {
+      "prop_id": "mango_tree",
+      "x": 28,
+      "y": 20
+    },
+    {
+      "prop_id": "bench_blue",
+      "x": 12,
+      "y": 19
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 26,
+      "y": 12
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 3,
+      "y": 18
+    },
+    {
+      "prop_id": "streetlamp",
+      "x": 35,
+      "y": 18
+    },
+    {
+      "prop_id": "uno",
+      "x": 10,
+      "y": 12
+    },
+    {
+      "prop_id": "uno",
+      "x": 32,
+      "y": 12
+    }
+  ],
+  "spots": [
+    {
+      "x": 12,
+      "y": 19,
+      "w": 3,
+      "h": 1,
+      "actor": "",
+      "motion": "idle",
+      "facing": 0,
+      "route": [],
+      "label": "Av. Walfrido Salmito / Walfrido Salmito Ave",
+      "nodes": [
+        "walfrido_info"
+      ],
+      "pace": 0,
+      "hours": [
+        0,
+        24
+      ]
+    }
+  ]
+}

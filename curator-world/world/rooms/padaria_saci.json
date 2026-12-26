@@ -1,0 +1,65 @@
+{
+  "key": "padaria_saci",
+  "pt": "Padaria & Confeitaria Saci",
+  "en": "Saci Bakery & Pastry",
+  "w": 640,
+  "h": 480,
+  "indoor": 1,
+  "wind": 0,
+  "bounds": [
+    1,
+    5,
+    18,
+    8
+  ],
+  "ground": [
+    [
+      "floor_padaria",
+      0,
+      0,
+      20,
+      15
+    ]
+  ],
+  "doors": [
+    {
+      "area": [
+        9,
+        13,
+        2,
+        1
+      ],
+      "to": "saci",
+      "arrival": [
+        3,
+        7,
+        0
+      ]
+    }
+  ],
+  "lanes": [],
+  "objects": [
+    {
+      "prop_id": "vitrine",
+      "x": 4,
+      "y": 7,
+      "interaction": {
+        "label": "Bolo de Milho & Café / Corn Cake",
+        "nodes": [
+          "padaria_saci_bolo"
+        ]
+      }
+    },
+    {
+      "prop_id": "cafe",
+      "x": 4,
+      "y": 11
+    },
+    {
+      "prop_id": "cafe",
+      "x": 13,
+      "y": 11
+    }
+  ],
+  "spots": []
+}

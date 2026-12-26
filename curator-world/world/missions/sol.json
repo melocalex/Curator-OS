@@ -1,0 +1,23 @@
+{
+  "game": "faroeste",
+  "steps": [
+    {
+      "id": "sombra",
+      "room": "banca",
+      "at": "dica",
+      "pt": "Entre as páginas da Ação Games de 1996, caiu um papel com códigos de Sunset Riders: “Fugi do sol de 40 graus e deixei a fita com a dona Marta na Farmácia da avenida!”",
+      "en": "A note with Sunset Riders codes slipped out of the 1996 Ação Games magazine: “Escaped the 40°C sun and left the cartridge with Dona Marta at the Pharmacy on the avenue!”",
+      "hint": {
+        "pt": "Sol de 40°C • Pergunte à Dona Marta na Farmácia sobre a fita de faroeste.",
+        "en": "40°C Sun • Ask Dona Marta at the Pharmacy about the Western cartridge."
+      }
+    },
+    {
+      "id": "duelo",
+      "room": "farmacia",
+      "at": "farmacia",
+      "pt": "Hahaha, meu sobrinho correu do calor do meio-dia e esqueceu a fita de Sunset Riders aqui no balcão! Bebe uma água gelada e pode jogar uma partida de faroeste aqui mesmo.",
+      "en": "Haha, my nephew ducked in from the midday heat and left his Sunset Riders cartridge right on the counter! Grab some cold water and play a quick Western duel."
+    }
+  ]
+}
