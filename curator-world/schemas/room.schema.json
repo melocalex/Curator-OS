@@ -21,12 +21,12 @@
       "link":{"type":"array","minItems":4,"maxItems":4,"prefixItems":[{"$ref":"#/$defs/id"}],"items":{"type":"integer"}},
       "interaction":{"type":"object","required":["label","nodes"],"properties":{"label":{"type":"string"},"nodes":{"$ref":"#/$defs/nodes"}}}
     }}},
-    "doors":{"type":"array","maxItems":12,"items":{"type":"object","required":["area","to","arrival"],"properties":{
+    "doors":{"type":"array","maxItems":16,"items":{"type":"object","required":["area","to","arrival"],"properties":{
       "area":{"$ref":"#/$defs/area"},"to":{"$ref":"#/$defs/id"},"arrival":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer"}}
     }}},
     "near":{"type":"object","additionalProperties":false,"properties":{"N":{"$ref":"#/$defs/id"},"S":{"$ref":"#/$defs/id"},"W":{"$ref":"#/$defs/id"},"E":{"$ref":"#/$defs/id"}}},
     "lanes":{"type":"array","maxItems":4,"items":{"type":"object","required":["direction","speed","y"],"properties":{"direction":{"enum":["left","right"]},"speed":{"type":"integer","minimum":1,"maximum":12},"y":{"type":"integer"}}}},
-    "spots":{"type":"array","maxItems":24,"items":{"type":"object","required":["x","y","label","nodes"],"properties":{
+    "spots":{"type":"array","maxItems":40,"items":{"type":"object","required":["x","y","label","nodes"],"properties":{
       "x":{"type":"integer"},"y":{"type":"integer"},"actor":{"type":"string"},"label":{"type":"string"},
       "motion":{"enum":["idle","sweep","wave","walk","commute"]},"hours":{"$ref":"#/$defs/coords"},
       "route":{"type":"array","items":{"$ref":"#/$defs/coords"},"maxItems":6},"nodes":{"$ref":"#/$defs/nodes"}

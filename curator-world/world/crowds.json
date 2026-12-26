@@ -333,7 +333,11 @@
   "rua_sul": ["rua", "pelada"],
   "praca_sul": ["pelada", "rua"],
   "lanchonete": ["bar"],
-  "centro": ["centro", "ponto"],
+  "centro": ["centro", "ponto",
+   {"do": "talk", "who": "young", "n": 3, "hours": [18, 23], "days": ["fri", "sat"], "area": [1, 18, 17, 3]},
+   {"do": "talk", "who": "adults", "n": 2, "hours": [17, 20], "days": ["week", "sat"], "area": [1, 18, 17, 3]},
+   {"do": "walk", "who": "adults", "n": 2, "hours": [18, 23], "days": ["fri", "sat"]},
+   {"do": "walk", "who": "young", "n": 2, "hours": [18, 23], "days": ["fri", "sat"]}],
   "fliperama": [
    {"do": "watch", "who": "kids", "n": 2, "hours": [14, 19], "days": ["week"], "chance": 80, "area": [3, 18, 21, 1]},
    {"do": "watch", "who": "young", "n": 2, "hours": [9, 20], "days": "weekend", "area": [3, 23, 21, 1]},

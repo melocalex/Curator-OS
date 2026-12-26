@@ -139,8 +139,8 @@ static void cw_greet(int foreign) {
         if (!cw.npc[i].step) {
             int dx = cw.pos.x - cw.npc[i].x, dy = cw.pos.y - cw.npc[i].y;
             cw.npc[i].dir = abs(dx) > abs(dy) ? dx > 0 ? 2 : 3 : dy > 0 ? 0 : 1;
-            if (cw.npc[i].wait < 90) cw.npc[i].wait = 90;
         }
+        if (cw.npc[i].wait < 90) cw.npc[i].wait = 90; /* Whoever is in the middle of a step stops after it. */
     }
     for (int k = 0; k < n && !cw.say.asked; k++) {
         CwCitizen c;

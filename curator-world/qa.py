@@ -1239,6 +1239,7 @@ def talks(session,rooms):
             heard=[]
             for press in range(5):
                 tap(8)
+                if not press and not box(1) and not said() and out().get(slot,(0,0))[:2]!=(x,y): break  # They walked off in that very frame.
                 if box(1):
                     require(box(0) and box(2) and box(3) and "{" not in box(1)+box(2)+box(3),(key,slot,box(1)))
                     heard.append(box(1))
@@ -1252,6 +1253,9 @@ def talks(session,rooms):
                     require(said() and "{" not in said(),(key,slot,heard,"no answer"))
                     heard.append(said())
                     lines+=1
+            if not heard:
+                met-=1
+                continue
             require(len(set(heard))==len(heard),(key,slot,heard,"said twice"))
             spoken.add(who[0])
     require(met>=20 and boxes>=met//2,(met,boxes))
@@ -1272,7 +1276,7 @@ def talks(session,rooms):
 
 
 def heroes(session,rooms):
-    """The sixteen heroes keep their page for the first meeting, then talk, ask, remember and lead to whoever signs L.I.A."""
+    """The sixteen heroes speak for themselves from the first word, ask, remember, show the page of their game to whoever stays, and lead to whoever signs L.I.A."""
     lib=session.lib
     for name in ("said","box","open_game"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
     games=json.loads((ROOT/"sabado.json").read_text())["games"]
@@ -1331,9 +1335,7 @@ def heroes(session,rooms):
     opened,pages=[],[]
     for k,(room,slot,s) in enumerate(cast):
         require(reach(room,slot,16),(s[4],"out of reach"))
-        require(lib.curator_qa_dialogue()>0 and not box(1),(s[4],"first meeting"))
-        shut()
-        tap(8)
+        require(said() and not box(1) and lib.curator_qa_dialogue()<=0,(s[4],said(),"the first word is not their own"))
         heard=talk(lambda h:len(h)>=5 and s[4] in pages and len(opened)>k,24)
         require(any("L.I.A" in h for h in heard) and len(set(heard))>=5,(s[4],heard))
         lines+=len(set(heard))
@@ -1343,14 +1345,14 @@ def heroes(session,rooms):
             shut()
             require(not asked if k==2 else "L.I.A" in asked or "L.I.A" in "".join(talk(lambda h:any("L.I.A" in x for x in h),4)),(k,asked,"when the mystery is solved"))
     lib.curator_qa_world_restart()
-    require(len(opened)==16 and len(set(pages))==16,(opened,pages,"games and first pages"))
-    print(f"Heroes OK: 16 talk after the first meeting, {lines} different lines, open the game they like, and Lia owns up after 4 clues")
+    require(len(opened)==16 and len(set(pages))==16,(opened,pages,"games and their pages"))
+    print(f"Heroes OK: 16 talk from the first word, {lines} different lines, open the game they like, and Lia owns up after 4 clues")
 
 
 def stories(session,rooms):
     """Everybody has a story. It comes after the first word, asks for advice, is remembered through a power cut, and ends once on another day."""
     lib=session.lib
-    for name in ("said","box","story","gossip","open_game"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
+    for name in ("said","box","story","gossip","open_game","tell"): getattr(lib,"curator_qa_"+name).restype=ctypes.c_char_p
     PAST,DOUBT,YES,NO,REPLY,_,END,_,GOSSIP=range(9)
     def tell(who,part): return lib.curator_qa_story(who,part).decode()
     def box(part): return lib.curator_qa_box(part).decode()
@@ -1380,13 +1382,29 @@ def stories(session,rooms):
     from social import identities
     ids=identities()
     cast={a:0xFF00+ids[a] for a in told if lib.curator_qa_story_of(0xFF00+ids[a])>=0}
-    for lang in (0,1):
-        lib.curator_qa_set_prefs(1,lang,0,0,0)
-        for c in [c for c in crowd if c<=2048]+list(cast.values()):
-            for part in range(9):
-                text=tell(c,part)
-                if part==GOSSIP and c>0xFF00: continue
-                require(text.strip()==text!="" and not set(text)&set("{}[]|") and "  " not in text and len(text.encode())<256,(c,part,text))
+    whole=lambda text: text.strip()==text!="" and not set(text)&set("{}[]|") and not re.search(r"  |\s[.,!?;:](?!\.)",text) and len(text.encode())<256
+    # What anybody can say about a game, theirs or a relative's.
+    lines=[t for l in json.loads((ROOT/"world/falas.json").read_text()) if "who" not in l
+           for t in [l["text"]]+[v for k in "ab" for f,v in l.get(k,{}).items() if f!="act"]
+           if re.search("{(kin)?game}",t) and not re.search("{(work|job|last|played|other)}",t)]
+    require(sum("{kingame}" in t for t in lines)>=2,(len(lines),"lines about the game of a relative"))
+    related=[c for c in crowd if c<=512 and lib.curator_qa_tell(b"{kin}",c)]
+    # With the whole card, with no Game Gear classic on it, and with no classic at all.
+    for lacking in ((),(5,),range(7)):
+        for p in lacking: require(lib.curator_qa_loved(p,0) and not lib.curator_qa_loved(p,1),(p,"the classics are still on the card"))
+        for lang in (0,1):
+            lib.curator_qa_set_prefs(1,lang,0,0,0)
+            for c in [c for c in crowd if c<=2048]+list(cast.values()):
+                for part in range(9):
+                    text=tell(c,part)
+                    if part==GOSSIP and c>0xFF00: continue
+                    require(whole(text),(c,part,text,list(lacking)))
+            for c in related: require(all(lib.curator_qa_tell(word,c) for word in (b"{game}",b"{kingame}")),(c,"no game to name",list(lacking)))
+            for t in lines:
+                for c in related:
+                    text=lib.curator_qa_tell(t.split(" || ")[1-lang].encode(),c).decode()
+                    require(whole(text),(c,text,list(lacking)))
+        lib.curator_qa_loved(-1,0)
     lib.curator_qa_set_prefs(1,1,0,0,0)
     near=lambda c:[c+4*h for h in range(1,3) if c+4*h in of]
     twins=sum(of[c]==of[n] for c in crowd if c<=2048 for n in near(c))
@@ -1443,6 +1461,7 @@ def stories(session,rooms):
                 lib.curator_qa_crowd(i,(5,1)[n%2],(17,9)[n%2])
                 now=next((s for s in range(40) if lib.curator_qa_citizen(s,who) and who[0]==c and lib.curator_qa_person(s,row)),None)
                 if now is None or not next((1 for _ in reach(i,now,(17,9)[n%2],tuple(row)[:2])),0): continue
+                if not lib.curator_qa_citizen(now,who) or who[0]!=c: continue  # Stepping up to them drew the street again, with somebody else there.
                 tap(8)
                 require(said()==tell(c,END+answer),(c,said(),tell(c,END+answer),"how it went"))
                 ends+=1
@@ -1589,8 +1608,14 @@ def greets(session,rooms):
         frames(40)
         quiet=frames(20)
         require(quiet+3000<frames(40,13)<26000,(key,hour,"the voice of the player"))
-        lib.curator_qa_world_scene(i,hour,*max(free,key=near))
-        frames(40)
+        def beside():
+            """Somewhere with company. Stepping in draws the street again, and people walk on, so look who is really there."""
+            for spot in sorted(free,key=near,reverse=True)[:20]:
+                if not lib.curator_qa_world_scene(i,hour,*spot): continue
+                frames(40)
+                if any(lib.curator_qa_person(n,row) and row[3]==1 and abs(row[0]-spot[0])+abs(row[1]-spot[1])<=3 for n in range(40)): return
+            require(False,(key,hour,"nobody to greet"))
+        beside()
         for _ in range(5):
             require(frames(40,13)<26000,(key,hour,"too loud"))
             require(said(),(key,hour,"nobody answers"))
@@ -1598,6 +1623,7 @@ def greets(session,rooms):
         frames(160)
         # The other shoulder button says it in the languages of the two other countries.
         for _ in range(2):
+            beside()
             require(quiet+3000<frames(40,12)<26000,(key,hour,"the foreign word"))
             abroad.append(said() and said()[1])
             frames(160)

@@ -115,6 +115,21 @@ A **100% offline** companion that knows your library, mixes cartridges by gamepl
 
 ---
 
+## Curator World (in development)
+
+A small 2D role-playing game inside Curator OS. It is Saturday in Parque Piauí, a neighbourhood of Teresina, in 1996: rental shop, school, market, Grandma's house, and people who talk about the games on your SD card.
+
+- **Places:** 177 streets, shops and homes, by day and by night.
+- **Stories:** 20 letters with two endings, 5 missions, 13 side stories and 48 small cases to solve.
+- **People:** named residents with a family, a job, a favourite game and a past. They greet you, talk to each other and remember the advice you gave.
+- **Travel:** Brazil, Japan and the United States are three separate lands. The only way between them is a plane you fly yourself, seen from the cockpit.
+
+**Where it stands:** it runs on the Mac preview. It is not part of release `7.5.0` and has not been tested on the handheld. The next step is Teresina only: the square, the street that leads from it to the market, and the market, redrawn house by house after the real place. The rest of the neighbourhood follows from there, before anything new abroad.
+
+Player guide in Portuguese: [`curator-world/README.md`](curator-world/README.md). Rules for new content: [`curator-world/AGENTS.md`](curator-world/AGENTS.md).
+
+---
+
 ## Repository architecture
 
 ```text
@@ -133,7 +148,9 @@ Curator-OS/
 │   ├── ui_session.h        Forgotten Masterpiece 5-stage guided session
 │   ├── ai_studio.h         4-tab Offline AI Studio (Mood, Mashup, Console Swap, Co-Pilot)
 │   ├── ra.h / ui_ra_panel.h Offline RetroAchievements index, core selector & panel
-│   └── progression.h       Museum Passport, Curator Ranks & collector unlocks
+│   ├── progression.h       Museum Passport, Curator Ranks & collector unlocks
+│   └── ui_world.h, world_*.h Curator World engine
+├── curator-world/          Curator World art, maps, stories, pack compiler & checks
 ├── studio/                 R36HD Studio backend (server, 60 FPS emulator bridge, USB-C, RA)
 ├── pipeline/               ROM scanner, cover scraper, PT-BR patcher & CDB3 store compiler
 ├── tools/                  C99 RA/Co-Pilot proxy, USB kernel module, LLM & vector builders
